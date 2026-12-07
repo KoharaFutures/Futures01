@@ -7,120 +7,120 @@
    "tf": 5,
    "days": 1,
    "first": "2026-07-29",
-   "last": "2026-12-04T05:55",
+   "last": "2026-12-06T22:25",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 101,
-      "cont": 0.495,
-      "bounce": 0.475,
-      "ambig": 0.03,
-      "stall": 0.0,
-      "go_with_R": -0.079,
-      "fade_R": -0.119,
-      "z_cont_vs_random": -0.48,
-      "z_bounce_vs_random": 0.14
+      "n": 103,
+      "cont": 0.485,
+      "bounce": 0.476,
+      "ambig": 0.039,
+      "stall": -0.0,
+      "go_with_R": -0.069,
+      "fade_R": -0.088,
+      "z_cont_vs_random": -0.71,
+      "z_bounce_vs_random": 0.2
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "coin-flip"
     },
     "HVN": {
      "real": {
-      "n": 837,
-      "cont": 0.528,
+      "n": 851,
+      "cont": 0.529,
       "bounce": 0.461,
       "ambig": 0.011,
       "stall": -0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.147,
+      "go_with_R": 0.018,
+      "fade_R": -0.118,
       "z_cont_vs_random": 0.5,
-      "z_bounce_vs_random": -0.39
+      "z_bounce_vs_random": -0.28
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "POC": {
      "real": {
-      "n": 252,
-      "cont": 0.492,
-      "bounce": 0.488,
+      "n": 254,
+      "cont": 0.488,
+      "bounce": 0.492,
       "ambig": 0.02,
       "stall": -0.0,
-      "go_with_R": -0.085,
-      "fade_R": -0.093,
-      "z_cont_vs_random": -0.85,
-      "z_bounce_vs_random": 0.63
+      "go_with_R": -0.063,
+      "fade_R": -0.055,
+      "z_cont_vs_random": -1.01,
+      "z_bounce_vs_random": 0.82
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "coin-flip"
     },
     "VAH": {
      "real": {
-      "n": 185,
-      "cont": 0.568,
-      "bounce": 0.432,
+      "n": 188,
+      "cont": 0.574,
+      "bounce": 0.426,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.066,
-      "fade_R": -0.204,
-      "z_cont_vs_random": 1.32,
-      "z_bounce_vs_random": -0.97
+      "stall": -0.0,
+      "go_with_R": 0.109,
+      "fade_R": -0.188,
+      "z_cont_vs_random": 1.47,
+      "z_bounce_vs_random": -1.09
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAL": {
      "real": {
-      "n": 207,
-      "cont": 0.459,
-      "bounce": 0.507,
-      "ambig": 0.034,
-      "stall": -0.0,
-      "go_with_R": -0.151,
-      "fade_R": -0.055,
-      "z_cont_vs_random": -1.71,
+      "n": 208,
+      "cont": 0.466,
+      "bounce": 0.505,
+      "ambig": 0.029,
+      "stall": 0.0,
+      "go_with_R": -0.107,
+      "fade_R": -0.03,
+      "z_cont_vs_random": -1.54,
       "z_bounce_vs_random": 1.11
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "coin-flip"
     }
@@ -128,70 +128,70 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 101,
-      "cont": 0.495,
-      "bounce": 0.475,
-      "ambig": 0.03,
-      "stall": 0.0,
-      "go_with_R": -0.079,
-      "fade_R": -0.119,
-      "z_cont_vs_random": -0.48,
-      "z_bounce_vs_random": 0.14
+      "n": 103,
+      "cont": 0.485,
+      "bounce": 0.476,
+      "ambig": 0.039,
+      "stall": -0.0,
+      "go_with_R": -0.069,
+      "fade_R": -0.088,
+      "z_cont_vs_random": -0.71,
+      "z_bounce_vs_random": 0.2
      },
      "placebo": {
-      "n": 8801,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 8946,
+      "cont": 0.52,
+      "bounce": 0.466,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.134
+      "go_with_R": 0.001,
+      "fade_R": -0.107
      },
      "lean": "coin-flip"
     },
     "range is BALANCED": {
      "real": {
       "n": 41,
-      "cont": 0.415,
-      "bounce": 0.537,
+      "cont": 0.439,
+      "bounce": 0.512,
       "ambig": 0.049,
       "stall": 0.0,
-      "go_with_R": -0.24,
-      "fade_R": 0.004,
-      "z_cont_vs_random": -1.46,
-      "z_bounce_vs_random": 1.04
+      "go_with_R": -0.161,
+      "fade_R": -0.015,
+      "z_cont_vs_random": -1.12,
+      "z_bounce_vs_random": 0.69
      },
      "placebo": {
-      "n": 4953,
-      "cont": 0.529,
-      "bounce": 0.456,
+      "n": 4968,
+      "cont": 0.527,
+      "bounce": 0.458,
       "ambig": 0.014,
       "stall": 0.0,
-      "go_with_R": -0.011,
-      "fade_R": -0.156
+      "go_with_R": 0.016,
+      "fade_R": -0.123
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "range is TRENDING": {
      "real": {
-      "n": 60,
-      "cont": 0.55,
-      "bounce": 0.433,
-      "ambig": 0.017,
-      "stall": -0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.203,
-      "z_cont_vs_random": 0.69,
-      "z_bounce_vs_random": -0.75
+      "n": 62,
+      "cont": 0.516,
+      "bounce": 0.452,
+      "ambig": 0.032,
+      "stall": 0.0,
+      "go_with_R": -0.007,
+      "fade_R": -0.136,
+      "z_cont_vs_random": 0.08,
+      "z_bounce_vs_random": -0.38
      },
      "placebo": {
-      "n": 3848,
-      "cont": 0.505,
-      "bounce": 0.482,
+      "n": 3978,
+      "cont": 0.511,
+      "bounce": 0.476,
       "ambig": 0.012,
       "stall": 0.001,
-      "go_with_R": -0.059,
-      "fade_R": -0.105
+      "go_with_R": -0.017,
+      "fade_R": -0.087
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -199,183 +199,183 @@
      "real": {
       "n": 18,
       "cont": 0.611,
-      "bounce": 0.333,
-      "ambig": 0.056,
+      "bounce": 0.278,
+      "ambig": 0.111,
       "stall": -0.0,
-      "go_with_R": 0.153,
-      "fade_R": -0.403,
-      "z_cont_vs_random": 1.0,
-      "z_bounce_vs_random": -1.33
+      "go_with_R": 0.183,
+      "fade_R": -0.484,
+      "z_cont_vs_random": 0.92,
+      "z_bounce_vs_random": -1.72
      },
      "placebo": {
-      "n": 1543,
-      "cont": 0.493,
-      "bounce": 0.491,
-      "ambig": 0.016,
-      "stall": 0.0,
-      "go_with_R": -0.083,
-      "fade_R": -0.087
+      "n": 1613,
+      "cont": 0.502,
+      "bounce": 0.482,
+      "ambig": 0.015,
+      "stall": -0.0,
+      "go_with_R": -0.035,
+      "fade_R": -0.075
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived AGAINST the range's trend": {
      "real": {
-      "n": 42,
-      "cont": 0.524,
-      "bounce": 0.476,
+      "n": 44,
+      "cont": 0.477,
+      "bounce": 0.523,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.022,
-      "fade_R": -0.117,
-      "z_cont_vs_random": 0.14,
-      "z_bounce_vs_random": 0.01
+      "go_with_R": -0.085,
+      "fade_R": 0.006,
+      "z_cont_vs_random": -0.53,
+      "z_bounce_vs_random": 0.68
      },
      "placebo": {
-      "n": 2305,
-      "cont": 0.513,
-      "bounce": 0.475,
+      "n": 2365,
+      "cont": 0.517,
+      "bounce": 0.471,
       "ambig": 0.01,
       "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.117
+      "go_with_R": -0.004,
+      "fade_R": -0.095
      },
      "lean": "coin-flip"
     },
     "arrived from INSIDE value": {
      "real": {
       "n": 81,
-      "cont": 0.481,
-      "bounce": 0.494,
-      "ambig": 0.025,
-      "stall": 0.0,
-      "go_with_R": -0.106,
-      "fade_R": -0.082,
-      "z_cont_vs_random": -0.91,
-      "z_bounce_vs_random": 0.74
+      "cont": 0.457,
+      "bounce": 0.506,
+      "ambig": 0.037,
+      "stall": -0.0,
+      "go_with_R": -0.126,
+      "fade_R": -0.027,
+      "z_cont_vs_random": -1.36,
+      "z_bounce_vs_random": 0.95
      },
      "placebo": {
-      "n": 5606,
-      "cont": 0.532,
+      "n": 5671,
+      "cont": 0.533,
       "bounce": 0.453,
       "ambig": 0.014,
       "stall": 0.001,
-      "go_with_R": -0.004,
-      "fade_R": -0.162
+      "go_with_R": 0.027,
+      "fade_R": -0.133
      },
      "lean": "coin-flip"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 20,
-      "cont": 0.55,
-      "bounce": 0.4,
-      "ambig": 0.05,
+      "n": 22,
+      "cont": 0.591,
+      "bounce": 0.364,
+      "ambig": 0.045,
       "stall": -0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.269,
-      "z_cont_vs_random": 0.49,
-      "z_bounce_vs_random": -0.82
+      "go_with_R": 0.142,
+      "fade_R": -0.312,
+      "z_cont_vs_random": 0.87,
+      "z_bounce_vs_random": -1.17
      },
      "placebo": {
-      "n": 3195,
-      "cont": 0.495,
-      "bounce": 0.492,
+      "n": 3275,
+      "cont": 0.498,
+      "bounce": 0.489,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.08,
-      "fade_R": -0.084
+      "go_with_R": -0.042,
+      "fade_R": -0.061
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "high relative volume (>1.5x)": {
      "real": {
-      "n": 50,
-      "cont": 0.56,
-      "bounce": 0.42,
-      "ambig": 0.02,
+      "n": 53,
+      "cont": 0.547,
+      "bounce": 0.434,
+      "ambig": 0.019,
       "stall": -0.0,
-      "go_with_R": 0.051,
-      "fade_R": -0.229,
-      "z_cont_vs_random": -0.04,
-      "z_bounce_vs_random": 0.03
+      "go_with_R": 0.055,
+      "fade_R": -0.172,
+      "z_cont_vs_random": -0.26,
+      "z_bounce_vs_random": 0.26
      },
      "placebo": {
-      "n": 4893,
-      "cont": 0.563,
-      "bounce": 0.418,
+      "n": 4987,
+      "cont": 0.565,
+      "bounce": 0.416,
       "ambig": 0.018,
       "stall": 0.001,
-      "go_with_R": 0.057,
-      "fade_R": -0.232
+      "go_with_R": 0.092,
+      "fade_R": -0.207
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "normal volume": {
      "real": {
-      "n": 51,
-      "cont": 0.431,
-      "bounce": 0.529,
-      "ambig": 0.039,
-      "stall": -0.0,
-      "go_with_R": -0.207,
-      "fade_R": -0.01,
-      "z_cont_vs_random": -0.46,
-      "z_bounce_vs_random": 0.0
+      "n": 50,
+      "cont": 0.42,
+      "bounce": 0.52,
+      "ambig": 0.06,
+      "stall": 0.0,
+      "go_with_R": -0.199,
+      "fade_R": 0.001,
+      "z_cont_vs_random": -0.61,
+      "z_bounce_vs_random": -0.13
      },
      "placebo": {
-      "n": 3908,
+      "n": 3959,
       "cont": 0.463,
       "bounce": 0.529,
-      "ambig": 0.008,
+      "ambig": 0.007,
       "stall": 0.0,
-      "go_with_R": -0.143,
-      "fade_R": -0.011
+      "go_with_R": -0.113,
+      "fade_R": 0.019
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "regular hours": {
      "real": {
-      "n": 27,
-      "cont": 0.667,
-      "bounce": 0.333,
-      "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.264,
-      "fade_R": -0.403,
-      "z_cont_vs_random": 1.5,
-      "z_bounce_vs_random": -1.33
+      "n": 26,
+      "cont": 0.615,
+      "bounce": 0.346,
+      "ambig": 0.038,
+      "stall": -0.0,
+      "go_with_R": 0.191,
+      "fade_R": -0.347,
+      "z_cont_vs_random": 0.94,
+      "z_bounce_vs_random": -1.18
      },
      "placebo": {
-      "n": 2035,
+      "n": 2067,
       "cont": 0.522,
-      "bounce": 0.461,
+      "bounce": 0.462,
       "ambig": 0.015,
       "stall": 0.001,
-      "go_with_R": -0.023,
-      "fade_R": -0.145
+      "go_with_R": 0.006,
+      "fade_R": -0.114
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "overnight": {
      "real": {
-      "n": 74,
-      "cont": 0.432,
-      "bounce": 0.527,
-      "ambig": 0.041,
+      "n": 77,
+      "cont": 0.442,
+      "bounce": 0.519,
+      "ambig": 0.039,
       "stall": 0.0,
-      "go_with_R": -0.204,
-      "fade_R": -0.015,
-      "z_cont_vs_random": -1.46,
-      "z_bounce_vs_random": 0.99
+      "go_with_R": -0.156,
+      "fade_R": -0.0,
+      "z_cont_vs_random": -1.36,
+      "z_bounce_vs_random": 0.91
      },
      "placebo": {
-      "n": 6766,
-      "cont": 0.517,
-      "bounce": 0.469,
+      "n": 6879,
+      "cont": 0.52,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.034,
-      "fade_R": -0.13
+      "go_with_R": -0.0,
+      "fade_R": -0.105
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -383,47 +383,47 @@
      "real": {
       "n": 49,
       "cont": 0.51,
-      "bounce": 0.449,
-      "ambig": 0.041,
-      "stall": -0.0,
-      "go_with_R": -0.049,
-      "fade_R": -0.171,
-      "z_cont_vs_random": -0.13,
-      "z_bounce_vs_random": -0.27
+      "bounce": 0.429,
+      "ambig": 0.061,
+      "stall": 0.0,
+      "go_with_R": -0.019,
+      "fade_R": -0.182,
+      "z_cont_vs_random": -0.17,
+      "z_bounce_vs_random": -0.5
      },
      "placebo": {
-      "n": 4255,
-      "cont": 0.519,
-      "bounce": 0.468,
+      "n": 4322,
+      "cont": 0.522,
+      "bounce": 0.465,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.031,
-      "fade_R": -0.134
+      "go_with_R": 0.005,
+      "fade_R": -0.109
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 52,
-      "cont": 0.481,
-      "bounce": 0.5,
+      "n": 54,
+      "cont": 0.463,
+      "bounce": 0.519,
       "ambig": 0.019,
       "stall": -0.0,
-      "go_with_R": -0.108,
-      "fade_R": -0.069,
-      "z_cont_vs_random": -0.53,
-      "z_bounce_vs_random": 0.47
+      "go_with_R": -0.114,
+      "fade_R": -0.002,
+      "z_cont_vs_random": -0.8,
+      "z_bounce_vs_random": 0.76
      },
      "placebo": {
-      "n": 4546,
+      "n": 4624,
       "cont": 0.518,
       "bounce": 0.467,
       "ambig": 0.014,
       "stall": 0.001,
-      "go_with_R": -0.033,
-      "fade_R": -0.134
+      "go_with_R": -0.002,
+      "fade_R": -0.105
      },
-     "lean": "coin-flip"
+     "lean": "leans BOUNCE, but random prices do the same"
     }
    }
   },
@@ -432,120 +432,120 @@
    "tf": 5,
    "days": 3,
    "first": "2026-07-29",
-   "last": "2026-12-04T05:55",
+   "last": "2026-12-06T22:25",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 91,
-      "cont": 0.571,
-      "bounce": 0.407,
-      "ambig": 0.022,
-      "stall": 0.0,
-      "go_with_R": 0.074,
-      "fade_R": -0.256,
-      "z_cont_vs_random": 1.04,
-      "z_bounce_vs_random": -1.18
+      "n": 95,
+      "cont": 0.547,
+      "bounce": 0.432,
+      "ambig": 0.021,
+      "stall": -0.0,
+      "go_with_R": 0.055,
+      "fade_R": -0.176,
+      "z_cont_vs_random": 0.56,
+      "z_bounce_vs_random": -0.68
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "HVN": {
      "real": {
-      "n": 543,
-      "cont": 0.494,
-      "bounce": 0.488,
-      "ambig": 0.018,
+      "n": 553,
+      "cont": 0.497,
+      "bounce": 0.486,
+      "ambig": 0.016,
       "stall": -0.0,
-      "go_with_R": -0.082,
-      "fade_R": -0.093,
-      "z_cont_vs_random": -0.98,
-      "z_bounce_vs_random": 0.85
+      "go_with_R": -0.045,
+      "fade_R": -0.067,
+      "z_cont_vs_random": -0.95,
+      "z_bounce_vs_random": 0.86
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "coin-flip"
     },
     "POC": {
      "real": {
-      "n": 147,
-      "cont": 0.524,
-      "bounce": 0.469,
+      "n": 151,
+      "cont": 0.53,
+      "bounce": 0.464,
       "ambig": 0.007,
       "stall": -0.0,
-      "go_with_R": -0.022,
-      "fade_R": -0.131,
-      "z_cont_vs_random": 0.19,
-      "z_bounce_vs_random": 0.0
+      "go_with_R": 0.02,
+      "fade_R": -0.112,
+      "z_cont_vs_random": 0.29,
+      "z_bounce_vs_random": -0.07
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAH": {
      "real": {
-      "n": 100,
-      "cont": 0.53,
-      "bounce": 0.43,
-      "ambig": 0.04,
+      "n": 102,
+      "cont": 0.529,
+      "bounce": 0.431,
+      "ambig": 0.039,
       "stall": -0.0,
-      "go_with_R": -0.009,
-      "fade_R": -0.209,
-      "z_cont_vs_random": 0.28,
-      "z_bounce_vs_random": -0.77
+      "go_with_R": 0.019,
+      "fade_R": -0.177,
+      "z_cont_vs_random": 0.22,
+      "z_bounce_vs_random": -0.72
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAL": {
      "real": {
       "n": 144,
-      "cont": 0.5,
-      "bounce": 0.493,
+      "cont": 0.507,
+      "bounce": 0.486,
       "ambig": 0.007,
-      "stall": -0.0,
-      "go_with_R": -0.069,
-      "fade_R": -0.083,
-      "z_cont_vs_random": -0.38,
-      "z_bounce_vs_random": 0.57
+      "stall": 0.0,
+      "go_with_R": -0.026,
+      "fade_R": -0.067,
+      "z_cont_vs_random": -0.26,
+      "z_bounce_vs_random": 0.45
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "coin-flip"
     }
@@ -553,24 +553,24 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 91,
-      "cont": 0.571,
-      "bounce": 0.407,
-      "ambig": 0.022,
-      "stall": 0.0,
-      "go_with_R": 0.074,
-      "fade_R": -0.256,
-      "z_cont_vs_random": 1.04,
-      "z_bounce_vs_random": -1.18
+      "n": 95,
+      "cont": 0.547,
+      "bounce": 0.432,
+      "ambig": 0.021,
+      "stall": -0.0,
+      "go_with_R": 0.055,
+      "fade_R": -0.176,
+      "z_cont_vs_random": 0.56,
+      "z_bounce_vs_random": -0.68
      },
      "placebo": {
-      "n": 5813,
-      "cont": 0.516,
-      "bounce": 0.469,
+      "n": 5937,
+      "cont": 0.518,
+      "bounce": 0.467,
       "ambig": 0.013,
       "stall": 0.001,
-      "go_with_R": -0.036,
-      "fade_R": -0.129
+      "go_with_R": -0.002,
+      "fade_R": -0.104
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -581,88 +581,88 @@
       "bounce": 0.455,
       "ambig": 0.023,
       "stall": 0.0,
-      "go_with_R": -0.024,
-      "fade_R": -0.16,
+      "go_with_R": 0.006,
+      "fade_R": -0.13,
       "z_cont_vs_random": 0.25,
       "z_bounce_vs_random": -0.28
      },
      "placebo": {
-      "n": 2971,
+      "n": 2968,
       "cont": 0.504,
       "bounce": 0.476,
       "ambig": 0.019,
       "stall": 0.002,
-      "go_with_R": -0.061,
-      "fade_R": -0.115
+      "go_with_R": -0.03,
+      "fade_R": -0.086
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "range is TRENDING": {
      "real": {
-      "n": 47,
-      "cont": 0.617,
-      "bounce": 0.362,
-      "ambig": 0.021,
-      "stall": -0.0,
-      "go_with_R": 0.165,
-      "fade_R": -0.346,
-      "z_cont_vs_random": 1.2,
-      "z_bounce_vs_random": -1.36
+      "n": 51,
+      "cont": 0.569,
+      "bounce": 0.412,
+      "ambig": 0.02,
+      "stall": 0.0,
+      "go_with_R": 0.098,
+      "fade_R": -0.216,
+      "z_cont_vs_random": 0.51,
+      "z_bounce_vs_random": -0.67
      },
      "placebo": {
-      "n": 2842,
-      "cont": 0.529,
-      "bounce": 0.462,
+      "n": 2969,
+      "cont": 0.533,
+      "bounce": 0.459,
       "ambig": 0.008,
-      "stall": 0.0,
-      "go_with_R": -0.011,
-      "fade_R": -0.144
+      "stall": -0.0,
+      "go_with_R": 0.026,
+      "fade_R": -0.122
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived WITH the range's trend": {
      "real": {
-      "n": 18,
-      "cont": 0.611,
-      "bounce": 0.389,
+      "n": 20,
+      "cont": 0.55,
+      "bounce": 0.45,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": 0.153,
-      "fade_R": -0.292,
-      "z_cont_vs_random": 0.78,
-      "z_bounce_vs_random": -0.69
+      "go_with_R": 0.061,
+      "fade_R": -0.139,
+      "z_cont_vs_random": 0.2,
+      "z_bounce_vs_random": -0.11
      },
      "placebo": {
-      "n": 1202,
-      "cont": 0.519,
-      "bounce": 0.471,
-      "ambig": 0.009,
-      "stall": 0.001,
-      "go_with_R": -0.03,
-      "fade_R": -0.127
+      "n": 1277,
+      "cont": 0.528,
+      "bounce": 0.462,
+      "ambig": 0.01,
+      "stall": -0.0,
+      "go_with_R": 0.016,
+      "fade_R": -0.115
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived AGAINST the range's trend": {
      "real": {
-      "n": 29,
-      "cont": 0.621,
-      "bounce": 0.345,
-      "ambig": 0.034,
+      "n": 31,
+      "cont": 0.581,
+      "bounce": 0.387,
+      "ambig": 0.032,
       "stall": -0.0,
-      "go_with_R": 0.172,
-      "fade_R": -0.38,
-      "z_cont_vs_random": 0.9,
-      "z_bounce_vs_random": -1.19
+      "go_with_R": 0.122,
+      "fade_R": -0.265,
+      "z_cont_vs_random": 0.49,
+      "z_bounce_vs_random": -0.76
      },
      "placebo": {
-      "n": 1640,
+      "n": 1692,
       "cont": 0.537,
       "bounce": 0.456,
       "ambig": 0.007,
-      "stall": -0.0,
-      "go_with_R": 0.004,
-      "fade_R": -0.157
+      "stall": 0.0,
+      "go_with_R": 0.034,
+      "fade_R": -0.127
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -673,180 +673,180 @@
       "bounce": 0.462,
       "ambig": 0.019,
       "stall": -0.0,
-      "go_with_R": -0.031,
-      "fade_R": -0.146,
-      "z_cont_vs_random": 0.09,
-      "z_bounce_vs_random": -0.1
+      "go_with_R": -0.001,
+      "fade_R": -0.116,
+      "z_cont_vs_random": 0.04,
+      "z_bounce_vs_random": -0.06
      },
      "placebo": {
-      "n": 3097,
-      "cont": 0.513,
-      "bounce": 0.469,
+      "n": 3132,
+      "cont": 0.516,
+      "bounce": 0.466,
       "ambig": 0.016,
-      "stall": 0.002,
-      "go_with_R": -0.042,
-      "fade_R": -0.129
+      "stall": 0.001,
+      "go_with_R": -0.006,
+      "fade_R": -0.106
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 39,
-      "cont": 0.641,
-      "bounce": 0.333,
-      "ambig": 0.026,
+      "n": 43,
+      "cont": 0.581,
+      "bounce": 0.395,
+      "ambig": 0.023,
       "stall": -0.0,
-      "go_with_R": 0.213,
-      "fade_R": -0.403,
-      "z_cont_vs_random": 1.5,
-      "z_bounce_vs_random": -1.7
+      "go_with_R": 0.123,
+      "fade_R": -0.249,
+      "z_cont_vs_random": 0.79,
+      "z_bounce_vs_random": -0.97
      },
      "placebo": {
-      "n": 2716,
+      "n": 2805,
       "cont": 0.52,
-      "bounce": 0.47,
+      "bounce": 0.469,
       "ambig": 0.01,
       "stall": 0.0,
-      "go_with_R": -0.03,
-      "fade_R": -0.129
+      "go_with_R": 0.002,
+      "fade_R": -0.101
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "high relative volume (>1.5x)": {
      "real": {
-      "n": 53,
-      "cont": 0.623,
-      "bounce": 0.358,
-      "ambig": 0.019,
+      "n": 55,
+      "cont": 0.618,
+      "bounce": 0.364,
+      "ambig": 0.018,
       "stall": 0.0,
-      "go_with_R": 0.176,
-      "fade_R": -0.352,
-      "z_cont_vs_random": 0.74,
-      "z_bounce_vs_random": -0.71
+      "go_with_R": 0.197,
+      "fade_R": -0.312,
+      "z_cont_vs_random": 0.67,
+      "z_bounce_vs_random": -0.61
      },
      "placebo": {
-      "n": 3292,
-      "cont": 0.572,
-      "bounce": 0.406,
-      "ambig": 0.021,
+      "n": 3371,
+      "cont": 0.573,
+      "bounce": 0.405,
+      "ambig": 0.02,
       "stall": 0.001,
-      "go_with_R": 0.075,
-      "fade_R": -0.255
+      "go_with_R": 0.109,
+      "fade_R": -0.228
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "normal volume": {
      "real": {
-      "n": 38,
-      "cont": 0.5,
-      "bounce": 0.474,
-      "ambig": 0.026,
+      "n": 40,
+      "cont": 0.45,
+      "bounce": 0.525,
+      "ambig": 0.025,
       "stall": 0.0,
-      "go_with_R": -0.069,
-      "fade_R": -0.122,
-      "z_cont_vs_random": 0.7,
-      "z_bounce_vs_random": -0.96
+      "go_with_R": -0.139,
+      "fade_R": 0.011,
+      "z_cont_vs_random": 0.05,
+      "z_bounce_vs_random": -0.3
      },
      "placebo": {
-      "n": 2521,
-      "cont": 0.443,
-      "bounce": 0.552,
+      "n": 2566,
+      "cont": 0.446,
+      "bounce": 0.549,
       "ambig": 0.004,
-      "stall": 0.001,
-      "go_with_R": -0.182,
-      "fade_R": 0.035
+      "stall": 0.0,
+      "go_with_R": -0.147,
+      "fade_R": 0.06
      },
-     "lean": "coin-flip"
+     "lean": "leans BOUNCE, but random prices do the same"
     },
     "regular hours": {
      "real": {
-      "n": 31,
-      "cont": 0.516,
-      "bounce": 0.484,
+      "n": 32,
+      "cont": 0.5,
+      "bounce": 0.5,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.037,
-      "fade_R": -0.102,
-      "z_cont_vs_random": 0.03,
-      "z_bounce_vs_random": 0.18
+      "go_with_R": -0.039,
+      "fade_R": -0.039,
+      "z_cont_vs_random": -0.18,
+      "z_bounce_vs_random": 0.39
      },
      "placebo": {
-      "n": 1401,
-      "cont": 0.513,
-      "bounce": 0.468,
-      "ambig": 0.015,
-      "stall": 0.004,
-      "go_with_R": -0.039,
-      "fade_R": -0.129
+      "n": 1446,
+      "cont": 0.516,
+      "bounce": 0.465,
+      "ambig": 0.016,
+      "stall": 0.003,
+      "go_with_R": -0.004,
+      "fade_R": -0.107
      },
      "lean": "coin-flip"
     },
     "overnight": {
      "real": {
-      "n": 60,
-      "cont": 0.6,
-      "bounce": 0.367,
-      "ambig": 0.033,
+      "n": 63,
+      "cont": 0.571,
+      "bounce": 0.397,
+      "ambig": 0.032,
       "stall": 0.0,
-      "go_with_R": 0.131,
-      "fade_R": -0.336,
-      "z_cont_vs_random": 1.28,
-      "z_bounce_vs_random": -1.59
+      "go_with_R": 0.103,
+      "fade_R": -0.246,
+      "z_cont_vs_random": 0.82,
+      "z_bounce_vs_random": -1.12
      },
      "placebo": {
-      "n": 4412,
-      "cont": 0.517,
-      "bounce": 0.47,
+      "n": 4491,
+      "cont": 0.519,
+      "bounce": 0.468,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": -0.035,
-      "fade_R": -0.129
+      "go_with_R": -0.001,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "falling into it (support test)": {
      "real": {
-      "n": 52,
-      "cont": 0.5,
-      "bounce": 0.462,
-      "ambig": 0.038,
+      "n": 54,
+      "cont": 0.463,
+      "bounce": 0.5,
+      "ambig": 0.037,
       "stall": -0.0,
-      "go_with_R": -0.069,
-      "fade_R": -0.146,
-      "z_cont_vs_random": -0.24,
-      "z_bounce_vs_random": -0.09
+      "go_with_R": -0.114,
+      "fade_R": -0.039,
+      "z_cont_vs_random": -0.8,
+      "z_bounce_vs_random": 0.5
      },
      "placebo": {
-      "n": 2824,
-      "cont": 0.517,
-      "bounce": 0.468,
+      "n": 2872,
+      "cont": 0.518,
+      "bounce": 0.466,
       "ambig": 0.014,
       "stall": 0.002,
-      "go_with_R": -0.034,
-      "fade_R": -0.132
+      "go_with_R": -0.002,
+      "fade_R": -0.105
      },
      "lean": "coin-flip"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 39,
-      "cont": 0.667,
-      "bounce": 0.333,
+      "n": 41,
+      "cont": 0.659,
+      "bounce": 0.341,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.264,
-      "fade_R": -0.403,
-      "z_cont_vs_random": 1.88,
-      "z_bounce_vs_random": -1.72
+      "stall": -0.0,
+      "go_with_R": 0.278,
+      "fade_R": -0.357,
+      "z_cont_vs_random": 1.78,
+      "z_bounce_vs_random": -1.63
      },
      "placebo": {
-      "n": 2989,
-      "cont": 0.516,
-      "bounce": 0.471,
+      "n": 3065,
+      "cont": 0.519,
+      "bounce": 0.469,
       "ambig": 0.013,
-      "stall": 0.0,
-      "go_with_R": -0.038,
-      "fade_R": -0.127
+      "stall": -0.0,
+      "go_with_R": -0.002,
+      "fade_R": -0.102
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -857,120 +857,120 @@
    "tf": 5,
    "days": 5,
    "first": "2026-07-29",
-   "last": "2026-12-04T05:55",
+   "last": "2026-12-06T22:25",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 96,
-      "cont": 0.594,
-      "bounce": 0.396,
+      "n": 97,
+      "cont": 0.588,
+      "bounce": 0.402,
       "ambig": 0.01,
-      "stall": 0.0,
-      "go_with_R": 0.118,
-      "fade_R": -0.278,
-      "z_cont_vs_random": 1.55,
-      "z_bounce_vs_random": -1.44
+      "stall": -0.0,
+      "go_with_R": 0.136,
+      "fade_R": -0.235,
+      "z_cont_vs_random": 1.39,
+      "z_bounce_vs_random": -1.29
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "HVN": {
      "real": {
-      "n": 510,
-      "cont": 0.486,
-      "bounce": 0.498,
-      "ambig": 0.016,
+      "n": 524,
+      "cont": 0.477,
+      "bounce": 0.508,
+      "ambig": 0.015,
       "stall": -0.0,
-      "go_with_R": -0.097,
-      "fade_R": -0.073,
-      "z_cont_vs_random": -1.2,
-      "z_bounce_vs_random": 1.2
+      "go_with_R": -0.085,
+      "fade_R": -0.024,
+      "z_cont_vs_random": -1.74,
+      "z_bounce_vs_random": 1.75
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "coin-flip"
     },
     "POC": {
      "real": {
-      "n": 106,
-      "cont": 0.491,
-      "bounce": 0.509,
+      "n": 111,
+      "cont": 0.505,
+      "bounce": 0.495,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.088,
-      "fade_R": -0.05,
-      "z_cont_vs_random": -0.47,
-      "z_bounce_vs_random": 0.8
+      "go_with_R": -0.03,
+      "fade_R": -0.048,
+      "z_cont_vs_random": -0.25,
+      "z_bounce_vs_random": 0.56
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "coin-flip"
     },
     "VAH": {
      "real": {
-      "n": 62,
-      "cont": 0.516,
-      "bounce": 0.419,
-      "ambig": 0.065,
+      "n": 63,
+      "cont": 0.524,
+      "bounce": 0.413,
+      "ambig": 0.063,
       "stall": 0.0,
-      "go_with_R": -0.037,
-      "fade_R": -0.231,
-      "z_cont_vs_random": 0.03,
-      "z_bounce_vs_random": -0.8
+      "go_with_R": 0.008,
+      "fade_R": -0.214,
+      "z_cont_vs_random": 0.11,
+      "z_bounce_vs_random": -0.87
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAL": {
      "real": {
-      "n": 115,
-      "cont": 0.53,
-      "bounce": 0.452,
-      "ambig": 0.017,
-      "stall": -0.0,
-      "go_with_R": -0.008,
-      "fade_R": -0.165,
-      "z_cont_vs_random": 0.34,
-      "z_bounce_vs_random": -0.38
+      "n": 114,
+      "cont": 0.526,
+      "bounce": 0.456,
+      "ambig": 0.018,
+      "stall": 0.0,
+      "go_with_R": 0.013,
+      "fade_R": -0.127,
+      "z_cont_vs_random": 0.19,
+      "z_bounce_vs_random": -0.25
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -978,47 +978,47 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 96,
-      "cont": 0.594,
-      "bounce": 0.396,
+      "n": 97,
+      "cont": 0.588,
+      "bounce": 0.402,
       "ambig": 0.01,
-      "stall": 0.0,
-      "go_with_R": 0.118,
-      "fade_R": -0.278,
-      "z_cont_vs_random": 1.55,
-      "z_bounce_vs_random": -1.44
+      "stall": -0.0,
+      "go_with_R": 0.136,
+      "fade_R": -0.235,
+      "z_cont_vs_random": 1.39,
+      "z_bounce_vs_random": -1.29
      },
      "placebo": {
-      "n": 4835,
-      "cont": 0.514,
-      "bounce": 0.47,
-      "ambig": 0.016,
-      "stall": 0.001,
-      "go_with_R": -0.042,
-      "fade_R": -0.128
+      "n": 5028,
+      "cont": 0.517,
+      "bounce": 0.468,
+      "ambig": 0.015,
+      "stall": 0.0,
+      "go_with_R": -0.005,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "range is BALANCED": {
      "real": {
-      "n": 65,
-      "cont": 0.538,
-      "bounce": 0.446,
+      "n": 66,
+      "cont": 0.53,
+      "bounce": 0.455,
       "ambig": 0.015,
       "stall": 0.0,
-      "go_with_R": 0.008,
-      "fade_R": -0.177,
-      "z_cont_vs_random": 0.34,
-      "z_bounce_vs_random": -0.32
+      "go_with_R": 0.021,
+      "fade_R": -0.13,
+      "z_cont_vs_random": 0.11,
+      "z_bounce_vs_random": -0.1
      },
      "placebo": {
-      "n": 3002,
-      "cont": 0.517,
-      "bounce": 0.466,
-      "ambig": 0.016,
+      "n": 3149,
+      "cont": 0.523,
+      "bounce": 0.461,
+      "ambig": 0.015,
       "stall": 0.001,
-      "go_with_R": -0.034,
-      "fade_R": -0.136
+      "go_with_R": 0.008,
+      "fade_R": -0.116
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1029,21 +1029,21 @@
       "bounce": 0.29,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": 0.35,
-      "fade_R": -0.489,
-      "z_cont_vs_random": 2.23,
-      "z_bounce_vs_random": -2.06
+      "go_with_R": 0.38,
+      "fade_R": -0.459,
+      "z_cont_vs_random": 2.24,
+      "z_bounce_vs_random": -2.09
      },
      "placebo": {
-      "n": 1833,
-      "cont": 0.508,
-      "bounce": 0.476,
-      "ambig": 0.016,
+      "n": 1879,
+      "cont": 0.507,
+      "bounce": 0.479,
+      "ambig": 0.014,
       "stall": -0.0,
-      "go_with_R": -0.053,
-      "fade_R": -0.117
+      "go_with_R": -0.026,
+      "fade_R": -0.081
      },
-     "lean": "leans CONTINUATION (hint only: z 2.23 < luck bar 3.33)"
+     "lean": "leans CONTINUATION (hint only: z 2.24 < luck bar 3.33)"
     },
     "arrived WITH the range's trend": {
      "real": {
@@ -1052,19 +1052,19 @@
       "bounce": 0.167,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": 0.597,
-      "fade_R": -0.736,
+      "go_with_R": 0.627,
+      "fade_R": -0.706,
       "z_cont_vs_random": 2.28,
-      "z_bounce_vs_random": -2.18
+      "z_bounce_vs_random": -2.2
      },
      "placebo": {
-      "n": 809,
+      "n": 832,
       "cont": 0.502,
-      "bounce": 0.483,
-      "ambig": 0.015,
+      "bounce": 0.486,
+      "ambig": 0.012,
       "stall": 0.0,
-      "go_with_R": -0.066,
-      "fade_R": -0.103
+      "go_with_R": -0.035,
+      "fade_R": -0.068
      },
      "lean": "too few touches"
     },
@@ -1075,19 +1075,19 @@
       "bounce": 0.368,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.194,
-      "fade_R": -0.332,
-      "z_cont_vs_random": 1.03,
-      "z_bounce_vs_random": -0.89
+      "go_with_R": 0.224,
+      "fade_R": -0.303,
+      "z_cont_vs_random": 1.05,
+      "z_bounce_vs_random": -0.92
      },
      "placebo": {
-      "n": 1024,
-      "cont": 0.513,
-      "bounce": 0.471,
-      "ambig": 0.017,
+      "n": 1047,
+      "cont": 0.51,
+      "bounce": 0.474,
+      "ambig": 0.016,
       "stall": 0.0,
-      "go_with_R": -0.044,
-      "fade_R": -0.128
+      "go_with_R": -0.019,
+      "fade_R": -0.092
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1098,65 +1098,65 @@
       "bounce": 0.368,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.194,
-      "fade_R": -0.332,
-      "z_cont_vs_random": 1.56,
-      "z_bounce_vs_random": -1.28
+      "go_with_R": 0.224,
+      "fade_R": -0.303,
+      "z_cont_vs_random": 1.48,
+      "z_bounce_vs_random": -1.25
      },
      "placebo": {
-      "n": 2773,
-      "cont": 0.528,
-      "bounce": 0.453,
-      "ambig": 0.017,
+      "n": 2866,
+      "cont": 0.533,
+      "bounce": 0.451,
+      "ambig": 0.016,
       "stall": 0.001,
-      "go_with_R": -0.012,
-      "fade_R": -0.162
+      "go_with_R": 0.027,
+      "fade_R": -0.137
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 39,
-      "cont": 0.538,
-      "bounce": 0.436,
-      "ambig": 0.026,
-      "stall": 0.0,
-      "go_with_R": 0.008,
-      "fade_R": -0.197,
-      "z_cont_vs_random": 0.54,
-      "z_bounce_vs_random": -0.71
+      "n": 40,
+      "cont": 0.525,
+      "bounce": 0.45,
+      "ambig": 0.025,
+      "stall": -0.0,
+      "go_with_R": 0.011,
+      "fade_R": -0.139,
+      "z_cont_vs_random": 0.36,
+      "z_bounce_vs_random": -0.51
      },
      "placebo": {
-      "n": 2062,
-      "cont": 0.494,
-      "bounce": 0.493,
-      "ambig": 0.014,
-      "stall": -0.0,
-      "go_with_R": -0.082,
-      "fade_R": -0.084
+      "n": 2162,
+      "cont": 0.496,
+      "bounce": 0.491,
+      "ambig": 0.013,
+      "stall": 0.0,
+      "go_with_R": -0.047,
+      "fade_R": -0.058
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "high relative volume (>1.5x)": {
      "real": {
-      "n": 56,
-      "cont": 0.625,
-      "bounce": 0.357,
+      "n": 57,
+      "cont": 0.614,
+      "bounce": 0.368,
       "ambig": 0.018,
-      "stall": -0.0,
-      "go_with_R": 0.181,
-      "fade_R": -0.355,
-      "z_cont_vs_random": 0.96,
-      "z_bounce_vs_random": -0.89
+      "stall": 0.0,
+      "go_with_R": 0.189,
+      "fade_R": -0.303,
+      "z_cont_vs_random": 0.69,
+      "z_bounce_vs_random": -0.64
      },
      "placebo": {
-      "n": 2762,
-      "cont": 0.561,
-      "bounce": 0.416,
-      "ambig": 0.023,
+      "n": 2855,
+      "cont": 0.568,
+      "bounce": 0.41,
+      "ambig": 0.021,
       "stall": 0.001,
-      "go_with_R": 0.053,
-      "fade_R": -0.237
+      "go_with_R": 0.098,
+      "fade_R": -0.218
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1167,19 +1167,19 @@
       "bounce": 0.45,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.169,
-      "z_cont_vs_random": 1.25,
-      "z_bounce_vs_random": -1.17
+      "go_with_R": 0.061,
+      "fade_R": -0.139,
+      "z_cont_vs_random": 1.26,
+      "z_bounce_vs_random": -1.18
      },
      "placebo": {
-      "n": 2073,
-      "cont": 0.451,
-      "bounce": 0.543,
+      "n": 2173,
+      "cont": 0.45,
+      "bounce": 0.544,
       "ambig": 0.006,
-      "stall": 0.0,
-      "go_with_R": -0.168,
-      "fade_R": 0.017
+      "stall": -0.0,
+      "go_with_R": -0.14,
+      "fade_R": 0.048
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1190,44 +1190,44 @@
       "bounce": 0.514,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.098,
-      "fade_R": -0.041,
-      "z_cont_vs_random": -0.59,
-      "z_bounce_vs_random": 0.79
+      "go_with_R": -0.068,
+      "fade_R": -0.011,
+      "z_cont_vs_random": -0.67,
+      "z_bounce_vs_random": 0.88
      },
      "placebo": {
-      "n": 1273,
-      "cont": 0.536,
-      "bounce": 0.447,
-      "ambig": 0.016,
+      "n": 1305,
+      "cont": 0.543,
+      "bounce": 0.439,
+      "ambig": 0.017,
       "stall": 0.002,
-      "go_with_R": 0.004,
-      "fade_R": -0.174
+      "go_with_R": 0.047,
+      "fade_R": -0.16
      },
      "lean": "coin-flip"
     },
     "overnight": {
      "real": {
-      "n": 61,
-      "cont": 0.656,
-      "bounce": 0.328,
+      "n": 62,
+      "cont": 0.645,
+      "bounce": 0.339,
       "ambig": 0.016,
       "stall": 0.0,
-      "go_with_R": 0.242,
-      "fade_R": -0.414,
-      "z_cont_vs_random": 2.32,
-      "z_bounce_vs_random": -2.33
+      "go_with_R": 0.251,
+      "fade_R": -0.362,
+      "z_cont_vs_random": 2.14,
+      "z_bounce_vs_random": -2.17
      },
      "placebo": {
-      "n": 3562,
-      "cont": 0.506,
+      "n": 3723,
+      "cont": 0.508,
       "bounce": 0.478,
-      "ambig": 0.016,
+      "ambig": 0.014,
       "stall": 0.0,
-      "go_with_R": -0.058,
-      "fade_R": -0.112
+      "go_with_R": -0.023,
+      "fade_R": -0.083
      },
-     "lean": "leans CONTINUATION (hint only: z 2.32 < luck bar 3.33)"
+     "lean": "leans CONTINUATION (hint only: z 2.14 < luck bar 3.33)"
     },
     "falling into it (support test)": {
      "real": {
@@ -1236,44 +1236,44 @@
       "bounce": 0.302,
       "ambig": 0.023,
       "stall": 0.0,
-      "go_with_R": 0.28,
-      "fade_R": -0.465,
-      "z_cont_vs_random": 2.08,
-      "z_bounce_vs_random": -2.18
+      "go_with_R": 0.309,
+      "fade_R": -0.435,
+      "z_cont_vs_random": 2.03,
+      "z_bounce_vs_random": -2.14
      },
      "placebo": {
-      "n": 2411,
-      "cont": 0.514,
-      "bounce": 0.469,
-      "ambig": 0.016,
+      "n": 2502,
+      "cont": 0.518,
+      "bounce": 0.466,
+      "ambig": 0.015,
       "stall": 0.001,
-      "go_with_R": -0.04,
-      "fade_R": -0.13
+      "go_with_R": -0.002,
+      "fade_R": -0.107
      },
-     "lean": "leans CONTINUATION (hint only: z 2.08 < luck bar 3.33)"
+     "lean": "leans CONTINUATION (hint only: z 2.03 < luck bar 3.33)"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 53,
-      "cont": 0.528,
-      "bounce": 0.472,
+      "n": 54,
+      "cont": 0.519,
+      "bounce": 0.481,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.126,
-      "z_cont_vs_random": 0.22,
-      "z_bounce_vs_random": 0.01
+      "go_with_R": -0.002,
+      "fade_R": -0.076,
+      "z_cont_vs_random": 0.04,
+      "z_bounce_vs_random": 0.16
      },
      "placebo": {
-      "n": 2424,
-      "cont": 0.513,
-      "bounce": 0.471,
-      "ambig": 0.016,
-      "stall": 0.0,
-      "go_with_R": -0.043,
-      "fade_R": -0.127
+      "n": 2526,
+      "cont": 0.516,
+      "bounce": 0.47,
+      "ambig": 0.014,
+      "stall": -0.0,
+      "go_with_R": -0.008,
+      "fade_R": -0.1
      },
-     "lean": "leans CONTINUATION, but random prices do the same"
+     "lean": "coin-flip"
     }
    }
   },
@@ -1282,51 +1282,51 @@
    "tf": 5,
    "days": 10,
    "first": "2026-07-29",
-   "last": "2026-12-04T05:55",
+   "last": "2026-12-06T22:25",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 57,
-      "cont": 0.474,
-      "bounce": 0.526,
+      "n": 58,
+      "cont": 0.466,
+      "bounce": 0.534,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.122,
-      "fade_R": -0.017,
-      "z_cont_vs_random": -0.6,
-      "z_bounce_vs_random": 0.87
+      "go_with_R": -0.108,
+      "fade_R": 0.03,
+      "z_cont_vs_random": -0.71,
+      "z_bounce_vs_random": 0.98
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "HVN": {
      "real": {
-      "n": 410,
-      "cont": 0.493,
-      "bounce": 0.502,
+      "n": 417,
+      "cont": 0.487,
+      "bounce": 0.508,
       "ambig": 0.005,
-      "stall": 0.0,
-      "go_with_R": -0.084,
-      "fade_R": -0.064,
-      "z_cont_vs_random": -0.81,
-      "z_bounce_vs_random": 1.31
+      "stall": -0.0,
+      "go_with_R": -0.066,
+      "fade_R": -0.023,
+      "z_cont_vs_random": -1.01,
+      "z_bounce_vs_random": 1.51
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "coin-flip"
     },
@@ -1337,65 +1337,65 @@
       "bounce": 0.549,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": -0.168,
-      "fade_R": 0.029,
-      "z_cont_vs_random": -1.05,
-      "z_bounce_vs_random": 1.35
+      "go_with_R": -0.138,
+      "fade_R": 0.059,
+      "z_cont_vs_random": -1.04,
+      "z_bounce_vs_random": 1.34
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "VAH": {
      "real": {
-      "n": 35,
-      "cont": 0.6,
-      "bounce": 0.4,
+      "n": 36,
+      "cont": 0.611,
+      "bounce": 0.389,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.131,
-      "fade_R": -0.269,
-      "z_cont_vs_random": 1.01,
-      "z_bounce_vs_random": -0.8
+      "stall": -0.0,
+      "go_with_R": 0.183,
+      "fade_R": -0.262,
+      "z_cont_vs_random": 1.17,
+      "z_bounce_vs_random": -0.96
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAL": {
      "real": {
-      "n": 95,
-      "cont": 0.526,
-      "bounce": 0.442,
+      "n": 96,
+      "cont": 0.531,
+      "bounce": 0.438,
       "ambig": 0.021,
-      "stall": 0.011,
-      "go_with_R": -0.006,
-      "fade_R": -0.175,
-      "z_cont_vs_random": 0.23,
-      "z_bounce_vs_random": -0.5
+      "stall": 0.01,
+      "go_with_R": 0.033,
+      "fade_R": -0.154,
+      "z_cont_vs_random": 0.35,
+      "z_bounce_vs_random": -0.6
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -1403,47 +1403,47 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 57,
-      "cont": 0.474,
-      "bounce": 0.526,
+      "n": 58,
+      "cont": 0.466,
+      "bounce": 0.534,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.122,
-      "fade_R": -0.017,
-      "z_cont_vs_random": -0.6,
-      "z_bounce_vs_random": 0.87
+      "go_with_R": -0.108,
+      "fade_R": 0.03,
+      "z_cont_vs_random": -0.71,
+      "z_bounce_vs_random": 0.98
      },
      "placebo": {
-      "n": 3643,
-      "cont": 0.514,
-      "bounce": 0.468,
-      "ambig": 0.018,
+      "n": 3669,
+      "cont": 0.513,
+      "bounce": 0.469,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.041,
-      "fade_R": -0.132
+      "go_with_R": -0.012,
+      "fade_R": -0.102
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "range is BALANCED": {
      "real": {
-      "n": 40,
-      "cont": 0.425,
-      "bounce": 0.575,
+      "n": 41,
+      "cont": 0.415,
+      "bounce": 0.585,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.219,
-      "fade_R": 0.081,
-      "z_cont_vs_random": -1.14,
-      "z_bounce_vs_random": 1.38
+      "go_with_R": -0.21,
+      "fade_R": 0.131,
+      "z_cont_vs_random": -1.28,
+      "z_bounce_vs_random": 1.53
      },
      "placebo": {
-      "n": 2094,
+      "n": 2109,
       "cont": 0.516,
       "bounce": 0.465,
-      "ambig": 0.019,
-      "stall": -0.0,
-      "go_with_R": -0.037,
-      "fade_R": -0.139
+      "ambig": 0.018,
+      "stall": 0.0,
+      "go_with_R": -0.007,
+      "fade_R": -0.109
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -1454,19 +1454,19 @@
       "bounce": 0.412,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.107,
-      "fade_R": -0.246,
-      "z_cont_vs_random": 0.63,
-      "z_bounce_vs_random": -0.5
+      "go_with_R": 0.137,
+      "fade_R": -0.216,
+      "z_cont_vs_random": 0.64,
+      "z_bounce_vs_random": -0.51
      },
      "placebo": {
-      "n": 1549,
-      "cont": 0.511,
-      "bounce": 0.473,
+      "n": 1560,
+      "cont": 0.51,
+      "bounce": 0.474,
       "ambig": 0.016,
       "stall": 0.001,
-      "go_with_R": -0.047,
-      "fade_R": -0.124
+      "go_with_R": -0.02,
+      "fade_R": -0.091
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1477,19 +1477,19 @@
       "bounce": 0.429,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.074,
-      "fade_R": -0.212,
-      "z_cont_vs_random": 0.38,
-      "z_bounce_vs_random": -0.28
+      "go_with_R": 0.103,
+      "fade_R": -0.182,
+      "z_cont_vs_random": 0.37,
+      "z_bounce_vs_random": -0.27
      },
      "placebo": {
-      "n": 662,
-      "cont": 0.498,
-      "bounce": 0.482,
+      "n": 668,
+      "cont": 0.5,
+      "bounce": 0.481,
       "ambig": 0.018,
-      "stall": 0.002,
-      "go_with_R": -0.071,
-      "fade_R": -0.104
+      "stall": 0.001,
+      "go_with_R": -0.038,
+      "fade_R": -0.077
      },
      "lean": "too few touches"
     },
@@ -1500,19 +1500,19 @@
       "bounce": 0.4,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.131,
-      "fade_R": -0.269,
-      "z_cont_vs_random": 0.5,
-      "z_bounce_vs_random": -0.42
+      "go_with_R": 0.161,
+      "fade_R": -0.239,
+      "z_cont_vs_random": 0.52,
+      "z_bounce_vs_random": -0.43
      },
      "placebo": {
-      "n": 887,
-      "cont": 0.52,
-      "bounce": 0.466,
+      "n": 892,
+      "cont": 0.517,
+      "bounce": 0.469,
       "ambig": 0.015,
-      "stall": 0.0,
-      "go_with_R": -0.03,
-      "fade_R": -0.138
+      "stall": -0.0,
+      "go_with_R": -0.006,
+      "fade_R": -0.102
      },
      "lean": "too few touches"
     },
@@ -1523,65 +1523,65 @@
       "bounce": 0.417,
       "ambig": 0.0,
       "stall": -0.0,
-      "go_with_R": 0.097,
-      "fade_R": -0.236,
-      "z_cont_vs_random": 0.58,
-      "z_bounce_vs_random": -0.46
+      "go_with_R": 0.127,
+      "fade_R": -0.206,
+      "z_cont_vs_random": 0.59,
+      "z_bounce_vs_random": -0.47
      },
      "placebo": {
-      "n": 2083,
-      "cont": 0.524,
-      "bounce": 0.464,
+      "n": 2095,
+      "cont": 0.523,
+      "bounce": 0.465,
       "ambig": 0.012,
-      "stall": -0.0,
-      "go_with_R": -0.022,
-      "fade_R": -0.141
+      "stall": 0.0,
+      "go_with_R": 0.006,
+      "fade_R": -0.11
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 33,
-      "cont": 0.394,
-      "bounce": 0.606,
+      "n": 34,
+      "cont": 0.382,
+      "bounce": 0.618,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.281,
-      "fade_R": 0.143,
-      "z_cont_vs_random": -1.22,
-      "z_bounce_vs_random": 1.5
+      "go_with_R": -0.275,
+      "fade_R": 0.196,
+      "z_cont_vs_random": -1.37,
+      "z_bounce_vs_random": 1.66
      },
      "placebo": {
-      "n": 1560,
+      "n": 1574,
       "cont": 0.501,
       "bounce": 0.474,
-      "ambig": 0.025,
+      "ambig": 0.024,
       "stall": 0.001,
-      "go_with_R": -0.067,
-      "fade_R": -0.121
+      "go_with_R": -0.036,
+      "fade_R": -0.091
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "high relative volume (>1.5x)": {
      "real": {
-      "n": 36,
-      "cont": 0.583,
-      "bounce": 0.417,
+      "n": 37,
+      "cont": 0.568,
+      "bounce": 0.432,
       "ambig": 0.0,
-      "stall": -0.0,
-      "go_with_R": 0.097,
-      "fade_R": -0.236,
-      "z_cont_vs_random": 0.2,
-      "z_bounce_vs_random": 0.1
+      "stall": 0.0,
+      "go_with_R": 0.096,
+      "fade_R": -0.175,
+      "z_cont_vs_random": 0.04,
+      "z_bounce_vs_random": 0.26
      },
      "placebo": {
-      "n": 2008,
-      "cont": 0.566,
-      "bounce": 0.409,
+      "n": 2023,
+      "cont": 0.565,
+      "bounce": 0.411,
       "ambig": 0.024,
       "stall": 0.0,
-      "go_with_R": 0.064,
-      "fade_R": -0.25
+      "go_with_R": 0.09,
+      "fade_R": -0.216
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1592,19 +1592,19 @@
       "bounce": 0.714,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.498,
-      "fade_R": 0.359,
-      "z_cont_vs_random": -1.5,
-      "z_bounce_vs_random": 1.58
+      "go_with_R": -0.468,
+      "fade_R": 0.389,
+      "z_cont_vs_random": -1.51,
+      "z_bounce_vs_random": 1.6
      },
      "placebo": {
-      "n": 1635,
-      "cont": 0.45,
-      "bounce": 0.541,
+      "n": 1646,
+      "cont": 0.451,
+      "bounce": 0.539,
       "ambig": 0.01,
-      "stall": 0.0,
-      "go_with_R": -0.17,
-      "fade_R": 0.012
+      "stall": -0.0,
+      "go_with_R": -0.138,
+      "fade_R": 0.04
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -1615,42 +1615,42 @@
       "bounce": 0.812,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.694,
-      "fade_R": 0.556,
-      "z_cont_vs_random": -2.51,
-      "z_bounce_vs_random": 2.71
+      "go_with_R": -0.664,
+      "fade_R": 0.586,
+      "z_cont_vs_random": -2.52,
+      "z_bounce_vs_random": 2.72
      },
      "placebo": {
-      "n": 1010,
-      "cont": 0.504,
-      "bounce": 0.471,
+      "n": 1015,
+      "cont": 0.505,
+      "bounce": 0.47,
       "ambig": 0.024,
       "stall": 0.001,
-      "go_with_R": -0.06,
-      "fade_R": -0.126
+      "go_with_R": -0.028,
+      "fade_R": -0.099
      },
-     "lean": "leans BOUNCE (hint only: z 2.71 < luck bar 3.33)"
+     "lean": "leans BOUNCE (hint only: z 2.72 < luck bar 3.33)"
     },
     "overnight": {
      "real": {
-      "n": 41,
-      "cont": 0.585,
-      "bounce": 0.415,
+      "n": 42,
+      "cont": 0.571,
+      "bounce": 0.429,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.101,
-      "fade_R": -0.24,
-      "z_cont_vs_random": 0.85,
-      "z_bounce_vs_random": -0.66
+      "go_with_R": 0.103,
+      "fade_R": -0.182,
+      "z_cont_vs_random": 0.69,
+      "z_bounce_vs_random": -0.5
      },
      "placebo": {
-      "n": 2633,
-      "cont": 0.518,
-      "bounce": 0.467,
+      "n": 2654,
+      "cont": 0.517,
+      "bounce": 0.468,
       "ambig": 0.015,
       "stall": 0.0,
-      "go_with_R": -0.034,
-      "fade_R": -0.135
+      "go_with_R": -0.006,
+      "fade_R": -0.103
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1661,42 +1661,42 @@
       "bounce": 0.448,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.034,
-      "fade_R": -0.173,
+      "go_with_R": 0.064,
+      "fade_R": -0.143,
       "z_cont_vs_random": 0.45,
       "z_bounce_vs_random": -0.25
      },
      "placebo": {
-      "n": 1766,
+      "n": 1773,
       "cont": 0.51,
       "bounce": 0.471,
       "ambig": 0.019,
       "stall": 0.001,
-      "go_with_R": -0.049,
-      "fade_R": -0.128
+      "go_with_R": -0.019,
+      "fade_R": -0.097
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 28,
-      "cont": 0.393,
-      "bounce": 0.607,
+      "n": 29,
+      "cont": 0.379,
+      "bounce": 0.621,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.284,
-      "fade_R": 0.145,
-      "z_cont_vs_random": -1.31,
-      "z_bounce_vs_random": 1.48
+      "go_with_R": -0.281,
+      "fade_R": 0.202,
+      "z_cont_vs_random": -1.48,
+      "z_bounce_vs_random": 1.65
      },
      "placebo": {
-      "n": 1877,
-      "cont": 0.518,
-      "bounce": 0.466,
+      "n": 1896,
+      "cont": 0.517,
+      "bounce": 0.467,
       "ambig": 0.016,
-      "stall": 0.0,
-      "go_with_R": -0.034,
-      "fade_R": -0.137
+      "stall": -0.0,
+      "go_with_R": -0.006,
+      "fade_R": -0.106
      },
      "lean": "leans BOUNCE, but random prices do the same"
     }
@@ -1707,120 +1707,120 @@
    "tf": 60,
    "days": 5,
    "first": "2024-10-06",
-   "last": "2026-12-04T05:00",
+   "last": "2026-12-06T21:00",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 94,
-      "cont": 0.532,
-      "bounce": 0.447,
-      "ambig": 0.021,
-      "stall": 0.0,
-      "go_with_R": 0.051,
-      "fade_R": -0.119,
-      "z_cont_vs_random": 0.35,
-      "z_bounce_vs_random": -0.31
+      "n": 95,
+      "cont": 0.537,
+      "bounce": 0.453,
+      "ambig": 0.011,
+      "stall": -0.0,
+      "go_with_R": 0.066,
+      "fade_R": -0.102,
+      "z_cont_vs_random": 0.45,
+      "z_bounce_vs_random": -0.23
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "HVN": {
      "real": {
-      "n": 627,
-      "cont": 0.531,
-      "bounce": 0.448,
-      "ambig": 0.018,
-      "stall": 0.003,
-      "go_with_R": 0.053,
-      "fade_R": -0.113,
-      "z_cont_vs_random": 0.81,
-      "z_bounce_vs_random": -0.72
+      "n": 632,
+      "cont": 0.533,
+      "bounce": 0.449,
+      "ambig": 0.016,
+      "stall": 0.002,
+      "go_with_R": 0.06,
+      "fade_R": -0.107,
+      "z_cont_vs_random": 0.91,
+      "z_bounce_vs_random": -0.77
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "POC": {
      "real": {
-      "n": 156,
-      "cont": 0.519,
-      "bounce": 0.436,
+      "n": 154,
+      "cont": 0.526,
+      "bounce": 0.429,
       "ambig": 0.045,
-      "stall": -0.0,
-      "go_with_R": 0.026,
-      "fade_R": -0.141,
-      "z_cont_vs_random": 0.12,
-      "z_bounce_vs_random": -0.67
+      "stall": 0.0,
+      "go_with_R": 0.044,
+      "fade_R": -0.15,
+      "z_cont_vs_random": 0.29,
+      "z_bounce_vs_random": -0.89
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAH": {
      "real": {
-      "n": 154,
-      "cont": 0.506,
-      "bounce": 0.481,
+      "n": 155,
+      "cont": 0.51,
+      "bounce": 0.477,
       "ambig": 0.013,
       "stall": 0.0,
-      "go_with_R": 0.0,
-      "fade_R": -0.052,
-      "z_cont_vs_random": -0.2,
-      "z_bounce_vs_random": 0.44
+      "go_with_R": 0.012,
+      "fade_R": -0.053,
+      "z_cont_vs_random": -0.1,
+      "z_bounce_vs_random": 0.3
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "coin-flip"
     },
     "VAL": {
      "real": {
-      "n": 156,
-      "cont": 0.5,
-      "bounce": 0.494,
+      "n": 157,
+      "cont": 0.497,
+      "bounce": 0.497,
       "ambig": 0.0,
       "stall": 0.006,
-      "go_with_R": -0.006,
-      "fade_R": -0.019,
-      "z_cont_vs_random": -0.35,
-      "z_bounce_vs_random": 0.77
+      "go_with_R": -0.008,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.42,
+      "z_bounce_vs_random": 0.79
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "coin-flip"
     }
@@ -1828,47 +1828,47 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 94,
-      "cont": 0.532,
-      "bounce": 0.447,
-      "ambig": 0.021,
-      "stall": 0.0,
-      "go_with_R": 0.051,
-      "fade_R": -0.119,
-      "z_cont_vs_random": 0.35,
-      "z_bounce_vs_random": -0.31
+      "n": 95,
+      "cont": 0.537,
+      "bounce": 0.453,
+      "ambig": 0.011,
+      "stall": -0.0,
+      "go_with_R": 0.066,
+      "fade_R": -0.102,
+      "z_cont_vs_random": 0.45,
+      "z_bounce_vs_random": -0.23
      },
      "placebo": {
-      "n": 6587,
+      "n": 6656,
       "cont": 0.514,
-      "bounce": 0.463,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.017,
-      "fade_R": -0.085
+      "bounce": 0.465,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.02,
+      "fade_R": -0.076
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "range is BALANCED": {
      "real": {
-      "n": 46,
-      "cont": 0.522,
-      "bounce": 0.457,
-      "ambig": 0.022,
+      "n": 47,
+      "cont": 0.532,
+      "bounce": 0.468,
+      "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.1,
-      "z_cont_vs_random": 0.4,
-      "z_bounce_vs_random": -0.32
+      "go_with_R": 0.056,
+      "fade_R": -0.071,
+      "z_cont_vs_random": 0.52,
+      "z_bounce_vs_random": -0.18
      },
      "placebo": {
-      "n": 3720,
-      "cont": 0.492,
+      "n": 3787,
+      "cont": 0.494,
       "bounce": 0.481,
-      "ambig": 0.025,
-      "stall": 0.002,
-      "go_with_R": -0.026,
-      "fade_R": -0.05
+      "ambig": 0.024,
+      "stall": 0.001,
+      "go_with_R": -0.018,
+      "fade_R": -0.045
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1879,19 +1879,19 @@
       "bounce": 0.438,
       "ambig": 0.021,
       "stall": 0.0,
-      "go_with_R": 0.07,
-      "fade_R": -0.138,
-      "z_cont_vs_random": 0.0,
-      "z_bounce_vs_random": -0.04
+      "go_with_R": 0.076,
+      "fade_R": -0.133,
+      "z_cont_vs_random": 0.04,
+      "z_bounce_vs_random": -0.08
      },
      "placebo": {
-      "n": 2867,
-      "cont": 0.542,
-      "bounce": 0.441,
-      "ambig": 0.015,
+      "n": 2869,
+      "cont": 0.539,
+      "bounce": 0.444,
+      "ambig": 0.016,
       "stall": 0.001,
-      "go_with_R": 0.073,
-      "fade_R": -0.13
+      "go_with_R": 0.071,
+      "fade_R": -0.118
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -1902,19 +1902,19 @@
       "bounce": 1.0,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -1.013,
-      "fade_R": 0.987,
-      "z_cont_vs_random": -1.73,
+      "go_with_R": -1.008,
+      "fade_R": 0.992,
+      "z_cont_vs_random": -1.72,
       "z_bounce_vs_random": 1.81
      },
      "placebo": {
-      "n": 742,
-      "cont": 0.499,
+      "n": 741,
+      "cont": 0.497,
       "bounce": 0.478,
-      "ambig": 0.023,
-      "stall": 0.0,
-      "go_with_R": -0.016,
-      "fade_R": -0.056
+      "ambig": 0.026,
+      "stall": -0.0,
+      "go_with_R": -0.014,
+      "fade_R": -0.052
      },
      "lean": "too few touches"
     },
@@ -1925,88 +1925,88 @@
       "bounce": 0.4,
       "ambig": 0.022,
       "stall": 0.0,
-      "go_with_R": 0.143,
-      "fade_R": -0.213,
-      "z_cont_vs_random": 0.27,
-      "z_bounce_vs_random": -0.38
+      "go_with_R": 0.148,
+      "fade_R": -0.208,
+      "z_cont_vs_random": 0.32,
+      "z_bounce_vs_random": -0.44
      },
      "placebo": {
-      "n": 2125,
-      "cont": 0.558,
-      "bounce": 0.428,
-      "ambig": 0.013,
-      "stall": 0.002,
-      "go_with_R": 0.104,
-      "fade_R": -0.155
+      "n": 2128,
+      "cont": 0.554,
+      "bounce": 0.433,
+      "ambig": 0.012,
+      "stall": 0.001,
+      "go_with_R": 0.101,
+      "fade_R": -0.141
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived from INSIDE value": {
      "real": {
-      "n": 49,
-      "cont": 0.551,
-      "bounce": 0.408,
-      "ambig": 0.041,
-      "stall": 0.0,
-      "go_with_R": 0.089,
-      "fade_R": -0.197,
-      "z_cont_vs_random": 0.58,
-      "z_bounce_vs_random": -0.86
+      "n": 51,
+      "cont": 0.549,
+      "bounce": 0.431,
+      "ambig": 0.02,
+      "stall": -0.0,
+      "go_with_R": 0.09,
+      "fade_R": -0.145,
+      "z_cont_vs_random": 0.61,
+      "z_bounce_vs_random": -0.63
      },
      "placebo": {
-      "n": 3850,
-      "cont": 0.509,
-      "bounce": 0.47,
-      "ambig": 0.019,
-      "stall": 0.002,
-      "go_with_R": 0.008,
-      "fade_R": -0.071
+      "n": 3884,
+      "cont": 0.506,
+      "bounce": 0.475,
+      "ambig": 0.018,
+      "stall": 0.001,
+      "go_with_R": 0.006,
+      "fade_R": -0.057
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 45,
-      "cont": 0.511,
-      "bounce": 0.489,
+      "n": 44,
+      "cont": 0.523,
+      "bounce": 0.477,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.009,
-      "fade_R": -0.035,
-      "z_cont_vs_random": -0.13,
-      "z_bounce_vs_random": 0.45
+      "go_with_R": 0.038,
+      "fade_R": -0.053,
+      "z_cont_vs_random": 0.0,
+      "z_bounce_vs_random": 0.33
      },
      "placebo": {
-      "n": 2737,
-      "cont": 0.521,
-      "bounce": 0.455,
-      "ambig": 0.024,
+      "n": 2772,
+      "cont": 0.523,
+      "bounce": 0.452,
+      "ambig": 0.023,
       "stall": 0.001,
-      "go_with_R": 0.03,
-      "fade_R": -0.103
+      "go_with_R": 0.04,
+      "fade_R": -0.102
      },
      "lean": "coin-flip"
     },
     "high relative volume (>1.5x)": {
      "real": {
-      "n": 51,
-      "cont": 0.549,
-      "bounce": 0.412,
-      "ambig": 0.039,
+      "n": 52,
+      "cont": 0.558,
+      "bounce": 0.423,
+      "ambig": 0.019,
       "stall": -0.0,
-      "go_with_R": 0.085,
-      "fade_R": -0.189,
-      "z_cont_vs_random": -0.21,
-      "z_bounce_vs_random": -0.01
+      "go_with_R": 0.108,
+      "fade_R": -0.161,
+      "z_cont_vs_random": -0.12,
+      "z_bounce_vs_random": 0.17
      },
      "placebo": {
-      "n": 3780,
-      "cont": 0.564,
-      "bounce": 0.413,
-      "ambig": 0.023,
-      "stall": -0.0,
-      "go_with_R": 0.116,
-      "fade_R": -0.187
+      "n": 3838,
+      "cont": 0.566,
+      "bounce": 0.411,
+      "ambig": 0.022,
+      "stall": 0.001,
+      "go_with_R": 0.125,
+      "fade_R": -0.185
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -2017,19 +2017,19 @@
       "bounce": 0.488,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.01,
-      "fade_R": -0.036,
-      "z_cont_vs_random": 0.85,
-      "z_bounce_vs_random": -0.56
+      "go_with_R": 0.016,
+      "fade_R": -0.031,
+      "z_cont_vs_random": 0.92,
+      "z_bounce_vs_random": -0.67
      },
      "placebo": {
-      "n": 2807,
-      "cont": 0.447,
-      "bounce": 0.531,
-      "ambig": 0.018,
-      "stall": 0.004,
-      "go_with_R": -0.115,
-      "fade_R": 0.053
+      "n": 2818,
+      "cont": 0.442,
+      "bounce": 0.539,
+      "ambig": 0.017,
+      "stall": 0.001,
+      "go_with_R": -0.122,
+      "fade_R": 0.072
      },
      "lean": "coin-flip"
     },
@@ -2040,42 +2040,42 @@
       "bounce": 0.423,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.141,
-      "fade_R": -0.167,
-      "z_cont_vs_random": 0.69,
-      "z_bounce_vs_random": -0.54
+      "go_with_R": 0.146,
+      "fade_R": -0.161,
+      "z_cont_vs_random": 0.76,
+      "z_bounce_vs_random": -0.62
      },
      "placebo": {
-      "n": 1819,
-      "cont": 0.509,
-      "bounce": 0.476,
-      "ambig": 0.014,
+      "n": 1853,
+      "cont": 0.502,
+      "bounce": 0.484,
+      "ambig": 0.013,
       "stall": 0.002,
-      "go_with_R": 0.006,
-      "fade_R": -0.059
+      "go_with_R": -0.002,
+      "fade_R": -0.039
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "overnight": {
      "real": {
-      "n": 68,
-      "cont": 0.515,
-      "bounce": 0.456,
-      "ambig": 0.029,
+      "n": 69,
+      "cont": 0.522,
+      "bounce": 0.464,
+      "ambig": 0.014,
       "stall": 0.0,
-      "go_with_R": 0.017,
-      "fade_R": -0.101,
-      "z_cont_vs_random": -0.02,
-      "z_bounce_vs_random": -0.03
+      "go_with_R": 0.036,
+      "fade_R": -0.08,
+      "z_cont_vs_random": 0.07,
+      "z_bounce_vs_random": 0.1
      },
      "placebo": {
-      "n": 4768,
-      "cont": 0.516,
+      "n": 4803,
+      "cont": 0.518,
       "bounce": 0.458,
       "ambig": 0.023,
-      "stall": 0.002,
-      "go_with_R": 0.022,
-      "fade_R": -0.094
+      "stall": 0.001,
+      "go_with_R": 0.029,
+      "fade_R": -0.09
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -2083,45 +2083,45 @@
      "real": {
       "n": 60,
       "cont": 0.6,
-      "bounce": 0.367,
-      "ambig": 0.033,
-      "stall": 0.0,
-      "go_with_R": 0.187,
-      "fade_R": -0.28,
-      "z_cont_vs_random": 1.6,
-      "z_bounce_vs_random": -1.68
+      "bounce": 0.383,
+      "ambig": 0.017,
+      "stall": -0.0,
+      "go_with_R": 0.192,
+      "fade_R": -0.241,
+      "z_cont_vs_random": 1.69,
+      "z_bounce_vs_random": -1.55
      },
      "placebo": {
-      "n": 3702,
-      "cont": 0.496,
-      "bounce": 0.476,
-      "ambig": 0.026,
-      "stall": 0.002,
-      "go_with_R": -0.019,
-      "fade_R": -0.059
+      "n": 3735,
+      "cont": 0.49,
+      "bounce": 0.484,
+      "ambig": 0.025,
+      "stall": 0.001,
+      "go_with_R": -0.027,
+      "fade_R": -0.039
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 34,
-      "cont": 0.412,
-      "bounce": 0.588,
+      "n": 35,
+      "cont": 0.429,
+      "bounce": 0.571,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.189,
-      "fade_R": 0.164,
-      "z_cont_vs_random": -1.46,
-      "z_bounce_vs_random": 1.64
+      "go_with_R": -0.15,
+      "fade_R": 0.135,
+      "z_cont_vs_random": -1.36,
+      "z_bounce_vs_random": 1.53
      },
      "placebo": {
-      "n": 2885,
-      "cont": 0.538,
-      "bounce": 0.447,
+      "n": 2921,
+      "cont": 0.544,
+      "bounce": 0.442,
       "ambig": 0.014,
-      "stall": 0.001,
-      "go_with_R": 0.064,
-      "fade_R": -0.118
+      "stall": 0.0,
+      "go_with_R": 0.081,
+      "fade_R": -0.123
      },
      "lean": "leans BOUNCE, but random prices do the same"
     }
@@ -2132,120 +2132,120 @@
    "tf": 60,
    "days": 20,
    "first": "2024-10-06",
-   "last": "2026-12-04T05:00",
+   "last": "2026-12-06T21:00",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 81,
-      "cont": 0.481,
-      "bounce": 0.519,
+      "n": 82,
+      "cont": 0.488,
+      "bounce": 0.512,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.05,
-      "fade_R": 0.024,
-      "z_cont_vs_random": -0.21,
-      "z_bounce_vs_random": 0.62
+      "go_with_R": -0.032,
+      "fade_R": 0.017,
+      "z_cont_vs_random": -0.07,
+      "z_bounce_vs_random": 0.47
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
      "lean": "coin-flip"
     },
     "HVN": {
      "real": {
-      "n": 366,
-      "cont": 0.514,
-      "bounce": 0.473,
+      "n": 375,
+      "cont": 0.52,
+      "bounce": 0.467,
       "ambig": 0.011,
       "stall": 0.003,
-      "go_with_R": 0.017,
-      "fade_R": -0.065,
-      "z_cont_vs_random": 0.77,
-      "z_bounce_vs_random": -0.4
+      "go_with_R": 0.035,
+      "fade_R": -0.072,
+      "z_cont_vs_random": 1.03,
+      "z_bounce_vs_random": -0.7
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
-     "lean": "coin-flip"
+     "lean": "leans CONTINUATION, but random prices do the same"
     },
     "POC": {
      "real": {
-      "n": 107,
-      "cont": 0.439,
-      "bounce": 0.514,
-      "ambig": 0.037,
-      "stall": 0.009,
-      "go_with_R": -0.125,
-      "fade_R": 0.025,
-      "z_cont_vs_random": -1.1,
-      "z_bounce_vs_random": 0.61
+      "n": 104,
+      "cont": 0.433,
+      "bounce": 0.529,
+      "ambig": 0.038,
+      "stall": -0.0,
+      "go_with_R": -0.142,
+      "fade_R": 0.05,
+      "z_cont_vs_random": -1.19,
+      "z_bounce_vs_random": 0.87
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "VAH": {
      "real": {
-      "n": 89,
-      "cont": 0.472,
-      "bounce": 0.506,
-      "ambig": 0.022,
-      "stall": -0.0,
-      "go_with_R": -0.069,
-      "fade_R": -0.002,
-      "z_cont_vs_random": -0.39,
-      "z_bounce_vs_random": 0.41
+      "n": 88,
+      "cont": 0.466,
+      "bounce": 0.511,
+      "ambig": 0.023,
+      "stall": 0.0,
+      "go_with_R": -0.076,
+      "fade_R": 0.015,
+      "z_cont_vs_random": -0.48,
+      "z_bounce_vs_random": 0.46
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
      "lean": "coin-flip"
     },
     "VAL": {
      "real": {
-      "n": 70,
-      "cont": 0.514,
-      "bounce": 0.429,
-      "ambig": 0.043,
+      "n": 74,
+      "cont": 0.527,
+      "bounce": 0.419,
+      "ambig": 0.041,
       "stall": 0.014,
-      "go_with_R": 0.03,
-      "fade_R": -0.141,
-      "z_cont_vs_random": 0.35,
-      "z_bounce_vs_random": -0.91
+      "go_with_R": 0.06,
+      "fade_R": -0.156,
+      "z_cont_vs_random": 0.6,
+      "z_bounce_vs_random": -1.14
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -2253,49 +2253,49 @@
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 81,
-      "cont": 0.481,
-      "bounce": 0.519,
+      "n": 82,
+      "cont": 0.488,
+      "bounce": 0.512,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.05,
-      "fade_R": 0.024,
-      "z_cont_vs_random": -0.21,
-      "z_bounce_vs_random": 0.62
+      "go_with_R": -0.032,
+      "fade_R": 0.017,
+      "z_cont_vs_random": -0.07,
+      "z_bounce_vs_random": 0.47
      },
      "placebo": {
-      "n": 3673,
-      "cont": 0.493,
-      "bounce": 0.484,
-      "ambig": 0.021,
+      "n": 3748,
+      "cont": 0.492,
+      "bounce": 0.486,
+      "ambig": 0.02,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.043
+      "go_with_R": -0.022,
+      "fade_R": -0.033
      },
      "lean": "coin-flip"
     },
     "range is BALANCED": {
      "real": {
-      "n": 47,
-      "cont": 0.468,
-      "bounce": 0.532,
+      "n": 48,
+      "cont": 0.479,
+      "bounce": 0.521,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": -0.077,
-      "fade_R": 0.051,
-      "z_cont_vs_random": -0.57,
-      "z_bounce_vs_random": 0.87
+      "stall": -0.0,
+      "go_with_R": -0.049,
+      "fade_R": 0.034,
+      "z_cont_vs_random": -0.45,
+      "z_bounce_vs_random": 0.7
      },
      "placebo": {
-      "n": 2141,
-      "cont": 0.51,
-      "bounce": 0.468,
-      "ambig": 0.019,
+      "n": 2217,
+      "cont": 0.512,
+      "bounce": 0.47,
+      "ambig": 0.015,
       "stall": 0.003,
-      "go_with_R": 0.011,
-      "fade_R": -0.075
+      "go_with_R": 0.018,
+      "fade_R": -0.064
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     },
     "range is TRENDING": {
      "real": {
@@ -2304,19 +2304,19 @@
       "bounce": 0.5,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.013,
-      "z_cont_vs_random": 0.35,
-      "z_bounce_vs_random": -0.08
+      "go_with_R": -0.008,
+      "fade_R": -0.008,
+      "z_cont_vs_random": 0.42,
+      "z_bounce_vs_random": -0.1
      },
      "placebo": {
-      "n": 1532,
-      "cont": 0.47,
-      "bounce": 0.507,
-      "ambig": 0.023,
-      "stall": -0.0,
-      "go_with_R": -0.073,
-      "fade_R": 0.002
+      "n": 1531,
+      "cont": 0.464,
+      "bounce": 0.509,
+      "ambig": 0.027,
+      "stall": 0.0,
+      "go_with_R": -0.08,
+      "fade_R": 0.011
      },
      "lean": "coin-flip"
     },
@@ -2327,19 +2327,19 @@
       "bounce": 0.667,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.346,
-      "fade_R": 0.32,
-      "z_cont_vs_random": -0.55,
-      "z_bounce_vs_random": 0.64
+      "go_with_R": -0.341,
+      "fade_R": 0.326,
+      "z_cont_vs_random": -0.48,
+      "z_bounce_vs_random": 0.57
      },
      "placebo": {
-      "n": 567,
-      "cont": 0.492,
-      "bounce": 0.481,
-      "ambig": 0.026,
+      "n": 546,
+      "cont": 0.471,
+      "bounce": 0.502,
+      "ambig": 0.027,
       "stall": 0.0,
-      "go_with_R": -0.029,
-      "fade_R": -0.05
+      "go_with_R": -0.066,
+      "fade_R": -0.004
      },
      "lean": "too few touches"
     },
@@ -2350,42 +2350,42 @@
       "bounce": 0.484,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.019,
-      "fade_R": -0.045,
-      "z_cont_vs_random": 0.65,
-      "z_bounce_vs_random": -0.42
+      "go_with_R": 0.025,
+      "fade_R": -0.04,
+      "z_cont_vs_random": 0.62,
+      "z_bounce_vs_random": -0.33
      },
      "placebo": {
-      "n": 965,
-      "cont": 0.457,
-      "bounce": 0.522,
-      "ambig": 0.021,
+      "n": 985,
+      "cont": 0.46,
+      "bounce": 0.514,
+      "ambig": 0.026,
       "stall": -0.0,
-      "go_with_R": -0.099,
-      "fade_R": 0.032
+      "go_with_R": -0.088,
+      "fade_R": 0.02
      },
      "lean": "coin-flip"
     },
     "arrived from INSIDE value": {
      "real": {
-      "n": 50,
-      "cont": 0.44,
-      "bounce": 0.56,
+      "n": 51,
+      "cont": 0.451,
+      "bounce": 0.549,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.133,
-      "fade_R": 0.107,
-      "z_cont_vs_random": -0.77,
-      "z_bounce_vs_random": 1.18
+      "go_with_R": -0.106,
+      "fade_R": 0.09,
+      "z_cont_vs_random": -0.69,
+      "z_bounce_vs_random": 1.02
      },
      "placebo": {
-      "n": 2215,
-      "cont": 0.495,
-      "bounce": 0.476,
-      "ambig": 0.025,
+      "n": 2288,
+      "cont": 0.5,
+      "bounce": 0.477,
+      "ambig": 0.021,
       "stall": 0.003,
-      "go_with_R": -0.019,
-      "fade_R": -0.057
+      "go_with_R": -0.006,
+      "fade_R": -0.051
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -2396,19 +2396,19 @@
       "bounce": 0.452,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.084,
-      "fade_R": -0.11,
-      "z_cont_vs_random": 0.64,
-      "z_bounce_vs_random": -0.48
+      "go_with_R": 0.089,
+      "fade_R": -0.104,
+      "z_cont_vs_random": 0.75,
+      "z_bounce_vs_random": -0.54
      },
      "placebo": {
-      "n": 1458,
-      "cont": 0.49,
-      "bounce": 0.496,
-      "ambig": 0.014,
-      "stall": -0.0,
-      "go_with_R": -0.032,
-      "fade_R": -0.021
+      "n": 1460,
+      "cont": 0.48,
+      "bounce": 0.501,
+      "ambig": 0.018,
+      "stall": 0.0,
+      "go_with_R": -0.047,
+      "fade_R": -0.005
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -2419,42 +2419,42 @@
       "bounce": 0.442,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.103,
-      "fade_R": -0.129,
-      "z_cont_vs_random": 0.38,
-      "z_bounce_vs_random": -0.05
+      "go_with_R": 0.109,
+      "fade_R": -0.124,
+      "z_cont_vs_random": 0.25,
+      "z_bounce_vs_random": 0.12
      },
      "placebo": {
-      "n": 2095,
-      "cont": 0.529,
-      "bounce": 0.446,
-      "ambig": 0.023,
-      "stall": 0.001,
-      "go_with_R": 0.046,
-      "fade_R": -0.119
+      "n": 2136,
+      "cont": 0.539,
+      "bounce": 0.433,
+      "ambig": 0.026,
+      "stall": 0.002,
+      "go_with_R": 0.073,
+      "fade_R": -0.14
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "normal volume": {
      "real": {
-      "n": 38,
-      "cont": 0.395,
-      "bounce": 0.605,
+      "n": 39,
+      "cont": 0.41,
+      "bounce": 0.59,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.223,
-      "fade_R": 0.198,
-      "z_cont_vs_random": -0.63,
-      "z_bounce_vs_random": 0.87
+      "go_with_R": -0.187,
+      "fade_R": 0.172,
+      "z_cont_vs_random": -0.24,
+      "z_bounce_vs_random": 0.41
      },
      "placebo": {
-      "n": 1578,
-      "cont": 0.446,
-      "bounce": 0.534,
-      "ambig": 0.017,
-      "stall": 0.003,
-      "go_with_R": -0.118,
-      "fade_R": 0.058
+      "n": 1612,
+      "cont": 0.429,
+      "bounce": 0.557,
+      "ambig": 0.012,
+      "stall": 0.001,
+      "go_with_R": -0.148,
+      "fade_R": 0.108
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -2465,44 +2465,44 @@
       "bounce": 0.5,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.013,
-      "z_cont_vs_random": -0.04,
-      "z_bounce_vs_random": 0.2
+      "go_with_R": -0.008,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.01,
+      "z_bounce_vs_random": 0.18
      },
      "placebo": {
-      "n": 1045,
-      "cont": 0.504,
-      "bounce": 0.481,
-      "ambig": 0.012,
+      "n": 1058,
+      "cont": 0.501,
+      "bounce": 0.483,
+      "ambig": 0.014,
       "stall": 0.002,
-      "go_with_R": -0.002,
-      "fade_R": -0.048
+      "go_with_R": -0.004,
+      "fade_R": -0.04
      },
      "lean": "coin-flip"
     },
     "overnight": {
      "real": {
-      "n": 53,
-      "cont": 0.472,
-      "bounce": 0.528,
+      "n": 54,
+      "cont": 0.481,
+      "bounce": 0.519,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.069,
-      "fade_R": 0.044,
-      "z_cont_vs_random": -0.25,
-      "z_bounce_vs_random": 0.62
+      "go_with_R": -0.045,
+      "fade_R": 0.029,
+      "z_cont_vs_random": -0.1,
+      "z_bounce_vs_random": 0.45
      },
      "placebo": {
-      "n": 2628,
-      "cont": 0.489,
-      "bounce": 0.485,
-      "ambig": 0.024,
-      "stall": 0.002,
-      "go_with_R": -0.033,
-      "fade_R": -0.041
+      "n": 2690,
+      "cont": 0.488,
+      "bounce": 0.488,
+      "ambig": 0.022,
+      "stall": 0.001,
+      "go_with_R": -0.029,
+      "fade_R": -0.031
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     },
     "falling into it (support test)": {
      "real": {
@@ -2511,42 +2511,42 @@
       "bounce": 0.473,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.042,
-      "fade_R": -0.067,
-      "z_cont_vs_random": 0.54,
-      "z_bounce_vs_random": -0.18
+      "go_with_R": 0.047,
+      "fade_R": -0.062,
+      "z_cont_vs_random": 0.66,
+      "z_bounce_vs_random": -0.34
      },
      "placebo": {
-      "n": 2123,
-      "cont": 0.49,
-      "bounce": 0.485,
-      "ambig": 0.022,
+      "n": 2139,
+      "cont": 0.482,
+      "bounce": 0.496,
+      "ambig": 0.02,
       "stall": 0.003,
-      "go_with_R": -0.03,
-      "fade_R": -0.039
+      "go_with_R": -0.041,
+      "fade_R": -0.014
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 26,
-      "cont": 0.385,
-      "bounce": 0.615,
+      "n": 27,
+      "cont": 0.407,
+      "bounce": 0.593,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.244,
-      "fade_R": 0.218,
-      "z_cont_vs_random": -1.14,
-      "z_bounce_vs_random": 1.34
+      "go_with_R": -0.193,
+      "fade_R": 0.178,
+      "z_cont_vs_random": -1.01,
+      "z_bounce_vs_random": 1.23
      },
      "placebo": {
-      "n": 1550,
-      "cont": 0.498,
-      "bounce": 0.483,
-      "ambig": 0.019,
-      "stall": -0.0,
-      "go_with_R": -0.017,
-      "fade_R": -0.048
+      "n": 1609,
+      "cont": 0.505,
+      "bounce": 0.474,
+      "ambig": 0.021,
+      "stall": 0.0,
+      "go_with_R": 0.003,
+      "fade_R": -0.059
      },
      "lean": "leans BOUNCE, but random prices do the same"
     }
@@ -2557,145 +2557,145 @@
    "tf": 60,
    "days": 60,
    "first": "2024-10-06",
-   "last": "2026-12-04T05:00",
+   "last": "2026-12-06T21:00",
    "by_kind": {
     "LVN": {
      "real": {
-      "n": 43,
-      "cont": 0.465,
-      "bounce": 0.488,
-      "ambig": 0.047,
-      "stall": 0.0,
-      "go_with_R": -0.083,
-      "fade_R": -0.036,
-      "z_cont_vs_random": -0.62,
-      "z_bounce_vs_random": 0.29
+      "n": 44,
+      "cont": 0.477,
+      "bounce": 0.477,
+      "ambig": 0.045,
+      "stall": -0.0,
+      "go_with_R": -0.053,
+      "fade_R": -0.053,
+      "z_cont_vs_random": -0.54,
+      "z_bounce_vs_random": 0.2
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
      "lean": "coin-flip"
     },
     "HVN": {
      "real": {
-      "n": 229,
-      "cont": 0.524,
-      "bounce": 0.454,
-      "ambig": 0.017,
-      "stall": 0.004,
-      "go_with_R": 0.04,
-      "fade_R": -0.1,
-      "z_cont_vs_random": 0.32,
-      "z_bounce_vs_random": -0.35
+      "n": 228,
+      "cont": 0.522,
+      "bounce": 0.461,
+      "ambig": 0.018,
+      "stall": 0.0,
+      "go_with_R": 0.036,
+      "fade_R": -0.087,
+      "z_cont_vs_random": 0.12,
+      "z_bounce_vs_random": -0.03
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "POC": {
      "real": {
       "n": 47,
-      "cont": 0.596,
-      "bounce": 0.383,
+      "cont": 0.574,
+      "bounce": 0.404,
       "ambig": 0.021,
-      "stall": 0.0,
-      "go_with_R": 0.179,
-      "fade_R": -0.247,
-      "z_cont_vs_random": 1.13,
-      "z_bounce_vs_random": -1.13
+      "stall": -0.0,
+      "go_with_R": 0.141,
+      "fade_R": -0.199,
+      "z_cont_vs_random": 0.76,
+      "z_bounce_vs_random": -0.79
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAH": {
      "real": {
-      "n": 57,
-      "cont": 0.596,
-      "bounce": 0.386,
-      "ambig": 0.018,
-      "stall": 0.0,
-      "go_with_R": 0.18,
-      "fade_R": -0.241,
-      "z_cont_vs_random": 1.24,
-      "z_bounce_vs_random": -1.2
+      "n": 56,
+      "cont": 0.589,
+      "bounce": 0.375,
+      "ambig": 0.036,
+      "stall": -0.0,
+      "go_with_R": 0.171,
+      "fade_R": -0.258,
+      "z_cont_vs_random": 1.05,
+      "z_bounce_vs_random": -1.29
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "VAL": {
      "real": {
-      "n": 30,
-      "cont": 0.433,
-      "bounce": 0.533,
-      "ambig": 0.033,
-      "stall": -0.0,
-      "go_with_R": -0.146,
-      "fade_R": 0.054,
-      "z_cont_vs_random": -0.87,
-      "z_bounce_vs_random": 0.73
+      "n": 34,
+      "cont": 0.471,
+      "bounce": 0.471,
+      "ambig": 0.059,
+      "stall": 0.0,
+      "go_with_R": -0.066,
+      "fade_R": -0.066,
+      "z_cont_vs_random": -0.54,
+      "z_bounce_vs_random": 0.1
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     }
    },
    "lvn_by_condition": {
     "all": {
      "real": {
-      "n": 43,
-      "cont": 0.465,
-      "bounce": 0.488,
-      "ambig": 0.047,
-      "stall": 0.0,
-      "go_with_R": -0.083,
-      "fade_R": -0.036,
-      "z_cont_vs_random": -0.62,
-      "z_bounce_vs_random": 0.29
+      "n": 44,
+      "cont": 0.477,
+      "bounce": 0.477,
+      "ambig": 0.045,
+      "stall": -0.0,
+      "go_with_R": -0.053,
+      "fade_R": -0.053,
+      "z_cont_vs_random": -0.54,
+      "z_bounce_vs_random": 0.2
      },
      "placebo": {
-      "n": 2337,
-      "cont": 0.513,
-      "bounce": 0.466,
-      "ambig": 0.02,
-      "stall": 0.001,
-      "go_with_R": 0.014,
-      "fade_R": -0.08
+      "n": 2330,
+      "cont": 0.518,
+      "bounce": 0.462,
+      "ambig": 0.019,
+      "stall": 0.0,
+      "go_with_R": 0.029,
+      "fade_R": -0.083
      },
      "lean": "coin-flip"
     },
@@ -2706,44 +2706,44 @@
       "bounce": 0.45,
       "ambig": 0.05,
       "stall": -0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.113,
-      "z_cont_vs_random": -0.21,
-      "z_bounce_vs_random": -0.04
+      "go_with_R": -0.008,
+      "fade_R": -0.108,
+      "z_cont_vs_random": -0.29,
+      "z_bounce_vs_random": 0.06
      },
      "placebo": {
-      "n": 953,
-      "cont": 0.524,
-      "bounce": 0.454,
-      "ambig": 0.022,
-      "stall": -0.0,
-      "go_with_R": 0.034,
-      "fade_R": -0.104
+      "n": 948,
+      "cont": 0.533,
+      "bounce": 0.443,
+      "ambig": 0.024,
+      "stall": 0.0,
+      "go_with_R": 0.058,
+      "fade_R": -0.121
      },
      "lean": "coin-flip"
     },
     "range is TRENDING": {
      "real": {
-      "n": 23,
-      "cont": 0.435,
-      "bounce": 0.522,
-      "ambig": 0.043,
+      "n": 24,
+      "cont": 0.458,
+      "bounce": 0.5,
+      "ambig": 0.042,
       "stall": 0.0,
-      "go_with_R": -0.143,
-      "fade_R": 0.031,
-      "z_cont_vs_random": -0.67,
-      "z_bounce_vs_random": 0.46
+      "go_with_R": -0.091,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.49,
+      "z_bounce_vs_random": 0.24
      },
      "placebo": {
-      "n": 1384,
-      "cont": 0.505,
-      "bounce": 0.474,
-      "ambig": 0.019,
-      "stall": 0.002,
-      "go_with_R": -0.001,
-      "fade_R": -0.063
+      "n": 1382,
+      "cont": 0.508,
+      "bounce": 0.475,
+      "ambig": 0.016,
+      "stall": 0.001,
+      "go_with_R": 0.009,
+      "fade_R": -0.056
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     },
     "arrived WITH the range's trend": {
      "real": {
@@ -2752,44 +2752,44 @@
       "bounce": 0.5,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.013,
-      "z_cont_vs_random": 0.02,
-      "z_bounce_vs_random": 0.03
+      "go_with_R": -0.008,
+      "fade_R": -0.008,
+      "z_cont_vs_random": 0.04,
+      "z_bounce_vs_random": 0.0
      },
      "placebo": {
-      "n": 541,
-      "cont": 0.494,
-      "bounce": 0.49,
-      "ambig": 0.015,
+      "n": 524,
+      "cont": 0.485,
+      "bounce": 0.5,
+      "ambig": 0.013,
       "stall": 0.002,
-      "go_with_R": -0.024,
-      "fade_R": -0.031
+      "go_with_R": -0.036,
+      "fade_R": -0.006
      },
      "lean": "too few touches"
     },
     "arrived AGAINST the range's trend": {
      "real": {
-      "n": 21,
-      "cont": 0.429,
-      "bounce": 0.524,
-      "ambig": 0.048,
+      "n": 22,
+      "cont": 0.455,
+      "bounce": 0.5,
+      "ambig": 0.045,
       "stall": -0.0,
-      "go_with_R": -0.156,
-      "fade_R": 0.035,
-      "z_cont_vs_random": -0.75,
-      "z_bounce_vs_random": 0.54
+      "go_with_R": -0.098,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.62,
+      "z_bounce_vs_random": 0.37
      },
      "placebo": {
-      "n": 843,
-      "cont": 0.512,
-      "bounce": 0.464,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.014,
-      "fade_R": -0.083
+      "n": 858,
+      "cont": 0.522,
+      "bounce": 0.46,
+      "ambig": 0.017,
+      "stall": 0.0,
+      "go_with_R": 0.037,
+      "fade_R": -0.087
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     },
     "arrived from INSIDE value": {
      "real": {
@@ -2798,42 +2798,42 @@
       "bounce": 0.55,
       "ambig": 0.05,
       "stall": -0.0,
-      "go_with_R": -0.213,
-      "fade_R": 0.087,
-      "z_cont_vs_random": -0.75,
-      "z_bounce_vs_random": 0.51
+      "go_with_R": -0.208,
+      "fade_R": 0.092,
+      "z_cont_vs_random": -0.74,
+      "z_bounce_vs_random": 0.49
      },
      "placebo": {
-      "n": 1135,
-      "cont": 0.485,
-      "bounce": 0.492,
-      "ambig": 0.023,
+      "n": 1131,
+      "cont": 0.483,
+      "bounce": 0.495,
+      "ambig": 0.021,
       "stall": 0.001,
-      "go_with_R": -0.043,
-      "fade_R": -0.029
+      "go_with_R": -0.041,
+      "fade_R": -0.016
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "arrived from OUTSIDE value": {
      "real": {
-      "n": 23,
-      "cont": 0.522,
-      "bounce": 0.435,
-      "ambig": 0.043,
+      "n": 24,
+      "cont": 0.542,
+      "bounce": 0.417,
+      "ambig": 0.042,
       "stall": 0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.143,
-      "z_cont_vs_random": -0.16,
-      "z_bounce_vs_random": -0.07
+      "go_with_R": 0.076,
+      "fade_R": -0.174,
+      "z_cont_vs_random": -0.09,
+      "z_bounce_vs_random": -0.14
      },
      "placebo": {
-      "n": 1202,
-      "cont": 0.539,
-      "bounce": 0.442,
-      "ambig": 0.017,
-      "stall": 0.002,
-      "go_with_R": 0.067,
-      "fade_R": -0.128
+      "n": 1199,
+      "cont": 0.551,
+      "bounce": 0.431,
+      "ambig": 0.018,
+      "stall": -0.0,
+      "go_with_R": 0.095,
+      "fade_R": -0.145
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
@@ -2844,42 +2844,42 @@
       "bounce": 0.385,
       "ambig": 0.038,
       "stall": 0.0,
-      "go_with_R": 0.141,
-      "fade_R": -0.244,
-      "z_cont_vs_random": 0.1,
-      "z_bounce_vs_random": -0.22
+      "go_with_R": 0.146,
+      "fade_R": -0.238,
+      "z_cont_vs_random": 0.14,
+      "z_bounce_vs_random": -0.28
      },
      "placebo": {
-      "n": 1345,
-      "cont": 0.567,
-      "bounce": 0.406,
-      "ambig": 0.027,
-      "stall": -0.0,
-      "go_with_R": 0.122,
-      "fade_R": -0.201
+      "n": 1348,
+      "cont": 0.563,
+      "bounce": 0.412,
+      "ambig": 0.025,
+      "stall": 0.0,
+      "go_with_R": 0.119,
+      "fade_R": -0.184
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     },
     "normal volume": {
      "real": {
-      "n": 17,
-      "cont": 0.294,
-      "bounce": 0.647,
-      "ambig": 0.059,
-      "stall": -0.0,
-      "go_with_R": -0.425,
-      "fade_R": 0.281,
-      "z_cont_vs_random": -1.2,
-      "z_bounce_vs_random": 0.82
+      "n": 18,
+      "cont": 0.333,
+      "bounce": 0.611,
+      "ambig": 0.056,
+      "stall": 0.0,
+      "go_with_R": -0.341,
+      "fade_R": 0.215,
+      "z_cont_vs_random": -1.04,
+      "z_bounce_vs_random": 0.67
      },
      "placebo": {
-      "n": 992,
-      "cont": 0.439,
-      "bounce": 0.547,
+      "n": 982,
+      "cont": 0.456,
+      "bounce": 0.532,
       "ambig": 0.011,
-      "stall": 0.003,
-      "go_with_R": -0.133,
-      "fade_R": 0.085
+      "stall": 0.001,
+      "go_with_R": -0.094,
+      "fade_R": 0.057
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
@@ -2890,41 +2890,41 @@
       "bounce": 0.5,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.013,
-      "fade_R": -0.013,
-      "z_cont_vs_random": 0.24,
-      "z_bounce_vs_random": -0.12
+      "go_with_R": -0.008,
+      "fade_R": -0.008,
+      "z_cont_vs_random": 0.16,
+      "z_bounce_vs_random": -0.05
      },
      "placebo": {
-      "n": 648,
-      "cont": 0.465,
-      "bounce": 0.517,
-      "ambig": 0.019,
+      "n": 658,
+      "cont": 0.476,
+      "bounce": 0.508,
+      "ambig": 0.017,
       "stall": 0.0,
-      "go_with_R": -0.084,
-      "fade_R": 0.021
+      "go_with_R": -0.056,
+      "fade_R": 0.008
      },
      "lean": "too few touches"
     },
     "overnight": {
      "real": {
-      "n": 31,
-      "cont": 0.452,
-      "bounce": 0.484,
-      "ambig": 0.065,
-      "stall": -0.0,
-      "go_with_R": -0.11,
-      "fade_R": -0.045,
-      "z_cont_vs_random": -0.87,
-      "z_bounce_vs_random": 0.42
+      "n": 32,
+      "cont": 0.469,
+      "bounce": 0.469,
+      "ambig": 0.062,
+      "stall": 0.0,
+      "go_with_R": -0.07,
+      "fade_R": -0.07,
+      "z_cont_vs_random": -0.74,
+      "z_bounce_vs_random": 0.28
      },
      "placebo": {
-      "n": 1689,
-      "cont": 0.531,
-      "bounce": 0.446,
-      "ambig": 0.021,
-      "stall": 0.002,
-      "go_with_R": 0.051,
+      "n": 1672,
+      "cont": 0.535,
+      "bounce": 0.444,
+      "ambig": 0.02,
+      "stall": 0.001,
+      "go_with_R": 0.062,
       "fade_R": -0.118
      },
      "lean": "coin-flip"
@@ -2936,42 +2936,42 @@
       "bounce": 0.5,
       "ambig": 0.062,
       "stall": 0.0,
-      "go_with_R": -0.138,
-      "fade_R": -0.013,
-      "z_cont_vs_random": -0.66,
-      "z_bounce_vs_random": 0.25
+      "go_with_R": -0.133,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.72,
+      "z_bounce_vs_random": 0.27
      },
      "placebo": {
-      "n": 1302,
-      "cont": 0.497,
-      "bounce": 0.478,
-      "ambig": 0.025,
+      "n": 1289,
+      "cont": 0.502,
+      "bounce": 0.476,
+      "ambig": 0.022,
       "stall": 0.0,
-      "go_with_R": -0.019,
+      "go_with_R": -0.004,
       "fade_R": -0.056
      },
      "lean": "leans BOUNCE, but random prices do the same"
     },
     "rising into it (resistance test)": {
      "real": {
-      "n": 11,
-      "cont": 0.545,
-      "bounce": 0.455,
+      "n": 12,
+      "cont": 0.583,
+      "bounce": 0.417,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.078,
-      "fade_R": -0.104,
-      "z_cont_vs_random": 0.09,
-      "z_bounce_vs_random": 0.03
+      "stall": -0.0,
+      "go_with_R": 0.159,
+      "fade_R": -0.174,
+      "z_cont_vs_random": 0.31,
+      "z_bounce_vs_random": -0.2
      },
      "placebo": {
-      "n": 1035,
-      "cont": 0.532,
-      "bounce": 0.45,
-      "ambig": 0.014,
-      "stall": 0.003,
-      "go_with_R": 0.055,
-      "fade_R": -0.109
+      "n": 1041,
+      "cont": 0.538,
+      "bounce": 0.446,
+      "ambig": 0.015,
+      "stall": 0.001,
+      "go_with_R": 0.069,
+      "fade_R": -0.115
      },
      "lean": "too few touches"
     }
@@ -2982,297 +2982,243 @@
   {
    "window": "1-day",
    "tf": 5,
-   "asof": "2026-12-04T05:55:00-05:00",
-   "close": 3667.7,
-   "atr": 3.521,
+   "asof": "2026-12-06T22:25:00-05:00",
+   "close": 3801.0,
+   "atr": 6.186,
    "range": [
-    3653.5,
-    3778.6
+    3778.7,
+    3848.0
    ],
-   "poc": 3668.4,
-   "vah": 3741.1,
-   "val": 3653.5,
-   "shape": "TREND_DOWN",
-   "net": -0.735,
+   "poc": 3796.5,
+   "vah": 3828.9,
+   "val": 3778.7,
+   "shape": "BALANCED",
+   "net": -0.283,
    "hvn": [
-    3662.1,
-    3668.4,
-    3713.7,
-    3723.1,
-    3757.5
+    3787.8,
+    3796.5,
+    3812.1,
+    3819.8,
+    3824.2,
+    3827.6,
+    3833.7,
+    3842.4
    ],
    "legs": [
     {
      "dir": "DOWN",
-     "start": 3756.7,
-     "end": 3653.5,
-     "from_": "2026-12-03T18:00",
-     "to": "2026-12-04T02:55"
+     "start": 3832.7,
+     "end": 3781.2,
+     "from_": "2026-12-06T18:10",
+     "to": "2026-12-06T20:10"
+    },
+    {
+     "dir": "UP",
+     "start": 3781.2,
+     "end": 3814.4,
+     "from_": "2026-12-06T20:10",
+     "to": "2026-12-06T20:10"
+    },
+    {
+     "dir": "DOWN",
+     "start": 3814.4,
+     "end": 3787.0,
+     "from_": "2026-12-06T20:10",
+     "to": "2026-12-06T20:15"
+    },
+    {
+     "dir": "UP",
+     "start": 3787.0,
+     "end": 3806.7,
+     "from_": "2026-12-06T20:15",
+     "to": "2026-12-06T20:25"
+    },
+    {
+     "dir": "DOWN",
+     "start": 3806.7,
+     "end": 3778.7,
+     "from_": "2026-12-06T20:25",
+     "to": "2026-12-06T20:50"
+    },
+    {
+     "dir": "UP",
+     "start": 3778.7,
+     "end": 3806.5,
+     "from_": "2026-12-06T20:50",
+     "to": "2026-12-06T22:00"
     }
    ],
    "lvn": [
     {
-     "price": 3685.6,
+     "price": 3808.6,
      "side": "resistance",
-     "dist_atr": 5.07,
-     "condition": "arrived AGAINST the range's trend",
+     "dist_atr": 1.23,
+     "condition": "range is BALANCED",
      "history": {
-      "n": 42,
-      "cont": 0.524,
-      "bounce": 0.476,
-      "ambig": 0.0,
+      "n": 41,
+      "cont": 0.439,
+      "bounce": 0.512,
+      "ambig": 0.049,
       "stall": 0.0,
-      "go_with_R": -0.022,
-      "fade_R": -0.117,
-      "z_cont_vs_random": 0.14,
-      "z_bounce_vs_random": 0.01
+      "go_with_R": -0.161,
+      "fade_R": -0.015,
+      "z_cont_vs_random": -1.12,
+      "z_bounce_vs_random": 0.69
      },
-     "lean": "coin-flip"
-    },
-    {
-     "price": 3741.9,
-     "side": "resistance",
-     "dist_atr": 21.06,
-     "condition": "arrived AGAINST the range's trend",
-     "history": {
-      "n": 42,
-      "cont": 0.524,
-      "bounce": 0.476,
-      "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": -0.022,
-      "fade_R": -0.117,
-      "z_cont_vs_random": 0.14,
-      "z_bounce_vs_random": 0.01
-     },
-     "lean": "coin-flip"
+     "lean": "leans BOUNCE, but random prices do the same"
     }
    ]
   },
   {
    "window": "3-day",
    "tf": 5,
-   "asof": "2026-12-04T05:55:00-05:00",
-   "close": 3667.7,
-   "atr": 3.521,
+   "asof": "2026-12-06T22:25:00-05:00",
+   "close": 3801.0,
+   "atr": 6.186,
    "range": [
-    3594.7,
-    3803.4
+    3653.8,
+    3848.0
    ],
-   "poc": 3671.7,
-   "vah": 3774.7,
-   "val": 3644.3,
-   "shape": "BALANCED",
-   "net": 0.167,
+   "poc": 3786.1,
+   "vah": 3814.0,
+   "val": 3690.2,
+   "shape": "TREND_UP",
+   "net": 0.59,
    "hvn": [
-    3606.4,
-    3627.3,
-    3671.7,
-    3689.9,
-    3768.2,
-    3783.8
+    3669.6,
+    3691.4,
+    3713.3,
+    3754.5,
+    3766.7,
+    3786.1,
+    3807.9
    ],
    "legs": [
     {
      "dir": "UP",
-     "start": 3629.6,
-     "end": 3706.3,
-     "from_": "2026-12-01T18:00",
-     "to": "2026-12-02T08:40"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3706.3,
-     "end": 3661.8,
-     "from_": "2026-12-02T08:40",
-     "to": "2026-12-02T10:25"
-    },
-    {
-     "dir": "UP",
-     "start": 3661.8,
-     "end": 3716.1,
-     "from_": "2026-12-02T10:25",
-     "to": "2026-12-03T01:45"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3716.1,
-     "end": 3672.3,
-     "from_": "2026-12-03T01:45",
-     "to": "2026-12-03T03:35"
-    },
-    {
-     "dir": "UP",
-     "start": 3672.3,
+     "start": 3684.2,
      "end": 3803.4,
-     "from_": "2026-12-03T03:35",
+     "from_": "2026-12-02T18:00",
      "to": "2026-12-03T08:10"
     },
     {
      "dir": "DOWN",
      "start": 3803.4,
-     "end": 3653.5,
+     "end": 3653.8,
      "from_": "2026-12-03T08:10",
-     "to": "2026-12-04T02:55"
-    }
-   ],
-   "lvn": [
-    {
-     "price": 3643.0,
-     "side": "support",
-     "dist_atr": 7.03,
-     "condition": "range is BALANCED",
-     "history": {
-      "n": 44,
-      "cont": 0.523,
-      "bounce": 0.455,
-      "ambig": 0.023,
-      "stall": 0.0,
-      "go_with_R": -0.024,
-      "fade_R": -0.16,
-      "z_cont_vs_random": 0.25,
-      "z_bounce_vs_random": -0.28
-     },
-     "lean": "leans CONTINUATION, but random prices do the same"
+     "to": "2026-12-04T03:00"
     },
     {
-     "price": 3731.7,
-     "side": "resistance",
-     "dist_atr": 18.16,
-     "condition": "range is BALANCED",
-     "history": {
-      "n": 44,
-      "cont": 0.523,
-      "bounce": 0.455,
-      "ambig": 0.023,
-      "stall": 0.0,
-      "go_with_R": -0.024,
-      "fade_R": -0.16,
-      "z_cont_vs_random": 0.25,
-      "z_bounce_vs_random": -0.28
-     },
-     "lean": "leans CONTINUATION, but random prices do the same"
+     "dir": "UP",
+     "start": 3653.8,
+     "end": 3848.0,
+     "from_": "2026-12-04T03:00",
+     "to": "2026-12-06T19:30"
+    },
+    {
+     "dir": "DOWN",
+     "start": 3848.0,
+     "end": 3778.7,
+     "from_": "2026-12-06T19:30",
+     "to": "2026-12-06T20:50"
     }
-   ]
+   ],
+   "lvn": []
   },
   {
    "window": "1-week",
    "tf": 5,
-   "asof": "2026-12-04T05:55:00-05:00",
-   "close": 3667.7,
-   "atr": 3.521,
+   "asof": "2026-12-06T22:25:00-05:00",
+   "close": 3801.0,
+   "atr": 6.186,
    "range": [
     3594.7,
-    3803.4
+    3848.0
    ],
-   "poc": 3671.7,
-   "vah": 3714.7,
-   "val": 3620.8,
-   "shape": "BALANCED",
-   "net": -0.119,
+   "poc": 3672.3,
+   "vah": 3756.2,
+   "val": 3601.0,
+   "shape": "TREND_UP",
+   "net": 0.585,
    "hvn": [
-    3635.1,
-    3671.7,
-    3689.9,
-    3713.4,
-    3768.2,
-    3783.8
+    3634.3,
+    3672.3,
+    3691.3,
+    3754.6,
+    3767.3,
+    3786.3
    ],
    "legs": [
     {
      "dir": "DOWN",
-     "start": 3697.8,
-     "end": 3634.3,
-     "from_": "2026-11-29T18:10",
-     "to": "2026-11-30T09:20"
-    },
-    {
-     "dir": "UP",
-     "start": 3634.3,
-     "end": 3687.0,
-     "from_": "2026-11-30T09:20",
-     "to": "2026-11-30T10:00"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3687.0,
-     "end": 3613.0,
-     "from_": "2026-11-30T10:00",
-     "to": "2026-11-30T21:00"
-    },
-    {
-     "dir": "UP",
-     "start": 3613.0,
-     "end": 3704.1,
-     "from_": "2026-11-30T21:00",
-     "to": "2026-12-01T07:30"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3704.1,
+     "start": 3653.9,
      "end": 3594.7,
-     "from_": "2026-12-01T07:30",
+     "from_": "2026-11-30T18:00",
      "to": "2026-12-01T22:15"
     },
     {
      "dir": "UP",
      "start": 3594.7,
-     "end": 3706.3,
-     "from_": "2026-12-01T22:15",
-     "to": "2026-12-02T08:40"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3706.3,
-     "end": 3661.8,
-     "from_": "2026-12-02T08:40",
-     "to": "2026-12-02T10:25"
-    },
-    {
-     "dir": "UP",
-     "start": 3661.8,
-     "end": 3716.1,
-     "from_": "2026-12-02T10:25",
-     "to": "2026-12-03T01:45"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3716.1,
-     "end": 3672.3,
-     "from_": "2026-12-03T01:45",
-     "to": "2026-12-03T03:35"
-    },
-    {
-     "dir": "UP",
-     "start": 3672.3,
      "end": 3803.4,
-     "from_": "2026-12-03T03:35",
+     "from_": "2026-12-01T22:15",
      "to": "2026-12-03T08:10"
     },
     {
      "dir": "DOWN",
      "start": 3803.4,
-     "end": 3653.5,
+     "end": 3653.8,
      "from_": "2026-12-03T08:10",
-     "to": "2026-12-04T02:55"
+     "to": "2026-12-04T03:00"
+    },
+    {
+     "dir": "UP",
+     "start": 3653.8,
+     "end": 3848.0,
+     "from_": "2026-12-04T03:00",
+     "to": "2026-12-06T19:30"
+    },
+    {
+     "dir": "DOWN",
+     "start": 3848.0,
+     "end": 3778.7,
+     "from_": "2026-12-06T19:30",
+     "to": "2026-12-06T20:50"
     }
    ],
    "lvn": [
     {
-     "price": 3734.3,
-     "side": "resistance",
-     "dist_atr": 18.9,
-     "condition": "range is BALANCED",
+     "price": 3719.8,
+     "side": "support",
+     "dist_atr": 13.13,
+     "condition": "arrived AGAINST the range's trend",
      "history": {
-      "n": 65,
-      "cont": 0.538,
-      "bounce": 0.446,
-      "ambig": 0.015,
+      "n": 19,
+      "cont": 0.632,
+      "bounce": 0.368,
+      "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": 0.008,
-      "fade_R": -0.177,
-      "z_cont_vs_random": 0.34,
-      "z_bounce_vs_random": -0.32
+      "go_with_R": 0.224,
+      "fade_R": -0.303,
+      "z_cont_vs_random": 1.05,
+      "z_bounce_vs_random": -0.92
+     },
+     "lean": "leans CONTINUATION, but random prices do the same"
+    },
+    {
+     "price": 3650.1,
+     "side": "support",
+     "dist_atr": 24.39,
+     "condition": "arrived AGAINST the range's trend",
+     "history": {
+      "n": 19,
+      "cont": 0.632,
+      "bounce": 0.368,
+      "ambig": 0.0,
+      "stall": 0.0,
+      "go_with_R": 0.224,
+      "fade_R": -0.303,
+      "z_cont_vs_random": 1.05,
+      "z_bounce_vs_random": -0.92
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -3281,37 +3227,30 @@
   {
    "window": "2-week",
    "tf": 5,
-   "asof": "2026-12-04T05:55:00-05:00",
-   "close": 3667.7,
-   "atr": 3.521,
+   "asof": "2026-12-06T22:25:00-05:00",
+   "close": 3801.0,
+   "atr": 6.186,
    "range": [
     3453.6,
-    3803.4
+    3848.0
    ],
-   "poc": 3665.7,
-   "vah": 3711.6,
-   "val": 3580.4,
+   "poc": 3668.1,
+   "vah": 3769.1,
+   "val": 3591.6,
    "shape": "BALANCED",
-   "net": 0.288,
+   "net": 0.417,
    "hvn": [
-    3556.4,
-    3626.3,
-    3665.7,
-    3783.7
+    3559.6,
+    3628.6,
+    3668.1,
+    3786.4
    ],
    "legs": [
     {
-     "dir": "UP",
-     "start": 3575.9,
-     "end": 3691.0,
-     "from_": "2026-11-22T18:10",
-     "to": "2026-11-23T09:30"
-    },
-    {
      "dir": "DOWN",
-     "start": 3691.0,
+     "start": 3637.0,
      "end": 3453.6,
-     "from_": "2026-11-23T09:30",
+     "from_": "2026-11-23T18:00",
      "to": "2026-11-25T10:15"
     },
     {
@@ -3352,27 +3291,52 @@
     {
      "dir": "DOWN",
      "start": 3803.4,
-     "end": 3653.5,
+     "end": 3653.8,
      "from_": "2026-12-03T08:10",
-     "to": "2026-12-04T02:55"
+     "to": "2026-12-04T03:00"
+    },
+    {
+     "dir": "UP",
+     "start": 3653.8,
+     "end": 3848.0,
+     "from_": "2026-12-04T03:00",
+     "to": "2026-12-06T19:30"
     }
    ],
    "lvn": [
     {
-     "price": 3735.6,
-     "side": "resistance",
-     "dist_atr": 19.29,
+     "price": 3732.1,
+     "side": "support",
+     "dist_atr": 11.13,
      "condition": "range is BALANCED",
      "history": {
-      "n": 40,
-      "cont": 0.425,
-      "bounce": 0.575,
+      "n": 41,
+      "cont": 0.415,
+      "bounce": 0.585,
       "ambig": 0.0,
       "stall": 0.0,
-      "go_with_R": -0.219,
-      "fade_R": 0.081,
-      "z_cont_vs_random": -1.14,
-      "z_bounce_vs_random": 1.38
+      "go_with_R": -0.21,
+      "fade_R": 0.131,
+      "z_cont_vs_random": -1.28,
+      "z_bounce_vs_random": 1.53
+     },
+     "lean": "leans BOUNCE, but random prices do the same"
+    },
+    {
+     "price": 3579.3,
+     "side": "support",
+     "dist_atr": 35.84,
+     "condition": "range is BALANCED",
+     "history": {
+      "n": 41,
+      "cont": 0.415,
+      "bounce": 0.585,
+      "ambig": 0.0,
+      "stall": 0.0,
+      "go_with_R": -0.21,
+      "fade_R": 0.131,
+      "z_cont_vs_random": -1.28,
+      "z_bounce_vs_random": 1.53
      },
      "lean": "leans BOUNCE, but random prices do the same"
     }
@@ -3381,78 +3345,63 @@
   {
    "window": "1-week(60m)",
    "tf": 60,
-   "asof": "2026-12-04T05:00:00-05:00",
-   "close": 3667.9,
-   "atr": 18.986,
+   "asof": "2026-12-06T21:00:00-05:00",
+   "close": 3799.0,
+   "atr": 32.214,
    "range": [
     3594.7,
-    3803.4
+    3848.0
    ],
-   "poc": 3679.5,
-   "vah": 3709.5,
-   "val": 3615.6,
-   "shape": "BALANCED",
-   "net": -0.118,
+   "poc": 3672.3,
+   "vah": 3756.2,
+   "val": 3601.0,
+   "shape": "TREND_UP",
+   "net": 0.577,
    "hvn": [
-    3635.1,
-    3669.0,
-    3679.5,
-    3765.6,
-    3776.0
+    3634.3,
+    3672.3,
+    3764.1,
+    3786.3
    ],
    "legs": [
     {
-     "dir": "DOWN",
-     "start": 3720.6,
-     "end": 3613.0,
-     "from_": "2026-11-29T18:00",
-     "to": "2026-11-30T21:00"
-    },
-    {
      "dir": "UP",
-     "start": 3613.0,
-     "end": 3704.1,
-     "from_": "2026-11-30T21:00",
-     "to": "2026-12-01T07:00"
-    },
-    {
-     "dir": "DOWN",
-     "start": 3704.1,
-     "end": 3594.7,
-     "from_": "2026-12-01T07:00",
-     "to": "2026-12-01T22:00"
-    },
-    {
-     "dir": "UP",
-     "start": 3594.7,
+     "start": 3644.9,
      "end": 3803.4,
-     "from_": "2026-12-01T22:00",
+     "from_": "2026-11-30T18:00",
      "to": "2026-12-03T08:00"
     },
     {
      "dir": "DOWN",
      "start": 3803.4,
-     "end": 3653.5,
+     "end": 3653.8,
      "from_": "2026-12-03T08:00",
-     "to": "2026-12-04T02:00"
+     "to": "2026-12-04T03:00"
+    },
+    {
+     "dir": "UP",
+     "start": 3653.8,
+     "end": 3848.0,
+     "from_": "2026-12-04T03:00",
+     "to": "2026-12-06T19:00"
     }
    ],
    "lvn": [
     {
-     "price": 3736.9,
-     "side": "resistance",
-     "dist_atr": 3.63,
-     "condition": "range is BALANCED",
+     "price": 3716.6,
+     "side": "support",
+     "dist_atr": 2.56,
+     "condition": "arrived AGAINST the range's trend",
      "history": {
-      "n": 46,
-      "cont": 0.522,
-      "bounce": 0.457,
+      "n": 45,
+      "cont": 0.578,
+      "bounce": 0.4,
       "ambig": 0.022,
       "stall": 0.0,
-      "go_with_R": 0.031,
-      "fade_R": -0.1,
-      "z_cont_vs_random": 0.4,
-      "z_bounce_vs_random": -0.32
+      "go_with_R": 0.148,
+      "fade_R": -0.208,
+      "z_cont_vs_random": 0.32,
+      "z_bounce_vs_random": -0.44
      },
      "lean": "leans CONTINUATION, but random prices do the same"
     }
@@ -3461,34 +3410,31 @@
   {
    "window": "1-month",
    "tf": 60,
-   "asof": "2026-12-04T05:00:00-05:00",
-   "close": 3667.9,
-   "atr": 18.986,
+   "asof": "2026-12-06T21:00:00-05:00",
+   "close": 3799.0,
+   "atr": 32.214,
    "range": [
     3453.6,
-    4158.7
+    4156.4
    ],
-   "poc": 3669.5,
-   "vah": 3867.8,
-   "val": 3480.0,
-   "shape": "TREND_DOWN",
-   "net": -0.583,
+   "poc": 3668.8,
+   "vah": 3840.1,
+   "val": 3497.5,
+   "shape": "BALANCED",
+   "net": -0.497,
    "hvn": [
-    3563.8,
-    3625.5,
-    3669.5,
-    3731.2,
-    3766.5,
-    3872.3,
-    4057.3,
-    4127.9
+    3554.6,
+    3624.9,
+    3668.8,
+    3765.5,
+    3870.9
    ],
    "legs": [
     {
      "dir": "DOWN",
-     "start": 4064.0,
+     "start": 4148.4,
      "end": 3503.0,
-     "from_": "2026-11-08T18:00",
+     "from_": "2026-11-09T18:00",
      "to": "2026-11-20T13:00"
     },
     {
@@ -3515,63 +3461,34 @@
     {
      "dir": "DOWN",
      "start": 3803.4,
-     "end": 3653.5,
+     "end": 3653.8,
      "from_": "2026-12-03T08:00",
-     "to": "2026-12-04T02:00"
+     "to": "2026-12-04T03:00"
+    },
+    {
+     "dir": "UP",
+     "start": 3653.8,
+     "end": 3848.0,
+     "from_": "2026-12-04T03:00",
+     "to": "2026-12-06T19:00"
     }
    ],
    "lvn": [
     {
-     "price": 3819.4,
+     "price": 3818.2,
      "side": "resistance",
-     "dist_atr": 7.98,
-     "condition": "arrived AGAINST the range's trend",
+     "dist_atr": 0.6,
+     "condition": "range is BALANCED",
      "history": {
-      "n": 31,
-      "cont": 0.516,
-      "bounce": 0.484,
+      "n": 48,
+      "cont": 0.479,
+      "bounce": 0.521,
       "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.019,
-      "fade_R": -0.045,
-      "z_cont_vs_random": 0.65,
-      "z_bounce_vs_random": -0.42
-     },
-     "lean": "coin-flip"
-    },
-    {
-     "price": 3960.4,
-     "side": "resistance",
-     "dist_atr": 15.41,
-     "condition": "arrived AGAINST the range's trend",
-     "history": {
-      "n": 31,
-      "cont": 0.516,
-      "bounce": 0.484,
-      "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.019,
-      "fade_R": -0.045,
-      "z_cont_vs_random": 0.65,
-      "z_bounce_vs_random": -0.42
-     },
-     "lean": "coin-flip"
-    },
-    {
-     "price": 4083.8,
-     "side": "resistance",
-     "dist_atr": 21.91,
-     "condition": "arrived AGAINST the range's trend",
-     "history": {
-      "n": 31,
-      "cont": 0.516,
-      "bounce": 0.484,
-      "ambig": 0.0,
-      "stall": 0.0,
-      "go_with_R": 0.019,
-      "fade_R": -0.045,
-      "z_cont_vs_random": 0.65,
-      "z_bounce_vs_random": -0.42
+      "stall": -0.0,
+      "go_with_R": -0.049,
+      "fade_R": 0.034,
+      "z_cont_vs_random": -0.45,
+      "z_bounce_vs_random": 0.7
      },
      "lean": "coin-flip"
     }
@@ -3580,18 +3497,18 @@
   {
    "window": "3-month",
    "tf": 60,
-   "asof": "2026-12-04T05:00:00-05:00",
-   "close": 3667.9,
-   "atr": 18.986,
+   "asof": "2026-12-06T21:00:00-05:00",
+   "close": 3799.0,
+   "atr": 32.214,
    "range": [
     3453.6,
     4439.9
    ],
    "poc": 4187.2,
-   "vah": 4378.3,
-   "val": 3835.8,
+   "vah": 4255.0,
+   "val": 3663.2,
    "shape": "TREND_DOWN",
-   "net": -0.713,
+   "net": -0.549,
    "hvn": [
     3620.0,
     3669.4,
@@ -3599,14 +3516,14 @@
     4051.5,
     4187.2,
     4322.8,
-    4384.4
+    4396.7
    ],
    "legs": [
     {
      "dir": "DOWN",
-     "start": 4378.6,
+     "start": 4335.5,
      "end": 3879.3,
-     "from_": "2026-09-13T18:00",
+     "from_": "2026-09-14T18:00",
      "to": "2026-10-30T15:00"
     },
     {
@@ -3626,47 +3543,47 @@
     {
      "dir": "UP",
      "start": 3453.6,
-     "end": 3803.4,
+     "end": 3848.0,
      "from_": "2026-11-25T10:00",
-     "to": "2026-12-03T08:00"
+     "to": "2026-12-06T19:00"
     }
    ],
    "lvn": [
     {
-     "price": 3817.3,
+     "price": 3829.6,
      "side": "resistance",
-     "dist_atr": 7.87,
+     "dist_atr": 0.95,
      "condition": "arrived AGAINST the range's trend",
      "history": {
-      "n": 21,
-      "cont": 0.429,
-      "bounce": 0.524,
-      "ambig": 0.048,
+      "n": 22,
+      "cont": 0.455,
+      "bounce": 0.5,
+      "ambig": 0.045,
       "stall": -0.0,
-      "go_with_R": -0.156,
-      "fade_R": 0.035,
-      "z_cont_vs_random": -0.75,
-      "z_bounce_vs_random": 0.54
+      "go_with_R": -0.098,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.62,
+      "z_bounce_vs_random": 0.37
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     },
     {
      "price": 4261.1,
      "side": "resistance",
-     "dist_atr": 31.25,
+     "dist_atr": 14.35,
      "condition": "arrived AGAINST the range's trend",
      "history": {
-      "n": 21,
-      "cont": 0.429,
-      "bounce": 0.524,
-      "ambig": 0.048,
+      "n": 22,
+      "cont": 0.455,
+      "bounce": 0.5,
+      "ambig": 0.045,
       "stall": -0.0,
-      "go_with_R": -0.156,
-      "fade_R": 0.035,
-      "z_cont_vs_random": -0.75,
-      "z_bounce_vs_random": 0.54
+      "go_with_R": -0.098,
+      "fade_R": -0.008,
+      "z_cont_vs_random": -0.62,
+      "z_bounce_vs_random": 0.37
      },
-     "lean": "leans BOUNCE, but random prices do the same"
+     "lean": "coin-flip"
     }
    ]
   }

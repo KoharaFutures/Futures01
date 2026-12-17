@@ -11,93 +11,93 @@ Runs combined: MCL 5m, MCL 60m, MES 5m, MES 60m, MGC 5m, MGC 60m, MNQ 5m, MNQ 60
 
 | condition | plain English | beats fake | combined z | avg R real | avg R fake | trades |
 |---|---|---|---|---|---|---|
-| PDC RESISTANCE | prior day's close as resistance | 6/8 | +1.87 | -0.113 | -0.176 | 1203 |
-| ROUND RESISTANCE | round number as resistance | 5/8 | +1.32 | -0.119 | -0.139 | 4686 |
+| PDC RESISTANCE | prior day's close as resistance | 6/8 | +1.89 | -0.113 | -0.176 | 1196 |
+| ROUND RESISTANCE | round number as resistance | 5/8 | +1.35 | -0.120 | -0.141 | 4704 |
 | PWH SUPPORT | prior week's high as support | 6/8 | +1.32 | -0.066 | -0.144 | 310 |
-| ROUND SUPPORT | round number as support | 5/8 | +1.13 | -0.130 | -0.150 | 5052 |
-| ONH RESISTANCE | overnight high as resistance | 6/8 | +0.88 | -0.100 | -0.154 | 436 |
-| confluence=0 | level on its own | 4/8 | +0.86 | -0.144 | -0.153 | 15713 |
-| PD_VWAP RESISTANCE | prior day's VWAP as resistance | 5/8 | +0.71 | -0.117 | -0.144 | 995 |
-| ONL RESISTANCE | overnight low as resistance | 3/4 | +0.57 | +0.020 | -0.043 | 76 |
-| PD_POC RESISTANCE | prior day's busiest price (volume POC) as resistance | 5/8 | +0.47 | -0.138 | -0.157 | 1073 |
-| PD_POC SUPPORT | prior day's busiest price (volume POC) as support | 3/8 | +0.42 | -0.160 | -0.175 | 1252 |
-| P_RTH_H RESISTANCE | prior regular-session high as resistance | 4/8 | +0.31 | -0.155 | -0.160 | 1406 |
-| ONH SUPPORT | overnight high as support | 2/3 | +0.03 | -0.087 | -0.146 | 61 |
-| PD_VWAP SUPPORT | prior day's VWAP as support | 4/8 | -0.08 | -0.176 | -0.172 | 1157 |
-| retest(2+) | level already tested before | 4/8 | -0.14 | -0.136 | -0.136 | 24040 |
-| RTH | during regular hours 9:30-16:00 ET | 4/8 | -0.20 | -0.135 | -0.131 | 13156 |
-| with_trend | bounce in the direction of the trend | 4/8 | -0.31 | -0.164 | -0.161 | 16184 |
-| resistance | all resistances | 6/8 | -0.53 | -0.141 | -0.136 | 19641 |
-| PWH RESISTANCE | prior week's high as resistance | 2/8 | -0.54 | -0.184 | -0.149 | 507 |
-| PDL RESISTANCE | prior day's low as resistance | 3/8 | -0.59 | -0.135 | -0.088 | 366 |
-| ONL SUPPORT | overnight low as support | 4/8 | -0.69 | -0.190 | -0.159 | 512 |
-| PWL RESISTANCE | prior week's low as resistance | 3/8 | -0.71 | -0.157 | -0.110 | 296 |
-| P_RTH_L RESISTANCE | prior regular-session low as resistance | 3/8 | -0.77 | -0.179 | -0.135 | 501 |
-| P_RTH_H SUPPORT | prior regular-session high as support | 2/8 | -0.77 | -0.200 | -0.164 | 563 |
-| P_RTH_L SUPPORT | prior regular-session low as support | 2/8 | -0.79 | -0.167 | -0.136 | 1403 |
-| PDH RESISTANCE | prior day's high as resistance | 2/8 | -0.84 | -0.170 | -0.146 | 1210 |
-| low_vol | quiet market | 4/8 | -0.89 | -0.187 | -0.178 | 22168 |
-| fast_approach | price raced into the level | 2/8 | -0.99 | -0.150 | -0.139 | 8973 |
-| PWL SUPPORT | prior week's low as support | 3/8 | -1.24 | -0.217 | -0.165 | 515 |
-| PDC SUPPORT | prior day's close as support | 4/8 | -1.26 | -0.192 | -0.154 | 1241 |
-| PDH SUPPORT | prior day's high as support | 2/8 | -1.29 | -0.236 | -0.162 | 386 |
-| high_vol | volatile market | 2/8 | -1.71 | -0.118 | -0.103 | 18596 |
-| PDL SUPPORT | prior day's low as support | 2/8 | -1.72 | -0.209 | -0.149 | 1223 |
-| SWING RESISTANCE | recent 60m swing high/low as resistance | 2/8 | -2.25 | -0.159 | -0.127 | 6865 |
-| slow_approach | price drifted into the level | 3/8 | -2.32 | -0.157 | -0.141 | 31791 |
-| all | every touch | 2/8 | -2.38 | -0.155 | -0.141 | 40764 |
-| counter_trend | bounce against the trend | 1/8 | -2.48 | -0.150 | -0.132 | 24580 |
-| overnight | outside regular hours | 2/8 | -2.72 | -0.165 | -0.146 | 27608 |
-| support | all supports | 2/8 | -2.85 | -0.168 | -0.146 | 21123 |
-| SWING SUPPORT | recent 60m swing high/low as support | 1/8 | -3.03 | -0.177 | -0.138 | 7424 |
-| confluence>=2 | 2+ other levels stacked within 1/4 ATR | 2/8 | -4.43 | -0.165 | -0.114 | 13653 |
-| first_touch | first time the level is tested | 1/8 | -4.74 | -0.183 | -0.144 | 16724 |
+| ONH RESISTANCE | overnight high as resistance | 6/8 | +0.93 | -0.099 | -0.157 | 440 |
+| PD_VWAP RESISTANCE | prior day's VWAP as resistance | 5/8 | +0.82 | -0.112 | -0.143 | 1004 |
+| ROUND SUPPORT | round number as support | 5/8 | +0.82 | -0.132 | -0.147 | 5065 |
+| confluence=0 | level on its own | 4/8 | +0.66 | -0.144 | -0.152 | 15822 |
+| PD_POC RESISTANCE | prior day's busiest price (volume POC) as resistance | 4/8 | +0.54 | -0.137 | -0.158 | 1079 |
+| ONL RESISTANCE | overnight low as resistance | 3/4 | +0.52 | +0.018 | -0.041 | 78 |
+| P_RTH_H RESISTANCE | prior regular-session high as resistance | 4/8 | +0.38 | -0.155 | -0.162 | 1416 |
+| PD_POC SUPPORT | prior day's busiest price (volume POC) as support | 3/8 | +0.23 | -0.163 | -0.173 | 1250 |
+| PD_VWAP SUPPORT | prior day's VWAP as support | 4/8 | +0.17 | -0.169 | -0.173 | 1164 |
+| ONH SUPPORT | overnight high as support | 2/3 | +0.16 | -0.072 | -0.149 | 62 |
+| RTH | during regular hours 9:30-16:00 ET | 4/8 | -0.17 | -0.134 | -0.130 | 13236 |
+| retest(2+) | level already tested before | 4/8 | -0.23 | -0.136 | -0.135 | 24147 |
+| with_trend | bounce in the direction of the trend | 4/8 | -0.33 | -0.162 | -0.159 | 16242 |
+| resistance | all resistances | 6/8 | -0.50 | -0.141 | -0.136 | 19742 |
+| PWH RESISTANCE | prior week's high as resistance | 2/8 | -0.53 | -0.184 | -0.150 | 507 |
+| PWL RESISTANCE | prior week's low as resistance | 3/8 | -0.60 | -0.144 | -0.106 | 300 |
+| P_RTH_L RESISTANCE | prior regular-session low as resistance | 3/8 | -0.61 | -0.175 | -0.139 | 503 |
+| PDL RESISTANCE | prior day's low as resistance | 3/8 | -0.63 | -0.137 | -0.090 | 369 |
+| P_RTH_L SUPPORT | prior regular-session low as support | 2/8 | -0.65 | -0.164 | -0.137 | 1405 |
+| P_RTH_H SUPPORT | prior regular-session high as support | 2/8 | -0.68 | -0.194 | -0.163 | 568 |
+| PDH RESISTANCE | prior day's high as resistance | 2/8 | -0.75 | -0.167 | -0.147 | 1219 |
+| ONL SUPPORT | overnight low as support | 3/8 | -0.87 | -0.195 | -0.155 | 513 |
+| low_vol | quiet market | 4/8 | -0.92 | -0.186 | -0.178 | 22252 |
+| fast_approach | price raced into the level | 2/8 | -0.93 | -0.148 | -0.137 | 8996 |
+| PDC SUPPORT | prior day's close as support | 3/8 | -1.08 | -0.186 | -0.153 | 1249 |
+| PWL SUPPORT | prior week's low as support | 3/8 | -1.23 | -0.218 | -0.167 | 520 |
+| PDH SUPPORT | prior day's high as support | 2/8 | -1.28 | -0.233 | -0.159 | 387 |
+| PDL SUPPORT | prior day's low as support | 2/8 | -1.66 | -0.205 | -0.148 | 1229 |
+| high_vol | volatile market | 2/8 | -1.79 | -0.117 | -0.102 | 18679 |
+| SWING RESISTANCE | recent 60m swing high/low as resistance | 2/8 | -2.31 | -0.159 | -0.127 | 6906 |
+| slow_approach | price drifted into the level | 3/8 | -2.42 | -0.156 | -0.141 | 31935 |
+| all | every touch | 3/8 | -2.43 | -0.155 | -0.140 | 40931 |
+| counter_trend | bounce against the trend | 1/8 | -2.52 | -0.150 | -0.132 | 24689 |
+| overnight | outside regular hours | 1/8 | -2.79 | -0.165 | -0.146 | 27695 |
+| support | all supports | 2/8 | -3.01 | -0.167 | -0.144 | 21189 |
+| SWING SUPPORT | recent 60m swing high/low as support | 1/8 | -3.15 | -0.177 | -0.136 | 7443 |
+| confluence>=2 | 2+ other levels stacked within 1/4 ATR | 2/8 | -4.56 | -0.164 | -0.112 | 13659 |
+| first_touch | first time the level is tested | 1/8 | -4.69 | -0.182 | -0.144 | 16784 |
 
 ## Sweep & reclaim (poke through, close back, enter)
 
 | condition | plain English | beats fake | combined z | avg R real | avg R fake | trades |
 |---|---|---|---|---|---|---|
-| ONL RESISTANCE | overnight low as resistance | 2/3 | +2.27 | +0.182 | -0.114 | 42 |
-| PD_VWAP SUPPORT | prior day's VWAP as support | 6/8 | +1.39 | -0.188 | -0.253 | 658 |
-| PWL RESISTANCE | prior week's low as resistance | 4/8 | +1.35 | -0.071 | -0.162 | 180 |
-| ROUND RESISTANCE | round number as resistance | 5/8 | +1.27 | -0.198 | -0.225 | 2610 |
-| PWH SUPPORT | prior week's high as support | 4/7 | +0.84 | -0.139 | -0.181 | 170 |
-| PDC RESISTANCE | prior day's close as resistance | 6/8 | +0.71 | -0.167 | -0.206 | 655 |
-| ONL SUPPORT | overnight low as support | 6/8 | +0.60 | -0.213 | -0.241 | 330 |
-| confluence=0 | level on its own | 4/8 | +0.53 | -0.205 | -0.212 | 8556 |
-| RTH | during regular hours 9:30-16:00 ET | 5/8 | +0.40 | -0.211 | -0.213 | 8184 |
-| ONH RESISTANCE | overnight high as resistance | 4/8 | +0.33 | -0.198 | -0.242 | 293 |
-| P_RTH_H RESISTANCE | prior regular-session high as resistance | 4/8 | +0.30 | -0.214 | -0.237 | 815 |
-| ROUND SUPPORT | round number as support | 4/8 | +0.27 | -0.209 | -0.216 | 2937 |
-| PDH RESISTANCE | prior day's high as resistance | 4/8 | +0.21 | -0.201 | -0.204 | 746 |
-| PD_POC SUPPORT | prior day's busiest price (volume POC) as support | 4/8 | +0.13 | -0.214 | -0.226 | 727 |
-| fast_approach | price raced into the level | 4/8 | +0.13 | -0.195 | -0.197 | 5174 |
-| PDL SUPPORT | prior day's low as support | 6/8 | -0.11 | -0.250 | -0.237 | 728 |
-| PWH RESISTANCE | prior week's high as resistance | 3/7 | -0.33 | -0.291 | -0.257 | 286 |
-| confluence>=2 | 2+ other levels stacked within 1/4 ATR | 5/8 | -0.52 | -0.232 | -0.218 | 8430 |
-| PD_VWAP RESISTANCE | prior day's VWAP as resistance | 3/8 | -0.57 | -0.239 | -0.210 | 594 |
-| PD_POC RESISTANCE | prior day's busiest price (volume POC) as resistance | 3/8 | -0.58 | -0.224 | -0.190 | 618 |
-| PDC SUPPORT | prior day's close as support | 3/8 | -0.60 | -0.239 | -0.214 | 676 |
-| resistance | all resistances | 3/8 | -0.87 | -0.224 | -0.213 | 11314 |
-| P_RTH_L SUPPORT | prior regular-session low as support | 4/8 | -1.00 | -0.267 | -0.219 | 849 |
-| P_RTH_L RESISTANCE | prior regular-session low as resistance | 3/8 | -1.00 | -0.321 | -0.260 | 276 |
-| ONH SUPPORT | overnight high as support | 1/2 | -1.04 | -0.360 | -0.268 | 31 |
-| PDL RESISTANCE | prior day's low as resistance | 3/8 | -1.13 | -0.298 | -0.200 | 217 |
-| counter_trend | bounce against the trend | 2/8 | -1.17 | -0.220 | -0.209 | 14367 |
-| PDH SUPPORT | prior day's high as support | 3/8 | -1.18 | -0.256 | -0.200 | 207 |
-| first_touch | first time the level is tested | 4/8 | -1.19 | -0.230 | -0.213 | 10059 |
-| low_vol | quiet market | 3/8 | -1.20 | -0.233 | -0.222 | 12172 |
-| retest(2+) | level already tested before | 3/8 | -1.22 | -0.221 | -0.208 | 13432 |
-| PWL SUPPORT | prior week's low as support | 3/8 | -1.35 | -0.336 | -0.230 | 295 |
-| with_trend | bounce in the direction of the trend | 2/8 | -1.51 | -0.233 | -0.210 | 9124 |
-| P_RTH_H SUPPORT | prior regular-session high as support | 1/8 | -1.59 | -0.267 | -0.188 | 299 |
-| high_vol | volatile market | 3/8 | -1.72 | -0.216 | -0.196 | 11319 |
-| support | all supports | 2/8 | -1.91 | -0.225 | -0.206 | 12177 |
-| all | every touch | 3/8 | -1.97 | -0.225 | -0.209 | 23491 |
-| SWING SUPPORT | recent 60m swing high/low as support | 2/8 | -2.04 | -0.220 | -0.186 | 4242 |
-| slow_approach | price drifted into the level | 3/8 | -2.17 | -0.234 | -0.212 | 18317 |
-| SWING RESISTANCE | recent 60m swing high/low as resistance | 1/8 | -2.53 | -0.252 | -0.203 | 3956 |
-| overnight | outside regular hours | 2/8 | -2.72 | -0.233 | -0.207 | 15307 |
+| ONL RESISTANCE | overnight low as resistance | 2/3 | +2.66 | +0.184 | -0.148 | 42 |
+| PD_VWAP SUPPORT | prior day's VWAP as support | 6/8 | +1.77 | -0.175 | -0.257 | 659 |
+| ROUND RESISTANCE | round number as resistance | 5/8 | +1.31 | -0.199 | -0.228 | 2629 |
+| PWL RESISTANCE | prior week's low as resistance | 4/8 | +1.17 | -0.082 | -0.159 | 184 |
+| PDC RESISTANCE | prior day's close as resistance | 6/8 | +1.00 | -0.162 | -0.212 | 651 |
+| ONL SUPPORT | overnight low as support | 6/8 | +0.68 | -0.209 | -0.241 | 331 |
+| PWH SUPPORT | prior week's high as support | 4/7 | +0.68 | -0.140 | -0.174 | 170 |
+| RTH | during regular hours 9:30-16:00 ET | 5/8 | +0.62 | -0.208 | -0.213 | 8235 |
+| confluence=0 | level on its own | 4/8 | +0.48 | -0.205 | -0.212 | 8637 |
+| P_RTH_H RESISTANCE | prior regular-session high as resistance | 4/8 | +0.42 | -0.215 | -0.241 | 818 |
+| ONH RESISTANCE | overnight high as resistance | 4/8 | +0.41 | -0.195 | -0.241 | 297 |
+| ROUND SUPPORT | round number as support | 5/8 | +0.39 | -0.204 | -0.213 | 2948 |
+| PD_POC SUPPORT | prior day's busiest price (volume POC) as support | 3/8 | +0.21 | -0.213 | -0.227 | 729 |
+| fast_approach | price raced into the level | 2/8 | +0.19 | -0.194 | -0.197 | 5198 |
+| PDH RESISTANCE | prior day's high as resistance | 4/8 | +0.07 | -0.205 | -0.203 | 750 |
+| confluence>=2 | 2+ other levels stacked within 1/4 ATR | 5/8 | +0.04 | -0.229 | -0.222 | 8436 |
+| PWH RESISTANCE | prior week's high as resistance | 3/7 | -0.24 | -0.286 | -0.261 | 287 |
+| PDL SUPPORT | prior day's low as support | 6/8 | -0.36 | -0.256 | -0.233 | 738 |
+| PD_POC RESISTANCE | prior day's busiest price (volume POC) as resistance | 3/8 | -0.40 | -0.218 | -0.191 | 618 |
+| PDC SUPPORT | prior day's close as support | 4/8 | -0.48 | -0.231 | -0.212 | 684 |
+| PD_VWAP RESISTANCE | prior day's VWAP as resistance | 3/8 | -0.62 | -0.246 | -0.214 | 598 |
+| resistance | all resistances | 3/8 | -0.79 | -0.225 | -0.215 | 11368 |
+| retest(2+) | level already tested before | 3/8 | -0.83 | -0.219 | -0.210 | 13509 |
+| P_RTH_L RESISTANCE | prior regular-session low as resistance | 3/8 | -0.94 | -0.306 | -0.251 | 276 |
+| counter_trend | bounce against the trend | 3/8 | -0.95 | -0.219 | -0.210 | 14453 |
+| PDH SUPPORT | prior day's high as support | 3/8 | -0.98 | -0.241 | -0.195 | 208 |
+| ONH SUPPORT | overnight high as support | 1/2 | -1.10 | -0.361 | -0.261 | 31 |
+| low_vol | quiet market | 3/8 | -1.14 | -0.235 | -0.223 | 12231 |
+| PDL RESISTANCE | prior day's low as resistance | 2/8 | -1.26 | -0.298 | -0.190 | 217 |
+| first_touch | first time the level is tested | 3/8 | -1.28 | -0.232 | -0.213 | 10105 |
+| P_RTH_L SUPPORT | prior regular-session low as support | 3/8 | -1.34 | -0.275 | -0.215 | 852 |
+| with_trend | bounce in the direction of the trend | 2/8 | -1.53 | -0.232 | -0.210 | 9161 |
+| high_vol | volatile market | 3/8 | -1.58 | -0.213 | -0.196 | 11383 |
+| P_RTH_H SUPPORT | prior regular-session high as support | 1/8 | -1.62 | -0.264 | -0.185 | 303 |
+| PWL SUPPORT | prior week's low as support | 3/8 | -1.75 | -0.352 | -0.224 | 301 |
+| support | all supports | 3/8 | -1.82 | -0.224 | -0.205 | 12246 |
+| all | every touch | 3/8 | -1.87 | -0.225 | -0.210 | 23614 |
+| SWING SUPPORT | recent 60m swing high/low as support | 2/8 | -1.93 | -0.219 | -0.187 | 4264 |
+| slow_approach | price drifted into the level | 4/8 | -2.02 | -0.233 | -0.213 | 18416 |
+| SWING RESISTANCE | recent 60m swing high/low as resistance | 1/8 | -2.60 | -0.256 | -0.206 | 3975 |
+| overnight | outside regular hours | 2/8 | -2.69 | -0.233 | -0.208 | 15379 |
 
 ## Volume profile: at a low-volume node (LVN), continuation or bounce?
 
@@ -105,98 +105,98 @@ Runs combined: MCL 5m, MCL 60m, MES 5m, MES 60m, MGC 5m, MGC 60m, MNQ 5m, MNQ 60
 
 | profile range | condition at the LVN | touches | extra continuation (avg) | symbols agreeing | per symbol |
 |---|---|---|---|---|---|
-| 1-day | LVN (all) | 463 | -3 pts | 3/4 | MCL -6, MES +5, MGC -3, MNQ -5 |
-| 1-day | all | 463 | -3 pts | 3/4 | MCL -6, MES +5, MGC -3, MNQ -5 |
-| 1-day | range is BALANCED | 243 | -3 pts | 2/4 | MCL -11, MES +22, MGC -8, MNQ +2 |
-| 1-day | range is TRENDING | 220 | -2 pts | 2/4 | MCL +5, MES -2, MGC +2, MNQ -12 |
-| 1-day | arrived WITH the range's trend | 76 | -2 pts | 2/4 | MCL +33, MES -16, MGC +32, MNQ -34 |
-| 1-day | arrived AGAINST the range's trend | 144 | -2 pts | 2/4 | MCL -3, MES +10, MGC -11, MNQ +1 |
-| 1-day | arrived from INSIDE value | 305 | -5 pts | 3/4 | MCL -4, MES +6, MGC -9, MNQ -10 |
-| 1-day | arrived from OUTSIDE value | 158 | -0 pts | 1/4 | MCL -9, MES +6, MGC +12, MNQ +2 |
-| 1-day | high relative volume (>1.5x) | 266 | -4 pts | 3/4 | MCL -6, MES -10, MGC +5, MNQ -7 |
-| 1-day | normal volume | 197 | -3 pts | 3/4 | MCL -10, MES +26, MGC -12, MNQ -4 |
-| 1-day | regular hours | 141 | +5 pts | 2/4 | MCL -2, MES +6, MGC +25, MNQ -3 |
-| 1-day | overnight | 322 | -7 pts | 3/4 | MCL -7, MES +4, MGC -13, MNQ -6 |
-| 1-day | falling into it (support test) | 246 | -9 pts | 3/4 | MCL -17, MES -10, MGC +3, MNQ -12 |
-| 1-day | rising into it (resistance test) | 217 | +4 pts | 3/4 | MCL +5, MES +24, MGC -9, MNQ +4 |
-| 3-day | LVN (all) | 475 | -5 pts | 3/4 | MCL -8, MES -8, MGC +6, MNQ -8 |
-| 3-day | all | 475 | -5 pts | 3/4 | MCL -8, MES -8, MGC +6, MNQ -8 |
-| 3-day | range is BALANCED | 238 | -4 pts | 2/4 | MCL -5, MES +1, MGC +3, MNQ -11 |
-| 3-day | range is TRENDING | 237 | -7 pts | 3/4 | MCL -10, MES -16, MGC +8, MNQ -6 |
-| 3-day | arrived WITH the range's trend | 94 | +2 pts | 2/4 | MCL +41, MES -14, MGC +4, MNQ -7 |
-| 3-day | arrived AGAINST the range's trend | 143 | -13 pts | 3/4 | MCL -31, MES -18, MGC +11, MNQ -5 |
-| 3-day | arrived from INSIDE value | 301 | -8 pts | 3/4 | MCL +0, MES -14, MGC -0, MNQ -9 |
-| 3-day | arrived from OUTSIDE value | 174 | -1 pts | 2/4 | MCL -16, MES +9, MGC +13, MNQ -6 |
-| 3-day | high relative volume (>1.5x) | 244 | -4 pts | 3/4 | MCL -7, MES -7, MGC +7, MNQ -7 |
-| 3-day | normal volume | 231 | -5 pts | 3/4 | MCL -11, MES -5, MGC +4, MNQ -8 |
-| 3-day | regular hours | 159 | -0 pts | 2/4 | MCL +8, MES -19, MGC -5, MNQ +14 |
-| 3-day | overnight | 316 | -8 pts | 3/4 | MCL -13, MES -2, MGC +11, MNQ -22 |
-| 3-day | falling into it (support test) | 256 | -19 pts | 4/4 | MCL -20, MES -22, MGC -9, MNQ -22 |
-| 3-day | rising into it (resistance test) | 219 | +11 pts | 4/4 | MCL +7, MES +7, MGC +25, MNQ +9 |
-| 1-week | LVN (all) | 447 | -4 pts | 3/4 | MCL -5, MES -12, MGC +12, MNQ -8 |
-| 1-week | all | 447 | -4 pts | 3/4 | MCL -5, MES -12, MGC +12, MNQ -8 |
+| 1-day | LVN (all) | 469 | -2 pts | 3/4 | MCL -6, MES +5, MGC -0, MNQ -3 |
+| 1-day | all | 469 | -2 pts | 3/4 | MCL -6, MES +5, MGC -0, MNQ -3 |
+| 1-day | range is BALANCED | 251 | -4 pts | 2/4 | MCL -11, MES +22, MGC -9, MNQ +1 |
+| 1-day | range is TRENDING | 218 | +2 pts | 2/4 | MCL +5, MES -2, MGC +9, MNQ -6 |
+| 1-day | arrived WITH the range's trend | 76 | +0 pts | 2/4 | MCL +32, MES -15, MGC +27, MNQ -22 |
+| 1-day | arrived AGAINST the range's trend | 142 | +3 pts | 3/4 | MCL -3, MES +9, MGC +1, MNQ +4 |
+| 1-day | arrived from INSIDE value | 308 | -3 pts | 3/4 | MCL -4, MES +6, MGC -5, MNQ -10 |
+| 1-day | arrived from OUTSIDE value | 161 | +1 pts | 3/4 | MCL -10, MES +5, MGC +11, MNQ +9 |
+| 1-day | high relative volume (>1.5x) | 269 | -3 pts | 3/4 | MCL -7, MES -10, MGC +9, MNQ -2 |
+| 1-day | normal volume | 200 | -1 pts | 3/4 | MCL -8, MES +26, MGC -9, MNQ -4 |
+| 1-day | regular hours | 141 | +8 pts | 3/4 | MCL -3, MES +5, MGC +29, MNQ +4 |
+| 1-day | overnight | 328 | -6 pts | 3/4 | MCL -7, MES +4, MGC -10, MNQ -6 |
+| 1-day | falling into it (support test) | 248 | -9 pts | 3/4 | MCL -18, MES -9, MGC +2, MNQ -9 |
+| 1-day | rising into it (resistance test) | 221 | +6 pts | 3/4 | MCL +6, MES +22, MGC -3, MNQ +6 |
+| 3-day | LVN (all) | 475 | -5 pts | 3/4 | MCL -8, MES -9, MGC +8, MNQ -8 |
+| 3-day | all | 475 | -5 pts | 3/4 | MCL -8, MES -9, MGC +8, MNQ -8 |
+| 3-day | range is BALANCED | 244 | -5 pts | 4/4 | MCL -5, MES -0, MGC -2, MNQ -11 |
+| 3-day | range is TRENDING | 231 | -5 pts | 3/4 | MCL -10, MES -16, MGC +17, MNQ -6 |
+| 3-day | arrived WITH the range's trend | 92 | +4 pts | 2/4 | MCL +38, MES -14, MGC +21, MNQ -7 |
+| 3-day | arrived AGAINST the range's trend | 139 | -12 pts | 3/4 | MCL -31, MES -18, MGC +15, MNQ -4 |
+| 3-day | arrived from INSIDE value | 303 | -9 pts | 3/4 | MCL +1, MES -15, MGC -4, MNQ -9 |
+| 3-day | arrived from OUTSIDE value | 172 | +2 pts | 2/4 | MCL -15, MES +9, MGC +24, MNQ -6 |
+| 3-day | high relative volume (>1.5x) | 242 | -4 pts | 3/4 | MCL -9, MES -9, MGC +8, MNQ -6 |
+| 3-day | normal volume | 233 | -4 pts | 3/4 | MCL -8, MES -5, MGC +6, MNQ -8 |
+| 3-day | regular hours | 159 | +1 pts | 2/4 | MCL +9, MES -20, MGC -1, MNQ +15 |
+| 3-day | overnight | 316 | -7 pts | 3/4 | MCL -13, MES -3, MGC +12, MNQ -21 |
+| 3-day | falling into it (support test) | 258 | -19 pts | 4/4 | MCL -22, MES -24, MGC -6, MNQ -22 |
+| 3-day | rising into it (resistance test) | 217 | +12 pts | 4/4 | MCL +10, MES +7, MGC +27, MNQ +9 |
+| 1-week | LVN (all) | 444 | -3 pts | 3/4 | MCL -5, MES -10, MGC +12, MNQ -7 |
+| 1-week | all | 444 | -3 pts | 3/4 | MCL -5, MES -10, MGC +12, MNQ -7 |
 | 1-week | range is BALANCED | 260 | -5 pts | 4/4 | MCL -5, MES -6, MGC +0, MNQ -9 |
-| 1-week | range is TRENDING | 187 | -3 pts | 3/4 | MCL -4, MES -20, MGC +35, MNQ -6 |
-| 1-week | arrived WITH the range's trend | 72 | -2 pts | 2/4 | MCL -6, MES -38, MGC +65, MNQ +13 |
-| 1-week | arrived AGAINST the range's trend | 115 | -4 pts | 3/4 | MCL -2, MES -7, MGC +18, MNQ -16 |
-| 1-week | arrived from INSIDE value | 258 | -0 pts | 2/4 | MCL -13, MES -8, MGC +17, MNQ +2 |
+| 1-week | range is TRENDING | 184 | -1 pts | 3/4 | MCL -3, MES -14, MGC +35, MNQ -5 |
+| 1-week | arrived WITH the range's trend | 71 | +1 pts | 2/4 | MCL -3, MES -34, MGC +65, MNQ +13 |
+| 1-week | arrived AGAINST the range's trend | 113 | -2 pts | 3/4 | MCL -2, MES -1, MGC +18, MNQ -16 |
+| 1-week | arrived from INSIDE value | 255 | +1 pts | 2/4 | MCL -12, MES -3, MGC +17, MNQ +2 |
 | 1-week | arrived from OUTSIDE value | 189 | -9 pts | 2/4 | MCL +8, MES -18, MGC +5, MNQ -20 |
-| 1-week | high relative volume (>1.5x) | 225 | +1 pts | 3/4 | MCL +17, MES -20, MGC +7, MNQ +8 |
-| 1-week | normal volume | 222 | -8 pts | 3/4 | MCL -28, MES -2, MGC +18, MNQ -19 |
-| 1-week | regular hours | 164 | -14 pts | 4/4 | MCL -5, MES -19, MGC -12, MNQ -17 |
-| 1-week | overnight | 283 | +1 pts | 1/4 | MCL -5, MES -8, MGC +24, MNQ -2 |
-| 1-week | falling into it (support test) | 220 | -13 pts | 3/4 | MCL -7, MES -34, MGC +30, MNQ -23 |
-| 1-week | rising into it (resistance test) | 227 | +4 pts | 2/4 | MCL -3, MES +9, MGC -3, MNQ +11 |
-| 2-week | LVN (all) | 289 | -0 pts | 3/4 | MCL +11, MES -2, MGC -6, MNQ -0 |
-| 2-week | all | 289 | -0 pts | 3/4 | MCL +11, MES -2, MGC -6, MNQ -0 |
-| 2-week | range is BALANCED | 183 | -8 pts | 3/4 | MCL +25, MES -10, MGC -16, MNQ -11 |
-| 2-week | range is TRENDING | 106 | +12 pts | 3/4 | MCL -1, MES +10, MGC +18, MNQ +22 |
-| 2-week | arrived WITH the range's trend | 38 | +8 pts | 2/3 | MCL -27, MES +8, MNQ +39 |
-| 2-week | arrived AGAINST the range's trend | 61 | +15 pts | 4/4 | MCL +17, MES +12, MGC +23, MNQ +10 |
-| 2-week | arrived from INSIDE value | 134 | +4 pts | 2/4 | MCL +20, MES -12, MGC +19, MNQ -4 |
-| 2-week | arrived from OUTSIDE value | 155 | -5 pts | 1/4 | MCL +0, MES +1, MGC -28, MNQ +4 |
-| 2-week | high relative volume (>1.5x) | 164 | +8 pts | 4/4 | MCL +12, MES +9, MGC +2, MNQ +10 |
-| 2-week | normal volume | 125 | -13 pts | 3/4 | MCL +5, MES -11, MGC -28, MNQ -14 |
-| 2-week | regular hours | 118 | -1 pts | 2/4 | MCL +36, MES -4, MGC -40, MNQ +4 |
-| 2-week | overnight | 171 | +1 pts | 1/4 | MCL -5, MES -1, MGC +8, MNQ -2 |
-| 2-week | falling into it (support test) | 133 | +7 pts | 4/4 | MCL +27, MES +3, MGC +9, MNQ +2 |
-| 2-week | rising into it (resistance test) | 156 | -7 pts | 3/4 | MCL +2, MES -5, MGC -22, MNQ -3 |
-| 1-week(60m) | LVN (all) | 436 | -1 pts | 3/4 | MCL -1, MES -2, MGC +4, MNQ -3 |
-| 1-week(60m) | all | 436 | -1 pts | 3/4 | MCL -1, MES -2, MGC +4, MNQ -3 |
-| 1-week(60m) | range is BALANCED | 227 | -5 pts | 3/4 | MCL -2, MES -7, MGC +5, MNQ -11 |
-| 1-week(60m) | range is TRENDING | 209 | +3 pts | 4/4 | MCL +3, MES +3, MGC +1, MNQ +6 |
-| 1-week(60m) | arrived AGAINST the range's trend | 181 | +3 pts | 3/4 | MCL +1, MES -6, MGC +6, MNQ +10 |
-| 1-week(60m) | arrived from INSIDE value | 236 | -2 pts | 1/4 | MCL -19, MES +0, MGC +9, MNQ +2 |
-| 1-week(60m) | arrived from OUTSIDE value | 200 | +1 pts | 1/4 | MCL +32, MES -4, MGC -2, MNQ -9 |
-| 1-week(60m) | high relative volume (>1.5x) | 267 | -1 pts | 3/4 | MCL -1, MES -7, MGC -2, MNQ +6 |
-| 1-week(60m) | normal volume | 169 | -0 pts | 1/4 | MCL +2, MES +8, MGC +12, MNQ -21 |
-| 1-week(60m) | regular hours | 176 | +0 pts | 2/4 | MCL -2, MES -8, MGC +13, MNQ +4 |
-| 1-week(60m) | overnight | 260 | -1 pts | 1/4 | MCL +0, MES +4, MGC +0, MNQ -8 |
-| 1-week(60m) | falling into it (support test) | 234 | +7 pts | 3/4 | MCL +8, MES +7, MGC +21, MNQ -5 |
-| 1-week(60m) | rising into it (resistance test) | 202 | -10 pts | 4/4 | MCL -8, MES -11, MGC -24, MNQ -1 |
-| 1-month | LVN (all) | 296 | -4 pts | 3/4 | MCL -0, MES -10, MGC -5, MNQ +2 |
-| 1-month | all | 296 | -4 pts | 3/4 | MCL -0, MES -10, MGC -5, MNQ +2 |
-| 1-month | range is BALANCED | 167 | +6 pts | 3/4 | MCL +24, MES +3, MGC -12, MNQ +19 |
-| 1-month | range is TRENDING | 129 | -15 pts | 3/4 | MCL -17, MES -41, MGC +4, MNQ -18 |
-| 1-month | arrived AGAINST the range's trend | 113 | -13 pts | 3/4 | MCL -10, MES -46, MGC +9, MNQ -17 |
-| 1-month | arrived from INSIDE value | 183 | -3 pts | 2/4 | MCL +2, MES -3, MGC -15, MNQ +5 |
-| 1-month | arrived from OUTSIDE value | 113 | -4 pts | 3/4 | MCL -7, MES -17, MGC +12, MNQ -4 |
-| 1-month | high relative volume (>1.5x) | 182 | -16 pts | 4/4 | MCL -24, MES -36, MGC -3, MNQ -3 |
-| 1-month | normal volume | 114 | +17 pts | 3/4 | MCL +33, MES +46, MGC -6, MNQ +9 |
-| 1-month | regular hours | 119 | -14 pts | 4/4 | MCL -2, MES -36, MGC -6, MNQ -3 |
-| 1-month | overnight | 177 | +3 pts | 3/4 | MCL +1, MES +22, MGC -5, MNQ +4 |
-| 1-month | falling into it (support test) | 190 | -3 pts | 3/4 | MCL -13, MES -8, MGC +7, MNQ -2 |
-| 1-month | rising into it (resistance test) | 106 | -4 pts | 2/4 | MCL +18, MES -14, MGC -27, MNQ +6 |
-| 3-month | LVN (all) | 186 | -8 pts | 4/4 | MCL -15, MES -4, MGC -8, MNQ -3 |
-| 3-month | all | 186 | -8 pts | 4/4 | MCL -15, MES -4, MGC -8, MNQ -3 |
-| 3-month | range is BALANCED | 105 | -9 pts | 3/4 | MCL -21, MES -1, MGC -5, MNQ +8 |
-| 3-month | range is TRENDING | 81 | -8 pts | 4/4 | MCL -0, MES -7, MGC -11, MNQ -16 |
-| 3-month | arrived AGAINST the range's trend | 61 | -9 pts | 2/4 | MCL +0, MES +0, MGC -10, MNQ -28 |
-| 3-month | arrived from INSIDE value | 111 | -18 pts | 4/4 | MCL -36, MES -2, MGC -20, MNQ -13 |
-| 3-month | arrived from OUTSIDE value | 66 | +5 pts | 2/3 | MCL +11, MES -7, MGC +4 |
-| 3-month | high relative volume (>1.5x) | 115 | -7 pts | 3/4 | MCL -20, MES -7, MGC -8, MNQ +22 |
-| 3-month | normal volume | 71 | -11 pts | 3/4 | MCL -6, MES +2, MGC -8, MNQ -55 |
-| 3-month | regular hours | 78 | +0 pts | 2/4 | MCL -7, MES -12, MGC +2, MNQ +30 |
-| 3-month | overnight | 108 | -15 pts | 3/4 | MCL -18, MES +5, MGC -12, MNQ -38 |
-| 3-month | falling into it (support test) | 108 | -9 pts | 3/4 | MCL -19, MES +1, MGC -9, MNQ -9 |
-| 3-month | rising into it (resistance test) | 78 | -7 pts | 3/4 | MCL -11, MES -14, MGC -2, MNQ +6 |
+| 1-week | high relative volume (>1.5x) | 224 | +3 pts | 3/4 | MCL +18, MES -15, MGC +7, MNQ +8 |
+| 1-week | normal volume | 220 | -8 pts | 3/4 | MCL -27, MES -2, MGC +17, MNQ -19 |
+| 1-week | regular hours | 163 | -15 pts | 4/4 | MCL -4, MES -21, MGC -13, MNQ -16 |
+| 1-week | overnight | 281 | +3 pts | 1/4 | MCL -5, MES -3, MGC +24, MNQ -1 |
+| 1-week | falling into it (support test) | 219 | -11 pts | 3/4 | MCL -6, MES -29, MGC +30, MNQ -22 |
+| 1-week | rising into it (resistance test) | 225 | +4 pts | 2/4 | MCL -3, MES +9, MGC -3, MNQ +10 |
+| 2-week | LVN (all) | 292 | -1 pts | 2/4 | MCL +4, MES -3, MGC -6, MNQ +0 |
+| 2-week | all | 292 | -1 pts | 2/4 | MCL +4, MES -3, MGC -6, MNQ +0 |
+| 2-week | range is BALANCED | 183 | -7 pts | 3/4 | MCL +25, MES -12, MGC -16, MNQ -9 |
+| 2-week | range is TRENDING | 109 | +9 pts | 3/4 | MCL -13, MES +10, MGC +18, MNQ +22 |
+| 2-week | arrived WITH the range's trend | 40 | +3 pts | 2/3 | MCL -39, MES +10, MNQ +40 |
+| 2-week | arrived AGAINST the range's trend | 62 | +12 pts | 4/4 | MCL +9, MES +11, MGC +23, MNQ +9 |
+| 2-week | arrived from INSIDE value | 138 | +2 pts | 2/4 | MCL +6, MES -11, MGC +18, MNQ -2 |
+| 2-week | arrived from OUTSIDE value | 154 | -5 pts | 2/4 | MCL +2, MES +0, MGC -26, MNQ +4 |
+| 2-week | high relative volume (>1.5x) | 168 | +7 pts | 4/4 | MCL +5, MES +9, MGC +1, MNQ +13 |
+| 2-week | normal volume | 124 | -15 pts | 4/4 | MCL -1, MES -13, MGC -27, MNQ -17 |
+| 2-week | regular hours | 120 | -1 pts | 2/4 | MCL +29, MES -4, MGC -40, MNQ +5 |
+| 2-week | overnight | 172 | -1 pts | 3/4 | MCL -11, MES -3, MGC +9, MNQ -2 |
+| 2-week | falling into it (support test) | 135 | +7 pts | 4/4 | MCL +22, MES +4, MGC +9, MNQ +4 |
+| 2-week | rising into it (resistance test) | 157 | -9 pts | 4/4 | MCL -7, MES -8, MGC -22, MNQ -3 |
+| 1-week(60m) | LVN (all) | 440 | -1 pts | 3/4 | MCL -3, MES +0, MGC +4, MNQ -4 |
+| 1-week(60m) | all | 440 | -1 pts | 3/4 | MCL -3, MES +0, MGC +4, MNQ -4 |
+| 1-week(60m) | range is BALANCED | 230 | -6 pts | 3/4 | MCL -9, MES -4, MGC +7, MNQ -13 |
+| 1-week(60m) | range is TRENDING | 210 | +4 pts | 4/4 | MCL +6, MES +4, MGC +1, MNQ +6 |
+| 1-week(60m) | arrived AGAINST the range's trend | 182 | +4 pts | 3/4 | MCL +4, MES -4, MGC +5, MNQ +10 |
+| 1-week(60m) | arrived from INSIDE value | 236 | -2 pts | 2/4 | MCL -20, MES +3, MGC +12, MNQ -1 |
+| 1-week(60m) | arrived from OUTSIDE value | 204 | -0 pts | 3/4 | MCL +26, MES -4, MGC -5, MNQ -8 |
+| 1-week(60m) | high relative volume (>1.5x) | 270 | -1 pts | 2/4 | MCL -7, MES -5, MGC +0, MNQ +4 |
+| 1-week(60m) | normal volume | 170 | -0 pts | 1/4 | MCL +4, MES +9, MGC +11, MNQ -22 |
+| 1-week(60m) | regular hours | 178 | -1 pts | 2/4 | MCL -7, MES -5, MGC +12, MNQ +2 |
+| 1-week(60m) | overnight | 262 | -1 pts | 2/4 | MCL -0, MES +5, MGC +2, MNQ -9 |
+| 1-week(60m) | falling into it (support test) | 235 | +7 pts | 3/4 | MCL +5, MES +8, MGC +22, MNQ -5 |
+| 1-week(60m) | rising into it (resistance test) | 205 | -10 pts | 4/4 | MCL -10, MES -8, MGC -24, MNQ -4 |
+| 1-month | LVN (all) | 298 | -4 pts | 2/4 | MCL +1, MES -10, MGC -6, MNQ +1 |
+| 1-month | all | 298 | -4 pts | 2/4 | MCL +1, MES -10, MGC -6, MNQ +1 |
+| 1-month | range is BALANCED | 169 | +5 pts | 3/4 | MCL +20, MES +2, MGC -12, MNQ +19 |
+| 1-month | range is TRENDING | 129 | -15 pts | 3/4 | MCL -14, MES -41, MGC +4, MNQ -20 |
+| 1-month | arrived AGAINST the range's trend | 113 | -13 pts | 3/4 | MCL -6, MES -46, MGC +10, MNQ -20 |
+| 1-month | arrived from INSIDE value | 184 | -4 pts | 2/4 | MCL +1, MES -4, MGC -15, MNQ +4 |
+| 1-month | arrived from OUTSIDE value | 114 | -4 pts | 3/4 | MCL -1, MES -16, MGC +10, MNQ -4 |
+| 1-month | high relative volume (>1.5x) | 183 | -16 pts | 4/4 | MCL -27, MES -36, MGC -2, MNQ -4 |
+| 1-month | normal volume | 115 | +17 pts | 3/4 | MCL +38, MES +46, MGC -10, MNQ +8 |
+| 1-month | regular hours | 121 | -15 pts | 4/4 | MCL -5, MES -36, MGC -7, MNQ -3 |
+| 1-month | overnight | 177 | +4 pts | 3/4 | MCL +4, MES +22, MGC -6, MNQ +3 |
+| 1-month | falling into it (support test) | 191 | -4 pts | 3/4 | MCL -12, MES -9, MGC +5, MNQ -2 |
+| 1-month | rising into it (resistance test) | 107 | -4 pts | 2/4 | MCL +19, MES -13, MGC -27, MNQ +4 |
+| 3-month | LVN (all) | 185 | -7 pts | 3/4 | MCL -14, MES -3, MGC -7, MNQ +1 |
+| 3-month | all | 185 | -7 pts | 3/4 | MCL -14, MES -3, MGC -7, MNQ +1 |
+| 3-month | range is BALANCED | 105 | -8 pts | 2/4 | MCL -20, MES +0, MGC -3, MNQ +7 |
+| 3-month | range is TRENDING | 80 | -6 pts | 4/4 | MCL -1, MES -7, MGC -10, MNQ -6 |
+| 3-month | arrived AGAINST the range's trend | 61 | -8 pts | 2/4 | MCL +0, MES +0, MGC -9, MNQ -27 |
+| 3-month | arrived from INSIDE value | 110 | -17 pts | 4/4 | MCL -36, MES -2, MGC -19, MNQ -8 |
+| 3-month | arrived from OUTSIDE value | 66 | +6 pts | 2/3 | MCL +12, MES -6, MGC +6 |
+| 3-month | high relative volume (>1.5x) | 115 | -6 pts | 3/4 | MCL -18, MES -6, MGC -8, MNQ +22 |
+| 3-month | normal volume | 61 | -3 pts | 2/3 | MCL -7, MES +3, MGC -5 |
+| 3-month | regular hours | 78 | +2 pts | 2/4 | MCL -6, MES -10, MGC +4, MNQ +32 |
+| 3-month | overnight | 107 | -14 pts | 3/4 | MCL -18, MES +6, MGC -11, MNQ -32 |
+| 3-month | falling into it (support test) | 108 | -9 pts | 3/4 | MCL -19, MES +1, MGC -8, MNQ -10 |
+| 3-month | rising into it (resistance test) | 77 | -5 pts | 3/4 | MCL -10, MES -12, MGC -1, MNQ +19 |

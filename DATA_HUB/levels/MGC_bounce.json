@@ -3,9 +3,9 @@
   "symbol": "MGC",
   "tf": 5,
   "stop_atr": 1.0,
-  "bars": 29114,
+  "bars": 29353,
   "first": "2026-07-29T19:20:00-04:00",
-  "last": "2026-12-30T21:00:00-05:00",
+  "last": "2026-12-31T16:55:00-05:00",
   "modes": {
    "touch": {
     "n_cells": 41,
@@ -13,33 +13,33 @@
     "targets": {
      "1.0": {
       "real": {
-       "n": 4674,
+       "n": 4733,
        "win": 0.459,
-       "expR": -0.137,
+       "expR": -0.138,
        "sd": 0.998
       },
       "placebo": {
-       "n": 23417,
-       "win": 0.465,
-       "expR": -0.128,
+       "n": 23686,
+       "win": 0.464,
+       "expR": -0.129,
        "sd": 1.001
       },
-      "z": -0.56
+      "z": -0.57
      },
      "2.0": {
       "real": {
-       "n": 4674,
-       "win": 0.313,
+       "n": 4733,
+       "win": 0.314,
        "expR": -0.119,
        "sd": 1.393
       },
       "placebo": {
-       "n": 23417,
-       "win": 0.321,
-       "expR": -0.099,
-       "sd": 1.401
+       "n": 23686,
+       "win": 0.32,
+       "expR": -0.101,
+       "sd": 1.4
       },
-      "z": -0.9
+      "z": -0.81
      }
     },
     "by_type": [
@@ -62,18 +62,18 @@
      {
       "bucket": "ONH RESISTANCE",
       "real": {
-       "n": 40,
-       "win": 0.425,
-       "expR": -0.197,
-       "sd": 1.007
+       "n": 41,
+       "win": 0.439,
+       "expR": -0.169,
+       "sd": 1.011
       },
       "placebo": {
-       "n": 182,
+       "n": 186,
        "win": 0.495,
        "expR": -0.058,
        "sd": 1.006
       },
-      "z": -0.79
+      "z": -0.64
      },
      {
       "bucket": "ONL SUPPORT",
@@ -133,43 +133,43 @@
       },
       "placebo": {
        "n": 953,
-       "win": 0.444,
-       "expR": -0.178,
-       "sd": 1.005
+       "win": 0.442,
+       "expR": -0.182,
+       "sd": 1.006
       },
-      "z": 0.16
+      "z": 0.21
      },
      {
       "bucket": "PDH SUPPORT",
       "real": {
-       "n": 45,
-       "win": 0.533,
-       "expR": 0.014,
-       "sd": 1.011
+       "n": 49,
+       "win": 0.551,
+       "expR": 0.048,
+       "sd": 1.007
       },
       "placebo": {
-       "n": 228,
-       "win": 0.482,
-       "expR": -0.088,
-       "sd": 1.0
+       "n": 244,
+       "win": 0.492,
+       "expR": -0.069,
+       "sd": 1.001
       },
-      "z": 0.62
+      "z": 0.74
      },
      {
       "bucket": "PDH RESISTANCE",
       "real": {
-       "n": 89,
-       "win": 0.483,
-       "expR": -0.086,
+       "n": 93,
+       "win": 0.495,
+       "expR": -0.063,
        "sd": 1.005
       },
       "placebo": {
-       "n": 429,
-       "win": 0.48,
-       "expR": -0.091,
+       "n": 443,
+       "win": 0.481,
+       "expR": -0.09,
        "sd": 1.002
       },
-      "z": 0.04
+      "z": 0.24
      },
      {
       "bucket": "PDL SUPPORT",
@@ -206,34 +206,34 @@
      {
       "bucket": "PD_POC SUPPORT",
       "real": {
-       "n": 135,
-       "win": 0.43,
-       "expR": -0.201,
-       "sd": 0.996
+       "n": 136,
+       "win": 0.434,
+       "expR": -0.193,
+       "sd": 0.997
       },
       "placebo": {
-       "n": 651,
-       "win": 0.453,
-       "expR": -0.153,
+       "n": 657,
+       "win": 0.454,
+       "expR": -0.152,
        "sd": 0.999
       },
-      "z": -0.51
+      "z": -0.44
      },
      {
       "bucket": "PD_POC RESISTANCE",
       "real": {
-       "n": 148,
-       "win": 0.507,
-       "expR": -0.047,
+       "n": 149,
+       "win": 0.503,
+       "expR": -0.054,
        "sd": 1.003
       },
       "placebo": {
-       "n": 644,
-       "win": 0.458,
-       "expR": -0.141,
-       "sd": 0.999
+       "n": 650,
+       "win": 0.454,
+       "expR": -0.15,
+       "sd": 0.998
       },
-      "z": 1.03
+      "z": 1.05
      },
      {
       "bucket": "PD_VWAP SUPPORT",
@@ -254,18 +254,18 @@
      {
       "bucket": "PD_VWAP RESISTANCE",
       "real": {
-       "n": 122,
-       "win": 0.426,
-       "expR": -0.21,
-       "sd": 1.002
+       "n": 123,
+       "win": 0.423,
+       "expR": -0.217,
+       "sd": 1.0
       },
       "placebo": {
-       "n": 690,
-       "win": 0.503,
-       "expR": -0.053,
+       "n": 694,
+       "win": 0.5,
+       "expR": -0.059,
        "sd": 1.003
       },
-      "z": -1.6
+      "z": -1.61
      },
      {
       "bucket": "PWH SUPPORT",
@@ -302,66 +302,66 @@
      {
       "bucket": "PWL SUPPORT",
       "real": {
-       "n": 56,
-       "win": 0.357,
-       "expR": -0.348,
-       "sd": 0.961
+       "n": 58,
+       "win": 0.362,
+       "expR": -0.338,
+       "sd": 0.964
       },
       "placebo": {
-       "n": 288,
-       "win": 0.476,
-       "expR": -0.104,
-       "sd": 1.002
+       "n": 303,
+       "win": 0.469,
+       "expR": -0.118,
+       "sd": 1.001
       },
-      "z": -1.73
+      "z": -1.58
      },
      {
       "bucket": "PWL RESISTANCE",
       "real": {
-       "n": 49,
-       "win": 0.429,
-       "expR": -0.196,
-       "sd": 1.001
+       "n": 53,
+       "win": 0.453,
+       "expR": -0.148,
+       "sd": 1.006
       },
       "placebo": {
-       "n": 191,
-       "win": 0.419,
-       "expR": -0.217,
-       "sd": 0.988
+       "n": 209,
+       "win": 0.407,
+       "expR": -0.242,
+       "sd": 0.984
       },
-      "z": 0.13
+      "z": 0.61
      },
      {
       "bucket": "P_RTH_H SUPPORT",
       "real": {
-       "n": 87,
-       "win": 0.483,
-       "expR": -0.09,
+       "n": 90,
+       "win": 0.478,
+       "expR": -0.1,
        "sd": 1.007
       },
       "placebo": {
-       "n": 439,
-       "win": 0.462,
-       "expR": -0.148,
-       "sd": 1.05
+       "n": 451,
+       "win": 0.461,
+       "expR": -0.15,
+       "sd": 1.048
       },
-      "z": 0.49
+      "z": 0.43
      },
      {
       "bucket": "P_RTH_H RESISTANCE",
       "real": {
-       "n": 160,
-       "win": 0.481,
-       "expR": -0.098,
-       "sd": 1.009
+       "n": 163,
+       "win": 0.472,
+       "expR": -0.116,
+       "sd": 1.008
       },
       "placebo": {
-       "n": 735,
-       "win": 0.444,
-       "expR": -0.169,
-       "sd": 0.995
+       "n": 745,
+       "win": 0.439,
+       "expR": -0.178,
+       "sd": 0.994
       },
-      "z": 0.81
+      "z": 0.71
      },
      {
       "bucket": "P_RTH_L SUPPORT",
@@ -398,111 +398,111 @@
      {
       "bucket": "ROUND SUPPORT",
       "real": {
-       "n": 491,
-       "win": 0.452,
-       "expR": -0.152,
+       "n": 494,
+       "win": 0.449,
+       "expR": -0.158,
        "sd": 0.996
       },
       "placebo": {
-       "n": 2315,
-       "win": 0.463,
+       "n": 2330,
+       "win": 0.464,
        "expR": -0.128,
        "sd": 0.998
       },
-      "z": -0.48
+      "z": -0.61
      },
      {
       "bucket": "ROUND RESISTANCE",
       "real": {
-       "n": 475,
-       "win": 0.495,
-       "expR": -0.065,
+       "n": 479,
+       "win": 0.491,
+       "expR": -0.074,
        "sd": 1.002
       },
       "placebo": {
-       "n": 2308,
-       "win": 0.497,
-       "expR": -0.064,
+       "n": 2327,
+       "win": 0.494,
+       "expR": -0.068,
        "sd": 1.004
       },
-      "z": -0.02
+      "z": -0.12
      },
      {
       "bucket": "SWING SUPPORT",
       "real": {
-       "n": 820,
-       "win": 0.422,
-       "expR": -0.211,
-       "sd": 0.989
+       "n": 833,
+       "win": 0.424,
+       "expR": -0.207,
+       "sd": 0.99
       },
       "placebo": {
-       "n": 4532,
-       "win": 0.467,
-       "expR": -0.123,
+       "n": 4602,
+       "win": 0.469,
+       "expR": -0.119,
        "sd": 0.998
       },
-      "z": -2.34
+      "z": -2.36
      },
      {
       "bucket": "SWING RESISTANCE",
       "real": {
-       "n": 773,
-       "win": 0.48,
-       "expR": -0.094,
-       "sd": 0.999
+       "n": 788,
+       "win": 0.477,
+       "expR": -0.101,
+       "sd": 1.0
       },
       "placebo": {
-       "n": 4148,
-       "win": 0.47,
-       "expR": -0.119,
+       "n": 4208,
+       "win": 0.468,
+       "expR": -0.122,
        "sd": 1.005
       },
-      "z": 0.64
+      "z": 0.54
      }
     ],
     "by_feature": [
      {
       "bucket": "all",
       "real": {
-       "n": 4674,
+       "n": 4733,
        "win": 0.459,
-       "expR": -0.137,
+       "expR": -0.138,
        "sd": 0.998
       },
       "placebo": {
-       "n": 23417,
-       "win": 0.465,
-       "expR": -0.128,
+       "n": 23686,
+       "win": 0.464,
+       "expR": -0.129,
        "sd": 1.001
       },
-      "z": -0.56
+      "z": -0.57
      },
      {
       "bucket": "first_touch",
       "real": {
-       "n": 996,
-       "win": 0.41,
-       "expR": -0.238,
-       "sd": 0.987
+       "n": 1005,
+       "win": 0.407,
+       "expR": -0.243,
+       "sd": 0.985
       },
       "placebo": {
-       "n": 8635,
-       "win": 0.461,
-       "expR": -0.136,
+       "n": 8723,
+       "win": 0.459,
+       "expR": -0.14,
        "sd": 0.999
       },
-      "z": -3.08
+      "z": -3.13
      },
      {
       "bucket": "retest(2+)",
       "real": {
-       "n": 3678,
+       "n": 3728,
        "win": 0.473,
        "expR": -0.11,
        "sd": 0.999
       },
       "placebo": {
-       "n": 14782,
+       "n": 14963,
        "win": 0.467,
        "expR": -0.123,
        "sd": 1.003
@@ -512,194 +512,194 @@
      {
       "bucket": "confluence>=2",
       "real": {
-       "n": 749,
-       "win": 0.447,
-       "expR": -0.155,
+       "n": 755,
+       "win": 0.449,
+       "expR": -0.151,
        "sd": 0.997
       },
       "placebo": {
-       "n": 1681,
-       "win": 0.449,
-       "expR": -0.145,
+       "n": 1691,
+       "win": 0.448,
+       "expR": -0.147,
        "sd": 0.995
       },
-      "z": -0.23
+      "z": -0.09
      },
      {
       "bucket": "confluence=0",
       "real": {
-       "n": 2661,
-       "win": 0.463,
-       "expR": -0.131,
+       "n": 2690,
+       "win": 0.462,
+       "expR": -0.134,
        "sd": 0.998
       },
       "placebo": {
-       "n": 15511,
+       "n": 15680,
        "win": 0.467,
-       "expR": -0.126,
+       "expR": -0.127,
        "sd": 1.003
       },
-      "z": -0.24
+      "z": -0.34
      },
      {
       "bucket": "with_trend",
       "real": {
-       "n": 1461,
-       "win": 0.463,
-       "expR": -0.13,
-       "sd": 1.0
+       "n": 1482,
+       "win": 0.462,
+       "expR": -0.133,
+       "sd": 0.999
       },
       "placebo": {
-       "n": 7416,
+       "n": 7513,
        "win": 0.467,
-       "expR": -0.122,
+       "expR": -0.123,
        "sd": 1.0
       },
-      "z": -0.28
+      "z": -0.35
      },
      {
       "bucket": "counter_trend",
       "real": {
-       "n": 3213,
+       "n": 3251,
        "win": 0.458,
        "expR": -0.14,
        "sd": 0.997
       },
       "placebo": {
-       "n": 16001,
-       "win": 0.464,
-       "expR": -0.13,
+       "n": 16173,
+       "win": 0.463,
+       "expR": -0.132,
        "sd": 1.002
       },
-      "z": -0.52
+      "z": -0.42
      },
      {
       "bucket": "RTH",
       "real": {
-       "n": 1225,
-       "win": 0.458,
-       "expR": -0.131,
+       "n": 1239,
+       "win": 0.462,
+       "expR": -0.124,
        "sd": 0.998
       },
       "placebo": {
-       "n": 6195,
-       "win": 0.46,
-       "expR": -0.128,
+       "n": 6256,
+       "win": 0.463,
+       "expR": -0.122,
        "sd": 1.001
       },
-      "z": -0.1
+      "z": -0.06
      },
      {
       "bucket": "overnight",
       "real": {
-       "n": 3449,
-       "win": 0.46,
-       "expR": -0.139,
+       "n": 3494,
+       "win": 0.458,
+       "expR": -0.143,
        "sd": 0.998
       },
       "placebo": {
-       "n": 17222,
-       "win": 0.467,
-       "expR": -0.127,
+       "n": 17430,
+       "win": 0.465,
+       "expR": -0.131,
        "sd": 1.002
       },
-      "z": -0.64
+      "z": -0.65
      },
      {
       "bucket": "slow_approach",
       "real": {
-       "n": 3437,
+       "n": 3475,
        "win": 0.464,
-       "expR": -0.128,
+       "expR": -0.129,
        "sd": 0.999
       },
       "placebo": {
-       "n": 17212,
+       "n": 17366,
        "win": 0.467,
-       "expR": -0.124,
+       "expR": -0.123,
        "sd": 1.002
       },
-      "z": -0.21
+      "z": -0.32
      },
      {
       "bucket": "fast_approach",
       "real": {
-       "n": 1237,
-       "win": 0.445,
+       "n": 1258,
+       "win": 0.446,
        "expR": -0.163,
        "sd": 0.995
       },
       "placebo": {
-       "n": 6205,
-       "win": 0.46,
-       "expR": -0.137,
+       "n": 6320,
+       "win": 0.456,
+       "expR": -0.145,
        "sd": 0.999
       },
-      "z": -0.84
+      "z": -0.59
      },
      {
       "bucket": "low_vol",
       "real": {
-       "n": 2130,
-       "win": 0.47,
-       "expR": -0.131,
+       "n": 2153,
+       "win": 0.468,
+       "expR": -0.134,
        "sd": 1.0
       },
       "placebo": {
-       "n": 10586,
-       "win": 0.471,
-       "expR": -0.133,
+       "n": 10708,
+       "win": 0.47,
+       "expR": -0.134,
        "sd": 1.007
       },
-      "z": 0.08
+      "z": 0.0
      },
      {
       "bucket": "high_vol",
       "real": {
-       "n": 2544,
-       "win": 0.45,
-       "expR": -0.142,
+       "n": 2580,
+       "win": 0.451,
+       "expR": -0.141,
        "sd": 0.996
       },
       "placebo": {
-       "n": 12831,
-       "win": 0.46,
-       "expR": -0.123,
+       "n": 12978,
+       "win": 0.459,
+       "expR": -0.125,
        "sd": 0.997
       },
-      "z": -0.88
+      "z": -0.75
      },
      {
       "bucket": "support",
       "real": {
-       "n": 2385,
-       "win": 0.444,
-       "expR": -0.167,
-       "sd": 0.994
+       "n": 2411,
+       "win": 0.445,
+       "expR": -0.166,
+       "sd": 0.995
       },
       "placebo": {
-       "n": 11944,
-       "win": 0.459,
-       "expR": -0.138,
+       "n": 12078,
+       "win": 0.46,
+       "expR": -0.137,
        "sd": 0.999
       },
-      "z": -1.3
+      "z": -1.31
      },
      {
       "bucket": "resistance",
       "real": {
-       "n": 2289,
-       "win": 0.475,
-       "expR": -0.106,
+       "n": 2322,
+       "win": 0.473,
+       "expR": -0.109,
        "sd": 1.0
       },
       "placebo": {
-       "n": 11473,
-       "win": 0.471,
-       "expR": -0.116,
+       "n": 11608,
+       "win": 0.468,
+       "expR": -0.121,
        "sd": 1.004
       },
-      "z": 0.44
+      "z": 0.53
      }
     ]
    },
@@ -709,33 +709,33 @@
     "targets": {
      "1.0": {
       "real": {
-       "n": 2312,
-       "win": 0.459,
-       "expR": -0.135,
+       "n": 2341,
+       "win": 0.46,
+       "expR": -0.133,
        "sd": 0.995
       },
       "placebo": {
-       "n": 11167,
-       "win": 0.45,
-       "expR": -0.151,
+       "n": 11288,
+       "win": 0.449,
+       "expR": -0.153,
        "sd": 0.994
       },
-      "z": 0.7
+      "z": 0.89
      },
      "2.0": {
       "real": {
-       "n": 2312,
-       "win": 0.314,
-       "expR": -0.13,
+       "n": 2341,
+       "win": 0.315,
+       "expR": -0.129,
        "sd": 1.365
       },
       "placebo": {
-       "n": 11167,
+       "n": 11288,
        "win": 0.317,
-       "expR": -0.119,
+       "expR": -0.121,
        "sd": 1.371
       },
-      "z": -0.35
+      "z": -0.26
      }
     },
     "by_type": [
@@ -764,12 +764,12 @@
        "sd": 1.015
       },
       "placebo": {
-       "n": 95,
-       "win": 0.379,
-       "expR": -0.301,
-       "sd": 0.96
+       "n": 97,
+       "win": 0.392,
+       "expR": -0.276,
+       "sd": 0.966
       },
-      "z": 1.68
+      "z": 1.57
      },
      {
       "bucket": "ONL SUPPORT",
@@ -830,42 +830,42 @@
       "placebo": {
        "n": 463,
        "win": 0.469,
-       "expR": -0.108,
-       "sd": 0.997
+       "expR": -0.115,
+       "sd": 1.001
       },
-      "z": 1.38
+      "z": 1.44
      },
      {
       "bucket": "PDH SUPPORT",
       "real": {
-       "n": 23,
-       "win": 0.478,
-       "expR": -0.09,
+       "n": 25,
+       "win": 0.48,
+       "expR": -0.088,
        "sd": 1.022
       },
       "placebo": {
-       "n": 105,
-       "win": 0.448,
-       "expR": -0.154,
-       "sd": 0.998
+       "n": 114,
+       "win": 0.439,
+       "expR": -0.172,
+       "sd": 0.996
       },
-      "z": 0.27
+      "z": 0.37
      },
      {
       "bucket": "PDH RESISTANCE",
       "real": {
-       "n": 53,
-       "win": 0.453,
-       "expR": -0.163,
-       "sd": 1.049
+       "n": 56,
+       "win": 0.446,
+       "expR": -0.176,
+       "sd": 1.045
       },
       "placebo": {
-       "n": 213,
-       "win": 0.502,
-       "expR": -0.042,
+       "n": 219,
+       "win": 0.493,
+       "expR": -0.061,
        "sd": 1.002
       },
-      "z": -0.76
+      "z": -0.74
      },
      {
       "bucket": "PDL SUPPORT",
@@ -908,12 +908,12 @@
        "sd": 1.002
       },
       "placebo": {
-       "n": 301,
-       "win": 0.475,
-       "expR": -0.101,
+       "n": 302,
+       "win": 0.477,
+       "expR": -0.097,
        "sd": 1.001
       },
-      "z": -0.43
+      "z": -0.46
      },
      {
       "bucket": "PD_POC RESISTANCE",
@@ -924,12 +924,12 @@
        "sd": 1.001
       },
       "placebo": {
-       "n": 301,
-       "win": 0.472,
-       "expR": -0.112,
+       "n": 303,
+       "win": 0.469,
+       "expR": -0.119,
        "sd": 0.997
       },
-      "z": 0.12
+      "z": 0.17
      },
      {
       "bucket": "PD_VWAP SUPPORT",
@@ -958,10 +958,10 @@
       "placebo": {
        "n": 348,
        "win": 0.451,
-       "expR": -0.154,
-       "sd": 0.992
+       "expR": -0.156,
+       "sd": 0.993
       },
-      "z": 1.25
+      "z": 1.26
      },
      {
       "bucket": "PWH SUPPORT",
@@ -998,66 +998,66 @@
      {
       "bucket": "PWL SUPPORT",
       "real": {
-       "n": 16,
-       "win": 0.5,
-       "expR": -0.001,
-       "sd": 1.009
+       "n": 17,
+       "win": 0.529,
+       "expR": 0.055,
+       "sd": 1.004
       },
       "placebo": {
-       "n": 137,
-       "win": 0.38,
-       "expR": -0.273,
-       "sd": 0.953
+       "n": 141,
+       "win": 0.397,
+       "expR": -0.238,
+       "sd": 0.961
       },
-      "z": 1.03
+      "z": 1.14
      },
      {
       "bucket": "PWL RESISTANCE",
       "real": {
-       "n": 26,
+       "n": 28,
        "win": 0.5,
        "expR": -0.056,
-       "sd": 1.024
+       "sd": 1.022
       },
       "placebo": {
-       "n": 111,
-       "win": 0.532,
-       "expR": 0.012,
-       "sd": 1.005
+       "n": 120,
+       "win": 0.5,
+       "expR": -0.051,
+       "sd": 1.007
       },
-      "z": -0.31
+      "z": -0.02
      },
      {
       "bucket": "P_RTH_H SUPPORT",
       "real": {
-       "n": 37,
-       "win": 0.432,
-       "expR": -0.185,
-       "sd": 1.007
+       "n": 39,
+       "win": 0.462,
+       "expR": -0.126,
+       "sd": 1.013
       },
       "placebo": {
-       "n": 204,
-       "win": 0.451,
-       "expR": -0.151,
+       "n": 209,
+       "win": 0.455,
+       "expR": -0.144,
        "sd": 1.0
       },
-      "z": -0.19
+      "z": 0.1
      },
      {
       "bucket": "P_RTH_H RESISTANCE",
       "real": {
-       "n": 70,
-       "win": 0.429,
-       "expR": -0.2,
-       "sd": 0.991
+       "n": 71,
+       "win": 0.437,
+       "expR": -0.184,
+       "sd": 0.993
       },
       "placebo": {
-       "n": 370,
-       "win": 0.451,
-       "expR": -0.15,
-       "sd": 0.997
+       "n": 375,
+       "win": 0.445,
+       "expR": -0.162,
+       "sd": 0.996
       },
-      "z": -0.39
+      "z": -0.17
      },
      {
       "bucket": "P_RTH_L SUPPORT",
@@ -1094,1774 +1094,880 @@
      {
       "bucket": "ROUND SUPPORT",
       "real": {
-       "n": 239,
-       "win": 0.452,
-       "expR": -0.149,
-       "sd": 0.994
+       "n": 240,
+       "win": 0.454,
+       "expR": -0.145,
+       "sd": 0.995
       },
       "placebo": {
-       "n": 1142,
-       "win": 0.461,
-       "expR": -0.129,
-       "sd": 0.997
+       "n": 1150,
+       "win": 0.463,
+       "expR": -0.125,
+       "sd": 0.998
       },
       "z": -0.28
      },
      {
       "bucket": "ROUND RESISTANCE",
       "real": {
-       "n": 230,
-       "win": 0.487,
-       "expR": -0.072,
+       "n": 232,
+       "win": 0.483,
+       "expR": -0.081,
        "sd": 1.003
       },
       "placebo": {
-       "n": 1155,
+       "n": 1160,
        "win": 0.458,
-       "expR": -0.138,
-       "sd": 0.996
+       "expR": -0.14,
+       "sd": 0.997
       },
-      "z": 0.91
+      "z": 0.82
      },
      {
       "bucket": "SWING SUPPORT",
       "real": {
-       "n": 404,
-       "win": 0.436,
-       "expR": -0.182,
-       "sd": 0.99
-      },
-      "placebo": {
-       "n": 1962,
-       "win": 0.432,
-       "expR": -0.186,
+       "n": 412,
+       "win": 0.439,
+       "expR": -0.175,
        "sd": 0.991
       },
-      "z": 0.07
+      "placebo": {
+       "n": 2003,
+       "win": 0.433,
+       "expR": -0.184,
+       "sd": 0.991
+      },
+      "z": 0.17
      },
      {
       "bucket": "SWING RESISTANCE",
       "real": {
-       "n": 402,
-       "win": 0.46,
-       "expR": -0.137,
-       "sd": 0.994
+       "n": 409,
+       "win": 0.462,
+       "expR": -0.135,
+       "sd": 0.993
       },
       "placebo": {
-       "n": 1969,
-       "win": 0.466,
-       "expR": -0.12,
-       "sd": 0.997
+       "n": 1993,
+       "win": 0.463,
+       "expR": -0.128,
+       "sd": 0.998
       },
-      "z": -0.31
+      "z": -0.13
      }
     ],
     "by_feature": [
      {
       "bucket": "all",
       "real": {
-       "n": 2312,
-       "win": 0.459,
-       "expR": -0.135,
+       "n": 2341,
+       "win": 0.46,
+       "expR": -0.133,
        "sd": 0.995
       },
       "placebo": {
-       "n": 11167,
-       "win": 0.45,
-       "expR": -0.151,
+       "n": 11288,
+       "win": 0.449,
+       "expR": -0.153,
        "sd": 0.994
       },
-      "z": 0.7
+      "z": 0.89
      },
      {
       "bucket": "first_touch",
       "real": {
-       "n": 544,
-       "win": 0.441,
-       "expR": -0.169,
+       "n": 547,
+       "win": 0.439,
+       "expR": -0.174,
        "sd": 0.993
       },
       "placebo": {
-       "n": 4094,
-       "win": 0.439,
-       "expR": -0.17,
+       "n": 4138,
+       "win": 0.437,
+       "expR": -0.177,
        "sd": 0.99
       },
-      "z": 0.02
+      "z": 0.07
      },
      {
       "bucket": "retest(2+)",
       "real": {
-       "n": 1768,
-       "win": 0.464,
-       "expR": -0.125,
+       "n": 1794,
+       "win": 0.467,
+       "expR": -0.12,
        "sd": 0.996
       },
       "placebo": {
-       "n": 7073,
+       "n": 7150,
        "win": 0.456,
        "expR": -0.14,
        "sd": 0.997
       },
-      "z": 0.57
+      "z": 0.76
      },
      {
       "bucket": "confluence>=2",
       "real": {
-       "n": 411,
-       "win": 0.455,
-       "expR": -0.141,
+       "n": 414,
+       "win": 0.454,
+       "expR": -0.143,
        "sd": 0.992
       },
       "placebo": {
-       "n": 887,
-       "win": 0.446,
-       "expR": -0.153,
+       "n": 895,
+       "win": 0.445,
+       "expR": -0.156,
        "sd": 0.997
-      },
-      "z": 0.2
-     },
-     {
-      "bucket": "confluence=0",
-      "real": {
-       "n": 1264,
-       "win": 0.461,
-       "expR": -0.132,
-       "sd": 0.995
-      },
-      "placebo": {
-       "n": 7194,
-       "win": 0.449,
-       "expR": -0.154,
-       "sd": 0.994
-      },
-      "z": 0.73
-     },
-     {
-      "bucket": "with_trend",
-      "real": {
-       "n": 651,
-       "win": 0.488,
-       "expR": -0.077,
-       "sd": 0.998
-      },
-      "placebo": {
-       "n": 3255,
-       "win": 0.457,
-       "expR": -0.136,
-       "sd": 0.998
-      },
-      "z": 1.38
-     },
-     {
-      "bucket": "counter_trend",
-      "real": {
-       "n": 1661,
-       "win": 0.447,
-       "expR": -0.158,
-       "sd": 0.993
-      },
-      "placebo": {
-       "n": 7912,
-       "win": 0.447,
-       "expR": -0.157,
-       "sd": 0.993
-      },
-      "z": -0.04
-     },
-     {
-      "bucket": "RTH",
-      "real": {
-       "n": 682,
-       "win": 0.457,
-       "expR": -0.138,
-       "sd": 0.989
-      },
-      "placebo": {
-       "n": 3233,
-       "win": 0.447,
-       "expR": -0.155,
-       "sd": 0.991
-      },
-      "z": 0.41
-     },
-     {
-      "bucket": "overnight",
-      "real": {
-       "n": 1630,
-       "win": 0.46,
-       "expR": -0.134,
-       "sd": 0.998
-      },
-      "placebo": {
-       "n": 7934,
-       "win": 0.451,
-       "expR": -0.15,
-       "sd": 0.996
-      },
-      "z": 0.59
-     },
-     {
-      "bucket": "slow_approach",
-      "real": {
-       "n": 1647,
-       "win": 0.464,
-       "expR": -0.125,
-       "sd": 0.998
-      },
-      "placebo": {
-       "n": 7972,
-       "win": 0.444,
-       "expR": -0.164,
-       "sd": 0.993
-      },
-      "z": 1.45
-     },
-     {
-      "bucket": "fast_approach",
-      "real": {
-       "n": 665,
-       "win": 0.447,
-       "expR": -0.16,
-       "sd": 0.989
-      },
-      "placebo": {
-       "n": 3195,
-       "win": 0.465,
-       "expR": -0.12,
-       "sd": 0.995
-      },
-      "z": -0.95
-     },
-     {
-      "bucket": "low_vol",
-      "real": {
-       "n": 901,
-       "win": 0.492,
-       "expR": -0.075,
-       "sd": 1.003
-      },
-      "placebo": {
-       "n": 4179,
-       "win": 0.475,
-       "expR": -0.108,
-       "sd": 1.0
-      },
-      "z": 0.9
-     },
-     {
-      "bucket": "high_vol",
-      "real": {
-       "n": 1411,
-       "win": 0.438,
-       "expR": -0.174,
-       "sd": 0.989
-      },
-      "placebo": {
-       "n": 6988,
-       "win": 0.435,
-       "expR": -0.177,
-       "sd": 0.989
-      },
-      "z": 0.1
-     },
-     {
-      "bucket": "support",
-      "real": {
-       "n": 1153,
-       "win": 0.439,
-       "expR": -0.174,
-       "sd": 0.99
-      },
-      "placebo": {
-       "n": 5556,
-       "win": 0.435,
-       "expR": -0.181,
-       "sd": 0.991
       },
       "z": 0.22
      },
      {
+      "bucket": "confluence=0",
+      "real": {
+       "n": 1275,
+       "win": 0.462,
+       "expR": -0.131,
+       "sd": 0.995
+      },
+      "placebo": {
+       "n": 7273,
+       "win": 0.449,
+       "expR": -0.156,
+       "sd": 0.994
+      },
+      "z": 0.83
+     },
+     {
+      "bucket": "with_trend",
+      "real": {
+       "n": 661,
+       "win": 0.49,
+       "expR": -0.074,
+       "sd": 0.998
+      },
+      "placebo": {
+       "n": 3297,
+       "win": 0.457,
+       "expR": -0.136,
+       "sd": 0.998
+      },
+      "z": 1.46
+     },
+     {
+      "bucket": "counter_trend",
+      "real": {
+       "n": 1680,
+       "win": 0.449,
+       "expR": -0.156,
+       "sd": 0.994
+      },
+      "placebo": {
+       "n": 7991,
+       "win": 0.446,
+       "expR": -0.161,
+       "sd": 0.993
+      },
+      "z": 0.19
+     },
+     {
+      "bucket": "RTH",
+      "real": {
+       "n": 689,
+       "win": 0.46,
+       "expR": -0.133,
+       "sd": 0.99
+      },
+      "placebo": {
+       "n": 3278,
+       "win": 0.447,
+       "expR": -0.154,
+       "sd": 0.991
+      },
+      "z": 0.51
+     },
+     {
+      "bucket": "overnight",
+      "real": {
+       "n": 1652,
+       "win": 0.461,
+       "expR": -0.133,
+       "sd": 0.998
+      },
+      "placebo": {
+       "n": 8010,
+       "win": 0.45,
+       "expR": -0.153,
+       "sd": 0.996
+      },
+      "z": 0.74
+     },
+     {
+      "bucket": "slow_approach",
+      "real": {
+       "n": 1664,
+       "win": 0.466,
+       "expR": -0.122,
+       "sd": 0.998
+      },
+      "placebo": {
+       "n": 8038,
+       "win": 0.445,
+       "expR": -0.163,
+       "sd": 0.993
+      },
+      "z": 1.53
+     },
+     {
+      "bucket": "fast_approach",
+      "real": {
+       "n": 677,
+       "win": 0.448,
+       "expR": -0.158,
+       "sd": 0.989
+      },
+      "placebo": {
+       "n": 3250,
+       "win": 0.462,
+       "expR": -0.13,
+       "sd": 0.996
+      },
+      "z": -0.67
+     },
+     {
+      "bucket": "low_vol",
+      "real": {
+       "n": 915,
+       "win": 0.497,
+       "expR": -0.064,
+       "sd": 1.003
+      },
+      "placebo": {
+       "n": 4220,
+       "win": 0.477,
+       "expR": -0.104,
+       "sd": 1.001
+      },
+      "z": 1.09
+     },
+     {
+      "bucket": "high_vol",
+      "real": {
+       "n": 1426,
+       "win": 0.437,
+       "expR": -0.177,
+       "sd": 0.988
+      },
+      "placebo": {
+       "n": 7068,
+       "win": 0.433,
+       "expR": -0.183,
+       "sd": 0.99
+      },
+      "z": 0.21
+     },
+     {
+      "bucket": "support",
+      "real": {
+       "n": 1167,
+       "win": 0.442,
+       "expR": -0.167,
+       "sd": 0.991
+      },
+      "placebo": {
+       "n": 5624,
+       "win": 0.436,
+       "expR": -0.178,
+       "sd": 0.991
+      },
+      "z": 0.35
+     },
+     {
       "bucket": "resistance",
       "real": {
-       "n": 1159,
+       "n": 1174,
        "win": 0.479,
-       "expR": -0.097,
+       "expR": -0.098,
        "sd": 0.999
       },
       "placebo": {
-       "n": 5611,
-       "win": 0.465,
-       "expR": -0.122,
+       "n": 5664,
+       "win": 0.463,
+       "expR": -0.129,
        "sd": 0.997
       },
-      "z": 0.78
+      "z": 0.97
      }
     ]
    }
   },
   "current": {
-   "asof": "2026-12-30T21:00:00-05:00",
-   "close": 3541.9,
-   "atr": 6.414,
-   "ema50": 3534.727,
+   "asof": "2026-12-31T16:55:00-05:00",
+   "close": 3589.0,
+   "atr": 2.621,
+   "ema50": 3588.162,
    "levels": [
     {
-     "level": "SWING_L@3541.40",
+     "level": "SWING_H@3591.10",
      "type": "SWING",
-     "price": 3541.4,
-     "side": "SUPPORT",
-     "dist_atr": 0.08,
-     "confluence": [],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING SUPPORT",
-       "real": {
-        "n": 820,
-        "win": 0.422,
-        "expR": -0.211,
-        "sd": 0.989
-       },
-       "placebo": {
-        "n": 4532,
-        "win": 0.467,
-        "expR": -0.123,
-        "sd": 0.998
-       },
-       "z": -2.34
-      },
-      "reclaim": {
-       "bucket": "SWING SUPPORT",
-       "real": {
-        "n": 404,
-        "win": 0.436,
-        "expR": -0.182,
-        "sd": 0.99
-       },
-       "placebo": {
-        "n": 1962,
-        "win": 0.432,
-        "expR": -0.186,
-        "sd": 0.991
-       },
-       "z": 0.07
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 2661,
-         "win": 0.463,
-         "expR": -0.131,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 15511,
-         "win": 0.467,
-         "expR": -0.126,
-         "sd": 1.003
-        },
-        "z": -0.24
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
-         "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
-        },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
-       }
-      },
-      "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1264,
-         "win": 0.461,
-         "expR": -0.132,
-         "sd": 0.995
-        },
-        "placebo": {
-         "n": 7194,
-         "win": 0.449,
-         "expR": -0.154,
-         "sd": 0.994
-        },
-        "z": 0.73
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 3255,
-         "win": 0.457,
-         "expR": -0.136,
-         "sd": 0.998
-        },
-        "z": 1.38
-       }
-      }
-     },
-     "reasons": [
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PDC",
-     "type": "PDC",
-     "price": 3536.8,
-     "side": "SUPPORT",
+     "price": 3591.1,
+     "side": "RESISTANCE",
      "dist_atr": 0.8,
      "confluence": [],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "PDC SUPPORT",
-       "real": {
-        "n": 190,
-        "win": 0.442,
-        "expR": -0.175,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 935,
-        "win": 0.433,
-        "expR": -0.194,
-        "sd": 0.992
-       },
-       "z": 0.24
-      },
-      "reclaim": {
-       "bucket": "PDC SUPPORT",
-       "real": {
-        "n": 82,
-        "win": 0.463,
-        "expR": -0.127,
-        "sd": 1.005
-       },
-       "placebo": {
-        "n": 416,
-        "win": 0.413,
-        "expR": -0.227,
-        "sd": 0.99
-       },
-       "z": 0.83
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 2661,
-         "win": 0.463,
-         "expR": -0.131,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 15511,
-         "win": 0.467,
-         "expR": -0.126,
-         "sd": 1.003
-        },
-        "z": -0.24
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
-         "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
-        },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
-       }
-      },
-      "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1264,
-         "win": 0.461,
-         "expR": -0.132,
-         "sd": 0.995
-        },
-        "placebo": {
-         "n": 7194,
-         "win": 0.449,
-         "expR": -0.154,
-         "sd": 0.994
-        },
-        "z": 0.73
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 3255,
-         "win": 0.457,
-         "expR": -0.136,
-         "sd": 0.998
-        },
-        "z": 1.38
-       }
-      }
-     },
-     "reasons": [
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "ROUND1",
-     "type": "ROUND",
-     "price": 3550.0,
-     "side": "RESISTANCE",
-     "dist_atr": 1.26,
-     "confluence": [
-      "SWING_L@3550.10"
-     ],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 475,
-        "win": 0.495,
-        "expR": -0.065,
-        "sd": 1.002
-       },
-       "placebo": {
-        "n": 2308,
-        "win": 0.497,
-        "expR": -0.064,
-        "sd": 1.004
-       },
-       "z": -0.02
-      },
-      "reclaim": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 230,
-        "win": 0.487,
-        "expR": -0.072,
-        "sd": 1.003
-       },
-       "placebo": {
-        "n": 1155,
-        "win": 0.458,
-        "expR": -0.138,
-        "sd": 0.996
-       },
-       "z": 0.91
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
-        },
-        "z": -0.52
-       }
-      },
-      "reclaim": {
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
-        },
-        "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
-        },
-        "z": -0.04
-       }
-      }
-     },
-     "reasons": [
-      "confluence with SWING_L@3550.10",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3550.10",
-     "type": "SWING",
-     "price": 3550.1,
-     "side": "RESISTANCE",
-     "dist_atr": 1.28,
-     "confluence": [
-      "PD_VWAP",
-      "ROUND1"
-     ],
      "aligned": false,
      "history": {
       "touch": {
        "bucket": "SWING RESISTANCE",
        "real": {
-        "n": 773,
-        "win": 0.48,
-        "expR": -0.094,
-        "sd": 0.999
+        "n": 788,
+        "win": 0.477,
+        "expR": -0.101,
+        "sd": 1.0
        },
        "placebo": {
-        "n": 4148,
-        "win": 0.47,
-        "expR": -0.119,
+        "n": 4208,
+        "win": 0.468,
+        "expR": -0.122,
         "sd": 1.005
        },
-       "z": 0.64
+       "z": 0.54
       },
       "reclaim": {
        "bucket": "SWING RESISTANCE",
        "real": {
-        "n": 402,
-        "win": 0.46,
-        "expR": -0.137,
-        "sd": 0.994
+        "n": 409,
+        "win": 0.462,
+        "expR": -0.135,
+        "sd": 0.993
        },
        "placebo": {
-        "n": 1969,
-        "win": 0.466,
-        "expR": -0.12,
-        "sd": 0.997
-       },
-       "z": -0.31
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 749,
-         "win": 0.447,
-         "expR": -0.155,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 1681,
-         "win": 0.449,
-         "expR": -0.145,
-         "sd": 0.995
-        },
-        "z": -0.23
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
-        },
-        "z": -0.52
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 411,
-         "win": 0.455,
-         "expR": -0.141,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 887,
-         "win": 0.446,
-         "expR": -0.153,
-         "sd": 0.997
-        },
-        "z": 0.2
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
-        },
-        "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
-        },
-        "z": -0.04
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PD_VWAP, ROUND1",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PD_VWAP",
-     "type": "PD_VWAP",
-     "price": 3551.7,
-     "side": "RESISTANCE",
-     "dist_atr": 1.52,
-     "confluence": [
-      "SWING_L@3550.10"
-     ],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "PD_VWAP RESISTANCE",
-       "real": {
-        "n": 122,
-        "win": 0.426,
-        "expR": -0.21,
-        "sd": 1.002
-       },
-       "placebo": {
-        "n": 690,
-        "win": 0.503,
-        "expR": -0.053,
-        "sd": 1.003
-       },
-       "z": -1.6
-      },
-      "reclaim": {
-       "bucket": "PD_VWAP RESISTANCE",
-       "real": {
-        "n": 63,
-        "win": 0.54,
-        "expR": 0.016,
-        "sd": 0.996
-       },
-       "placebo": {
-        "n": 348,
-        "win": 0.451,
-        "expR": -0.154,
-        "sd": 0.992
-       },
-       "z": 1.25
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
-        },
-        "z": -0.52
-       }
-      },
-      "reclaim": {
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
-        },
-        "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
-        },
-        "z": -0.04
-       }
-      }
-     },
-     "reasons": [
-      "confluence with SWING_L@3550.10",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "ROUND0",
-     "type": "ROUND",
-     "price": 3525.0,
-     "side": "SUPPORT",
-     "dist_atr": 2.63,
-     "confluence": [
-      "PDL",
-      "P_RTH_L",
-      "SWING_L@3524.70"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "ROUND SUPPORT",
-       "real": {
-        "n": 491,
-        "win": 0.452,
-        "expR": -0.152,
-        "sd": 0.996
-       },
-       "placebo": {
-        "n": 2315,
+        "n": 1993,
         "win": 0.463,
         "expR": -0.128,
         "sd": 0.998
        },
-       "z": -0.48
-      },
-      "reclaim": {
-       "bucket": "ROUND SUPPORT",
-       "real": {
-        "n": 239,
-        "win": 0.452,
-        "expR": -0.149,
-        "sd": 0.994
-       },
-       "placebo": {
-        "n": 1142,
-        "win": 0.461,
-        "expR": -0.129,
-        "sd": 0.997
-       },
-       "z": -0.28
+       "z": -0.13
       }
      },
      "feature_history": {
       "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
+       "confluence=0": {
+        "bucket": "confluence=0",
         "real": {
-         "n": 749,
-         "win": 0.447,
-         "expR": -0.155,
+         "n": 2690,
+         "win": 0.462,
+         "expR": -0.134,
+         "sd": 0.998
+        },
+        "placebo": {
+         "n": 15680,
+         "win": 0.467,
+         "expR": -0.127,
+         "sd": 1.003
+        },
+        "z": -0.34
+       },
+       "counter_trend": {
+        "bucket": "counter_trend",
+        "real": {
+         "n": 3251,
+         "win": 0.458,
+         "expR": -0.14,
          "sd": 0.997
         },
         "placebo": {
-         "n": 1681,
-         "win": 0.449,
-         "expR": -0.145,
-         "sd": 0.995
-        },
-        "z": -0.23
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
+         "n": 16173,
          "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
+         "expR": -0.132,
+         "sd": 1.002
         },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
+        "z": -0.42
        }
       },
       "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
+       "confluence=0": {
+        "bucket": "confluence=0",
         "real": {
-         "n": 411,
-         "win": 0.455,
-         "expR": -0.141,
-         "sd": 0.992
+         "n": 1275,
+         "win": 0.462,
+         "expR": -0.131,
+         "sd": 0.995
         },
         "placebo": {
-         "n": 887,
-         "win": 0.446,
-         "expR": -0.153,
-         "sd": 0.997
+         "n": 7273,
+         "win": 0.449,
+         "expR": -0.156,
+         "sd": 0.994
         },
-        "z": 0.2
+        "z": 0.83
        },
-       "with_trend": {
-        "bucket": "with_trend",
+       "counter_trend": {
+        "bucket": "counter_trend",
         "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
-         "sd": 0.998
+         "n": 1680,
+         "win": 0.449,
+         "expR": -0.156,
+         "sd": 0.994
         },
         "placebo": {
-         "n": 3255,
-         "win": 0.457,
-         "expR": -0.136,
-         "sd": 0.998
+         "n": 7991,
+         "win": 0.446,
+         "expR": -0.161,
+         "sd": 0.993
         },
-        "z": 1.38
+        "z": 0.19
        }
       }
      },
      "reasons": [
-      "confluence with PDL, P_RTH_L, SWING_L@3524.70",
-      "with the trend (price vs EMA50)"
+      "COUNTER-trend (price vs EMA50)"
      ]
     },
     {
-     "level": "PDL",
-     "type": "PDL",
-     "price": 3524.7,
-     "side": "SUPPORT",
-     "dist_atr": 2.68,
-     "confluence": [
-      "P_RTH_L",
-      "ROUND0",
-      "SWING_L@3524.70"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "PDL SUPPORT",
-       "real": {
-        "n": 142,
-        "win": 0.43,
-        "expR": -0.195,
-        "sd": 0.995
-       },
-       "placebo": {
-        "n": 650,
-        "win": 0.414,
-        "expR": -0.225,
-        "sd": 0.986
-       },
-       "z": 0.33
-      },
-      "reclaim": {
-       "bucket": "PDL SUPPORT",
-       "real": {
-        "n": 80,
-        "win": 0.425,
-        "expR": -0.194,
-        "sd": 0.995
-       },
-       "placebo": {
-        "n": 340,
-        "win": 0.376,
-        "expR": -0.293,
-        "sd": 0.971
-       },
-       "z": 0.8
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 749,
-         "win": 0.447,
-         "expR": -0.155,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 1681,
-         "win": 0.449,
-         "expR": -0.145,
-         "sd": 0.995
-        },
-        "z": -0.23
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
-         "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
-        },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 411,
-         "win": 0.455,
-         "expR": -0.141,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 887,
-         "win": 0.446,
-         "expR": -0.153,
-         "sd": 0.997
-        },
-        "z": 0.2
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 3255,
-         "win": 0.457,
-         "expR": -0.136,
-         "sd": 0.998
-        },
-        "z": 1.38
-       }
-      }
-     },
-     "reasons": [
-      "confluence with P_RTH_L, ROUND0, SWING_L@3524.70",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "P_RTH_L",
-     "type": "P_RTH_L",
-     "price": 3524.7,
-     "side": "SUPPORT",
-     "dist_atr": 2.68,
-     "confluence": [
-      "PDL",
-      "ROUND0",
-      "SWING_L@3524.70"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "P_RTH_L SUPPORT",
-       "real": {
-        "n": 168,
-        "win": 0.435,
-        "expR": -0.188,
-        "sd": 0.994
-       },
-       "placebo": {
-        "n": 778,
-        "win": 0.463,
-        "expR": -0.129,
-        "sd": 0.999
-       },
-       "z": -0.7
-      },
-      "reclaim": {
-       "bucket": "P_RTH_L SUPPORT",
-       "real": {
-        "n": 91,
-        "win": 0.385,
-        "expR": -0.279,
-        "sd": 0.982
-       },
-       "placebo": {
-        "n": 384,
-        "win": 0.388,
-        "expR": -0.28,
-        "sd": 0.97
-       },
-       "z": 0.01
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 749,
-         "win": 0.447,
-         "expR": -0.155,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 1681,
-         "win": 0.449,
-         "expR": -0.145,
-         "sd": 0.995
-        },
-        "z": -0.23
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
-         "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
-        },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 411,
-         "win": 0.455,
-         "expR": -0.141,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 887,
-         "win": 0.446,
-         "expR": -0.153,
-         "sd": 0.997
-        },
-        "z": 0.2
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 3255,
-         "win": 0.457,
-         "expR": -0.136,
-         "sd": 0.998
-        },
-        "z": 1.38
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PDL, ROUND0, SWING_L@3524.70",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3524.70",
+     "level": "SWING_H@3585.70",
      "type": "SWING",
-     "price": 3524.7,
+     "price": 3585.7,
      "side": "SUPPORT",
-     "dist_atr": 2.68,
-     "confluence": [
-      "PDL",
-      "P_RTH_L",
-      "ROUND0"
-     ],
+     "dist_atr": 1.26,
+     "confluence": [],
      "aligned": true,
      "history": {
       "touch": {
        "bucket": "SWING SUPPORT",
        "real": {
-        "n": 820,
-        "win": 0.422,
-        "expR": -0.211,
-        "sd": 0.989
-       },
-       "placebo": {
-        "n": 4532,
-        "win": 0.467,
-        "expR": -0.123,
-        "sd": 0.998
-       },
-       "z": -2.34
-      },
-      "reclaim": {
-       "bucket": "SWING SUPPORT",
-       "real": {
-        "n": 404,
-        "win": 0.436,
-        "expR": -0.182,
+        "n": 833,
+        "win": 0.424,
+        "expR": -0.207,
         "sd": 0.99
        },
        "placebo": {
-        "n": 1962,
-        "win": 0.432,
-        "expR": -0.186,
+        "n": 4602,
+        "win": 0.469,
+        "expR": -0.119,
+        "sd": 0.998
+       },
+       "z": -2.36
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 412,
+        "win": 0.439,
+        "expR": -0.175,
         "sd": 0.991
        },
-       "z": 0.07
+       "placebo": {
+        "n": 2003,
+        "win": 0.433,
+        "expR": -0.184,
+        "sd": 0.991
+       },
+       "z": 0.17
       }
      },
      "feature_history": {
       "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
+       "confluence=0": {
+        "bucket": "confluence=0",
         "real": {
-         "n": 749,
-         "win": 0.447,
-         "expR": -0.155,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 1681,
-         "win": 0.449,
-         "expR": -0.145,
-         "sd": 0.995
-        },
-        "z": -0.23
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1461,
-         "win": 0.463,
-         "expR": -0.13,
-         "sd": 1.0
-        },
-        "placebo": {
-         "n": 7416,
-         "win": 0.467,
-         "expR": -0.122,
-         "sd": 1.0
-        },
-        "z": -0.28
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 411,
-         "win": 0.455,
-         "expR": -0.141,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 887,
-         "win": 0.446,
-         "expR": -0.153,
-         "sd": 0.997
-        },
-        "z": 0.2
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 651,
-         "win": 0.488,
-         "expR": -0.077,
+         "n": 2690,
+         "win": 0.462,
+         "expR": -0.134,
          "sd": 0.998
         },
         "placebo": {
-         "n": 3255,
+         "n": 15680,
+         "win": 0.467,
+         "expR": -0.127,
+         "sd": 1.003
+        },
+        "z": -0.34
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1482,
+         "win": 0.462,
+         "expR": -0.133,
+         "sd": 0.999
+        },
+        "placebo": {
+         "n": 7513,
+         "win": 0.467,
+         "expR": -0.123,
+         "sd": 1.0
+        },
+        "z": -0.35
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1275,
+         "win": 0.462,
+         "expR": -0.131,
+         "sd": 0.995
+        },
+        "placebo": {
+         "n": 7273,
+         "win": 0.449,
+         "expR": -0.156,
+         "sd": 0.994
+        },
+        "z": 0.83
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 661,
+         "win": 0.49,
+         "expR": -0.074,
+         "sd": 0.998
+        },
+        "placebo": {
+         "n": 3297,
          "win": 0.457,
          "expR": -0.136,
          "sd": 0.998
         },
-        "z": 1.38
+        "z": 1.46
        }
       }
      },
      "reasons": [
-      "confluence with PDL, P_RTH_L, ROUND0",
       "with the trend (price vs EMA50)"
      ]
     },
     {
-     "level": "PD_POC",
-     "type": "PD_POC",
-     "price": 3560.4,
-     "side": "RESISTANCE",
-     "dist_atr": 2.89,
-     "confluence": [],
-     "aligned": false,
+     "level": "PDH",
+     "type": "PDH",
+     "price": 3583.0,
+     "side": "SUPPORT",
+     "dist_atr": 2.29,
+     "confluence": [
+      "SWING_H@3583.00"
+     ],
+     "aligned": true,
      "history": {
       "touch": {
-       "bucket": "PD_POC RESISTANCE",
+       "bucket": "PDH SUPPORT",
        "real": {
-        "n": 148,
-        "win": 0.507,
-        "expR": -0.047,
-        "sd": 1.003
+        "n": 49,
+        "win": 0.551,
+        "expR": 0.048,
+        "sd": 1.007
        },
        "placebo": {
-        "n": 644,
-        "win": 0.458,
-        "expR": -0.141,
-        "sd": 0.999
-       },
-       "z": 1.03
-      },
-      "reclaim": {
-       "bucket": "PD_POC RESISTANCE",
-       "real": {
-        "n": 74,
-        "win": 0.486,
-        "expR": -0.097,
+        "n": 244,
+        "win": 0.492,
+        "expR": -0.069,
         "sd": 1.001
        },
-       "placebo": {
-        "n": 301,
-        "win": 0.472,
-        "expR": -0.112,
-        "sd": 0.997
-       },
-       "z": 0.12
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 2661,
-         "win": 0.463,
-         "expR": -0.131,
-         "sd": 0.998
-        },
-        "placebo": {
-         "n": 15511,
-         "win": 0.467,
-         "expR": -0.126,
-         "sd": 1.003
-        },
-        "z": -0.24
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
-        },
-        "z": -0.52
-       }
+       "z": 0.74
       },
       "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1264,
-         "win": 0.461,
-         "expR": -0.132,
-         "sd": 0.995
-        },
-        "placebo": {
-         "n": 7194,
-         "win": 0.449,
-         "expR": -0.154,
-         "sd": 0.994
-        },
-        "z": 0.73
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
-        },
-        "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
-        },
-        "z": -0.04
-       }
-      }
-     },
-     "reasons": [
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_H@3567.30",
-     "type": "SWING",
-     "price": 3567.3,
-     "side": "RESISTANCE",
-     "dist_atr": 3.96,
-     "confluence": [],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "PDH SUPPORT",
        "real": {
-        "n": 773,
+        "n": 25,
         "win": 0.48,
-        "expR": -0.094,
-        "sd": 0.999
+        "expR": -0.088,
+        "sd": 1.022
        },
        "placebo": {
-        "n": 4148,
-        "win": 0.47,
-        "expR": -0.119,
-        "sd": 1.005
+        "n": 114,
+        "win": 0.439,
+        "expR": -0.172,
+        "sd": 0.996
        },
-       "z": 0.64
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 402,
-        "win": 0.46,
-        "expR": -0.137,
-        "sd": 0.994
-       },
-       "placebo": {
-        "n": 1969,
-        "win": 0.466,
-        "expR": -0.12,
-        "sd": 0.997
-       },
-       "z": -0.31
+       "z": 0.37
       }
      },
      "feature_history": {
       "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 2661,
-         "win": 0.463,
-         "expR": -0.131,
-         "sd": 0.998
+         "n": 1482,
+         "win": 0.462,
+         "expR": -0.133,
+         "sd": 0.999
         },
         "placebo": {
-         "n": 15511,
+         "n": 7513,
          "win": 0.467,
-         "expR": -0.126,
-         "sd": 1.003
+         "expR": -0.123,
+         "sd": 1.0
         },
-        "z": -0.24
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
-        },
-        "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
-        },
-        "z": -0.52
+        "z": -0.35
        }
       },
       "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 1264,
-         "win": 0.461,
-         "expR": -0.132,
-         "sd": 0.995
+         "n": 661,
+         "win": 0.49,
+         "expR": -0.074,
+         "sd": 0.998
         },
         "placebo": {
-         "n": 7194,
-         "win": 0.449,
-         "expR": -0.154,
-         "sd": 0.994
+         "n": 3297,
+         "win": 0.457,
+         "expR": -0.136,
+         "sd": 0.998
         },
-        "z": 0.73
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
-        },
-        "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
-        },
-        "z": -0.04
+        "z": 1.46
        }
       }
      },
      "reasons": [
-      "COUNTER-trend (price vs EMA50)"
+      "confluence with SWING_H@3583.00",
+      "with the trend (price vs EMA50)"
      ]
     },
     {
-     "level": "P_RTH_H",
-     "type": "P_RTH_H",
-     "price": 3570.1,
-     "side": "RESISTANCE",
-     "dist_atr": 4.4,
+     "level": "SWING_H@3583.00",
+     "type": "SWING",
+     "price": 3583.0,
+     "side": "SUPPORT",
+     "dist_atr": 2.29,
      "confluence": [
-      "SWING_H@3570.10"
+      "PDH"
      ],
-     "aligned": false,
+     "aligned": true,
      "history": {
       "touch": {
-       "bucket": "P_RTH_H RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 160,
-        "win": 0.481,
-        "expR": -0.098,
-        "sd": 1.009
+        "n": 833,
+        "win": 0.424,
+        "expR": -0.207,
+        "sd": 0.99
        },
        "placebo": {
-        "n": 735,
-        "win": 0.444,
-        "expR": -0.169,
-        "sd": 0.995
+        "n": 4602,
+        "win": 0.469,
+        "expR": -0.119,
+        "sd": 0.998
        },
-       "z": 0.81
+       "z": -2.36
       },
       "reclaim": {
-       "bucket": "P_RTH_H RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 70,
-        "win": 0.429,
-        "expR": -0.2,
+        "n": 412,
+        "win": 0.439,
+        "expR": -0.175,
         "sd": 0.991
        },
        "placebo": {
-        "n": 370,
-        "win": 0.451,
-        "expR": -0.15,
-        "sd": 0.997
+        "n": 2003,
+        "win": 0.433,
+        "expR": -0.184,
+        "sd": 0.991
        },
-       "z": -0.39
+       "z": 0.17
       }
      },
      "feature_history": {
       "touch": {
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
+         "n": 1482,
+         "win": 0.462,
+         "expR": -0.133,
+         "sd": 0.999
         },
         "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
+         "n": 7513,
+         "win": 0.467,
+         "expR": -0.123,
+         "sd": 1.0
         },
-        "z": -0.52
+        "z": -0.35
        }
       },
       "reclaim": {
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
+         "n": 661,
+         "win": 0.49,
+         "expR": -0.074,
+         "sd": 0.998
         },
         "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
+         "n": 3297,
+         "win": 0.457,
+         "expR": -0.136,
+         "sd": 0.998
         },
-        "z": -0.04
+        "z": 1.46
        }
       }
      },
      "reasons": [
-      "confluence with SWING_H@3570.10",
-      "COUNTER-trend (price vs EMA50)"
+      "confluence with PDH",
+      "with the trend (price vs EMA50)"
      ]
     },
     {
-     "level": "SWING_H@3570.10",
-     "type": "SWING",
-     "price": 3570.1,
-     "side": "RESISTANCE",
-     "dist_atr": 4.4,
-     "confluence": [
-      "P_RTH_H"
-     ],
-     "aligned": false,
+     "level": "PWL",
+     "type": "PWL",
+     "price": 3581.7,
+     "side": "SUPPORT",
+     "dist_atr": 2.78,
+     "confluence": [],
+     "aligned": true,
      "history": {
       "touch": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "PWL SUPPORT",
        "real": {
-        "n": 773,
-        "win": 0.48,
-        "expR": -0.094,
-        "sd": 0.999
+        "n": 58,
+        "win": 0.362,
+        "expR": -0.338,
+        "sd": 0.964
        },
        "placebo": {
-        "n": 4148,
-        "win": 0.47,
-        "expR": -0.119,
-        "sd": 1.005
+        "n": 303,
+        "win": 0.469,
+        "expR": -0.118,
+        "sd": 1.001
        },
-       "z": 0.64
+       "z": -1.58
       },
       "reclaim": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "PWL SUPPORT",
        "real": {
-        "n": 402,
-        "win": 0.46,
-        "expR": -0.137,
-        "sd": 0.994
+        "n": 17,
+        "win": 0.529,
+        "expR": 0.055,
+        "sd": 1.004
        },
        "placebo": {
-        "n": 1969,
-        "win": 0.466,
-        "expR": -0.12,
-        "sd": 0.997
+        "n": 141,
+        "win": 0.397,
+        "expR": -0.238,
+        "sd": 0.961
        },
-       "z": -0.31
+       "z": 1.14
       }
      },
      "feature_history": {
       "touch": {
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "confluence=0": {
+        "bucket": "confluence=0",
         "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
+         "n": 2690,
+         "win": 0.462,
+         "expR": -0.134,
+         "sd": 0.998
         },
         "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
+         "n": 15680,
+         "win": 0.467,
+         "expR": -0.127,
+         "sd": 1.003
         },
-        "z": -0.52
+        "z": -0.34
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1482,
+         "win": 0.462,
+         "expR": -0.133,
+         "sd": 0.999
+        },
+        "placebo": {
+         "n": 7513,
+         "win": 0.467,
+         "expR": -0.123,
+         "sd": 1.0
+        },
+        "z": -0.35
        }
       },
       "reclaim": {
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "confluence=0": {
+        "bucket": "confluence=0",
         "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
+         "n": 1275,
+         "win": 0.462,
+         "expR": -0.131,
+         "sd": 0.995
         },
         "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
+         "n": 7273,
+         "win": 0.449,
+         "expR": -0.156,
+         "sd": 0.994
         },
-        "z": -0.04
+        "z": 0.83
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 661,
+         "win": 0.49,
+         "expR": -0.074,
+         "sd": 0.998
+        },
+        "placebo": {
+         "n": 3297,
+         "win": 0.457,
+         "expR": -0.136,
+         "sd": 0.998
+        },
+        "z": 1.46
        }
       }
      },
      "reasons": [
-      "confluence with P_RTH_H",
-      "COUNTER-trend (price vs EMA50)"
+      "with the trend (price vs EMA50)"
      ]
     },
     {
      "level": "ROUND2",
      "type": "ROUND",
      "price": 3575.0,
-     "side": "RESISTANCE",
-     "dist_atr": 5.16,
+     "side": "SUPPORT",
+     "dist_atr": 5.34,
      "confluence": [],
-     "aligned": false,
+     "aligned": true,
      "history": {
       "touch": {
-       "bucket": "ROUND RESISTANCE",
+       "bucket": "ROUND SUPPORT",
        "real": {
-        "n": 475,
-        "win": 0.495,
-        "expR": -0.065,
-        "sd": 1.002
-       },
-       "placebo": {
-        "n": 2308,
-        "win": 0.497,
-        "expR": -0.064,
-        "sd": 1.004
-       },
-       "z": -0.02
-      },
-      "reclaim": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 230,
-        "win": 0.487,
-        "expR": -0.072,
-        "sd": 1.003
-       },
-       "placebo": {
-        "n": 1155,
-        "win": 0.458,
-        "expR": -0.138,
+        "n": 494,
+        "win": 0.449,
+        "expR": -0.158,
         "sd": 0.996
        },
-       "z": 0.91
+       "placebo": {
+        "n": 2330,
+        "win": 0.464,
+        "expR": -0.128,
+        "sd": 0.998
+       },
+       "z": -0.61
+      },
+      "reclaim": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 240,
+        "win": 0.454,
+        "expR": -0.145,
+        "sd": 0.995
+       },
+       "placebo": {
+        "n": 1150,
+        "win": 0.463,
+        "expR": -0.125,
+        "sd": 0.998
+       },
+       "z": -0.28
       }
      },
      "feature_history": {
@@ -2869,73 +1975,73 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 2661,
-         "win": 0.463,
-         "expR": -0.131,
+         "n": 2690,
+         "win": 0.462,
+         "expR": -0.134,
          "sd": 0.998
         },
         "placebo": {
-         "n": 15511,
+         "n": 15680,
          "win": 0.467,
-         "expR": -0.126,
+         "expR": -0.127,
          "sd": 1.003
         },
-        "z": -0.24
+        "z": -0.34
        },
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 3213,
-         "win": 0.458,
-         "expR": -0.14,
-         "sd": 0.997
+         "n": 1482,
+         "win": 0.462,
+         "expR": -0.133,
+         "sd": 0.999
         },
         "placebo": {
-         "n": 16001,
-         "win": 0.464,
-         "expR": -0.13,
-         "sd": 1.002
+         "n": 7513,
+         "win": 0.467,
+         "expR": -0.123,
+         "sd": 1.0
         },
-        "z": -0.52
+        "z": -0.35
        }
       },
       "reclaim": {
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 1264,
-         "win": 0.461,
-         "expR": -0.132,
+         "n": 1275,
+         "win": 0.462,
+         "expR": -0.131,
          "sd": 0.995
         },
         "placebo": {
-         "n": 7194,
+         "n": 7273,
          "win": 0.449,
-         "expR": -0.154,
+         "expR": -0.156,
          "sd": 0.994
         },
-        "z": 0.73
+        "z": 0.83
        },
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 1661,
-         "win": 0.447,
-         "expR": -0.158,
-         "sd": 0.993
+         "n": 661,
+         "win": 0.49,
+         "expR": -0.074,
+         "sd": 0.998
         },
         "placebo": {
-         "n": 7912,
-         "win": 0.447,
-         "expR": -0.157,
-         "sd": 0.993
+         "n": 3297,
+         "win": 0.457,
+         "expR": -0.136,
+         "sd": 0.998
         },
-        "z": -0.04
+        "z": 1.46
        }
       }
      },
      "reasons": [
-      "COUNTER-trend (price vs EMA50)"
+      "with the trend (price vs EMA50)"
      ]
     }
    ]
@@ -2945,9 +2051,9 @@
   "symbol": "MGC",
   "tf": 60,
   "stop_atr": 1.0,
-  "bars": 12834,
+  "bars": 12854,
   "first": "2024-10-06T19:00:00-04:00",
-  "last": "2026-12-30T20:00:00-05:00",
+  "last": "2026-12-31T16:00:00-05:00",
   "modes": {
    "touch": {
     "n_cells": 41,
@@ -2955,33 +2061,33 @@
     "targets": {
      "1.0": {
       "real": {
-       "n": 5275,
+       "n": 5288,
        "win": 0.476,
        "expR": -0.074,
        "sd": 1.013
       },
       "placebo": {
-       "n": 28103,
+       "n": 28166,
        "win": 0.473,
        "expR": -0.08,
        "sd": 1.01
       },
-      "z": 0.39
+      "z": 0.4
      },
      "2.0": {
       "real": {
-       "n": 5275,
-       "win": 0.34,
-       "expR": -0.029,
+       "n": 5288,
+       "win": 0.339,
+       "expR": -0.03,
        "sd": 1.42
       },
       "placebo": {
-       "n": 28103,
+       "n": 28166,
        "win": 0.337,
        "expR": -0.037,
-       "sd": 1.407
+       "sd": 1.406
       },
-      "z": 0.38
+      "z": 0.33
      }
     },
     "by_type": [
@@ -3055,12 +2161,12 @@
        "sd": 1.005
       },
       "placebo": {
-       "n": 755,
+       "n": 756,
        "win": 0.493,
-       "expR": -0.048,
+       "expR": -0.047,
        "sd": 1.029
       },
-      "z": 0.26
+      "z": 0.25
      },
      {
       "bucket": "PDC RESISTANCE",
@@ -3071,12 +2177,12 @@
        "sd": 0.996
       },
       "placebo": {
-       "n": 700,
-       "win": 0.467,
-       "expR": -0.09,
+       "n": 701,
+       "win": 0.466,
+       "expR": -0.091,
        "sd": 1.005
       },
-      "z": -1.1
+      "z": -1.09
      },
      {
       "bucket": "PDH SUPPORT",
@@ -3097,18 +2203,18 @@
      {
       "bucket": "PDH RESISTANCE",
       "real": {
-       "n": 172,
-       "win": 0.483,
-       "expR": -0.057,
+       "n": 173,
+       "win": 0.486,
+       "expR": -0.051,
        "sd": 1.003
       },
       "placebo": {
-       "n": 676,
-       "win": 0.441,
-       "expR": -0.151,
+       "n": 678,
+       "win": 0.44,
+       "expR": -0.154,
        "sd": 1.015
       },
-      "z": 1.09
+      "z": 1.2
      },
      {
       "bucket": "PDL SUPPORT",
@@ -3119,12 +2225,12 @@
        "sd": 0.991
       },
       "placebo": {
-       "n": 677,
-       "win": 0.477,
-       "expR": -0.065,
+       "n": 678,
+       "win": 0.478,
+       "expR": -0.064,
        "sd": 1.0
       },
-      "z": -1.35
+      "z": -1.36
      },
      {
       "bucket": "PDL RESISTANCE",
@@ -3135,20 +2241,20 @@
        "sd": 1.03
       },
       "placebo": {
-       "n": 252,
-       "win": 0.492,
-       "expR": -0.049,
+       "n": 253,
+       "win": 0.49,
+       "expR": -0.053,
        "sd": 1.022
       },
-      "z": -0.07
+      "z": -0.05
      },
      {
       "bucket": "PD_POC SUPPORT",
       "real": {
-       "n": 137,
-       "win": 0.562,
-       "expR": 0.1,
-       "sd": 0.998
+       "n": 138,
+       "win": 0.565,
+       "expR": 0.107,
+       "sd": 0.997
       },
       "placebo": {
        "n": 697,
@@ -3156,23 +2262,23 @@
        "expR": -0.018,
        "sd": 1.004
       },
-      "z": 1.26
+      "z": 1.34
      },
      {
       "bucket": "PD_POC RESISTANCE",
       "real": {
-       "n": 123,
-       "win": 0.48,
-       "expR": -0.067,
-       "sd": 1.014
+       "n": 124,
+       "win": 0.476,
+       "expR": -0.075,
+       "sd": 1.013
       },
       "placebo": {
-       "n": 555,
-       "win": 0.441,
-       "expR": -0.144,
-       "sd": 1.003
+       "n": 558,
+       "win": 0.444,
+       "expR": -0.138,
+       "sd": 1.004
       },
-      "z": 0.76
+      "z": 0.63
      },
      {
       "bucket": "PD_VWAP SUPPORT",
@@ -3193,18 +2299,18 @@
      {
       "bucket": "PD_VWAP RESISTANCE",
       "real": {
-       "n": 131,
-       "win": 0.489,
-       "expR": -0.058,
+       "n": 132,
+       "win": 0.485,
+       "expR": -0.066,
        "sd": 1.027
       },
       "placebo": {
-       "n": 552,
-       "win": 0.438,
-       "expR": -0.15,
+       "n": 553,
+       "win": 0.439,
+       "expR": -0.148,
        "sd": 1.002
       },
-      "z": 0.93
+      "z": 0.83
      },
      {
       "bucket": "PWH SUPPORT",
@@ -3247,28 +2353,28 @@
        "sd": 1.002
       },
       "placebo": {
-       "n": 344,
-       "win": 0.512,
-       "expR": 0.006,
+       "n": 345,
+       "win": 0.513,
+       "expR": 0.009,
        "sd": 1.002
       },
-      "z": -0.97
+      "z": -0.99
      },
      {
       "bucket": "PWL RESISTANCE",
       "real": {
-       "n": 26,
-       "win": 0.577,
-       "expR": 0.137,
-       "sd": 1.008
+       "n": 27,
+       "win": 0.593,
+       "expR": 0.168,
+       "sd": 1.002
       },
       "placebo": {
-       "n": 151,
+       "n": 153,
        "win": 0.464,
-       "expR": -0.093,
+       "expR": -0.092,
        "sd": 1.003
       },
-      "z": 1.08
+      "z": 1.24
      },
      {
       "bucket": "P_RTH_H SUPPORT",
@@ -3289,18 +2395,18 @@
      {
       "bucket": "P_RTH_H RESISTANCE",
       "real": {
-       "n": 197,
-       "win": 0.508,
-       "expR": -0.006,
+       "n": 198,
+       "win": 0.505,
+       "expR": -0.011,
        "sd": 1.004
       },
       "placebo": {
-       "n": 648,
-       "win": 0.421,
-       "expR": -0.189,
-       "sd": 1.007
+       "n": 652,
+       "win": 0.423,
+       "expR": -0.185,
+       "sd": 1.008
       },
-      "z": 2.24
+      "z": 2.13
      },
      {
       "bucket": "P_RTH_L SUPPORT",
@@ -3311,12 +2417,12 @@
        "sd": 1.031
       },
       "placebo": {
-       "n": 696,
+       "n": 697,
        "win": 0.506,
-       "expR": -0.016,
+       "expR": -0.014,
        "sd": 1.014
       },
-      "z": -1.15
+      "z": -1.18
      },
      {
       "bucket": "P_RTH_L RESISTANCE",
@@ -3327,12 +2433,12 @@
        "sd": 1.011
       },
       "placebo": {
-       "n": 442,
-       "win": 0.425,
-       "expR": -0.17,
-       "sd": 0.992
+       "n": 444,
+       "win": 0.423,
+       "expR": -0.173,
+       "sd": 0.991
       },
-      "z": 0.36
+      "z": 0.38
      },
      {
       "bucket": "ROUND SUPPORT",
@@ -3343,28 +2449,28 @@
        "sd": 1.011
       },
       "placebo": {
-       "n": 2303,
-       "win": 0.485,
-       "expR": -0.056,
+       "n": 2305,
+       "win": 0.486,
+       "expR": -0.055,
        "sd": 1.021
       },
-      "z": 0.96
+      "z": 0.94
      },
      {
       "bucket": "ROUND RESISTANCE",
       "real": {
-       "n": 632,
-       "win": 0.459,
-       "expR": -0.105,
-       "sd": 1.004
+       "n": 634,
+       "win": 0.457,
+       "expR": -0.108,
+       "sd": 1.003
       },
       "placebo": {
-       "n": 2182,
-       "win": 0.446,
-       "expR": -0.132,
+       "n": 2188,
+       "win": 0.445,
+       "expR": -0.133,
        "sd": 1.001
       },
-      "z": 0.6
+      "z": 0.55
      },
      {
       "bucket": "SWING SUPPORT",
@@ -3375,139 +2481,139 @@
        "sd": 1.014
       },
       "placebo": {
-       "n": 7170,
+       "n": 7179,
        "win": 0.484,
-       "expR": -0.056,
-       "sd": 1.011
+       "expR": -0.055,
+       "sd": 1.012
       },
-      "z": -0.77
+      "z": -0.8
      },
      {
       "bucket": "SWING RESISTANCE",
       "real": {
-       "n": 882,
+       "n": 887,
        "win": 0.451,
-       "expR": -0.123,
-       "sd": 1.004
-      },
-      "placebo": {
-       "n": 6719,
-       "win": 0.468,
-       "expR": -0.09,
+       "expR": -0.124,
        "sd": 1.003
       },
-      "z": -0.92
+      "placebo": {
+       "n": 6745,
+       "win": 0.468,
+       "expR": -0.089,
+       "sd": 1.003
+      },
+      "z": -0.98
      }
     ],
     "by_feature": [
      {
       "bucket": "all",
       "real": {
-       "n": 5275,
+       "n": 5288,
        "win": 0.476,
        "expR": -0.074,
        "sd": 1.013
       },
       "placebo": {
-       "n": 28103,
+       "n": 28166,
        "win": 0.473,
        "expR": -0.08,
        "sd": 1.01
       },
-      "z": 0.39
+      "z": 0.4
      },
      {
       "bucket": "first_touch",
       "real": {
-       "n": 3043,
+       "n": 3050,
        "win": 0.461,
-       "expR": -0.105,
+       "expR": -0.106,
        "sd": 1.012
       },
       "placebo": {
-       "n": 23973,
+       "n": 24022,
        "win": 0.471,
-       "expR": -0.084,
+       "expR": -0.083,
        "sd": 1.01
       },
-      "z": -1.08
+      "z": -1.18
      },
      {
       "bucket": "retest(2+)",
       "real": {
-       "n": 2232,
+       "n": 2238,
        "win": 0.497,
-       "expR": -0.03,
+       "expR": -0.031,
        "sd": 1.013
       },
       "placebo": {
-       "n": 4130,
-       "win": 0.482,
-       "expR": -0.062,
+       "n": 4144,
+       "win": 0.483,
+       "expR": -0.059,
        "sd": 1.009
       },
-      "z": 1.2
+      "z": 1.06
      },
      {
       "bucket": "confluence>=2",
       "real": {
-       "n": 2248,
-       "win": 0.491,
-       "expR": -0.04,
+       "n": 2257,
+       "win": 0.49,
+       "expR": -0.041,
        "sd": 1.006
       },
       "placebo": {
-       "n": 6788,
+       "n": 6820,
        "win": 0.487,
-       "expR": -0.051,
+       "expR": -0.05,
        "sd": 1.009
       },
-      "z": 0.45
+      "z": 0.37
      },
      {
       "bucket": "confluence=0",
       "real": {
-       "n": 1378,
+       "n": 1382,
        "win": 0.457,
-       "expR": -0.113,
+       "expR": -0.114,
        "sd": 1.016
       },
       "placebo": {
-       "n": 11434,
+       "n": 11448,
        "win": 0.465,
-       "expR": -0.098,
+       "expR": -0.097,
        "sd": 1.011
       },
-      "z": -0.52
+      "z": -0.59
      },
      {
       "bucket": "with_trend",
       "real": {
-       "n": 2225,
-       "win": 0.499,
-       "expR": -0.032,
+       "n": 2234,
+       "win": 0.498,
+       "expR": -0.035,
        "sd": 1.022
       },
       "placebo": {
-       "n": 9986,
-       "win": 0.483,
-       "expR": -0.065,
+       "n": 10019,
+       "win": 0.482,
+       "expR": -0.066,
        "sd": 1.018
       },
-      "z": 1.38
+      "z": 1.3
      },
      {
       "bucket": "counter_trend",
       "real": {
-       "n": 3050,
-       "win": 0.459,
-       "expR": -0.104,
+       "n": 3054,
+       "win": 0.46,
+       "expR": -0.103,
        "sd": 1.005
       },
       "placebo": {
-       "n": 18117,
-       "win": 0.467,
-       "expR": -0.089,
+       "n": 18147,
+       "win": 0.468,
+       "expR": -0.088,
        "sd": 1.005
       },
       "z": -0.76
@@ -3521,60 +2627,60 @@
        "sd": 1.047
       },
       "placebo": {
-       "n": 7153,
+       "n": 7156,
        "win": 0.475,
        "expR": -0.08,
-       "sd": 1.024
+       "sd": 1.023
       },
       "z": 0.51
      },
      {
       "bucket": "overnight",
       "real": {
-       "n": 3964,
-       "win": 0.473,
+       "n": 3977,
+       "win": 0.472,
        "expR": -0.077,
        "sd": 1.002
       },
       "placebo": {
-       "n": 20950,
+       "n": 21010,
        "win": 0.472,
-       "expR": -0.081,
+       "expR": -0.08,
        "sd": 1.005
       },
-      "z": 0.23
+      "z": 0.17
      },
      {
       "bucket": "slow_approach",
       "real": {
-       "n": 4377,
-       "win": 0.48,
-       "expR": -0.065,
-       "sd": 1.011
+       "n": 4387,
+       "win": 0.479,
+       "expR": -0.066,
+       "sd": 1.01
       },
       "placebo": {
-       "n": 22786,
+       "n": 22835,
        "win": 0.476,
        "expR": -0.074,
        "sd": 1.01
       },
-      "z": 0.54
+      "z": 0.48
      },
      {
       "bucket": "fast_approach",
       "real": {
-       "n": 898,
-       "win": 0.458,
-       "expR": -0.115,
+       "n": 901,
+       "win": 0.459,
+       "expR": -0.111,
        "sd": 1.025
       },
       "placebo": {
-       "n": 5317,
-       "win": 0.459,
-       "expR": -0.107,
+       "n": 5331,
+       "win": 0.46,
+       "expR": -0.104,
        "sd": 1.008
       },
-      "z": -0.22
+      "z": -0.19
      },
      {
       "bucket": "low_vol",
@@ -3595,50 +2701,50 @@
      {
       "bucket": "high_vol",
       "real": {
-       "n": 1873,
-       "win": 0.524,
-       "expR": 0.024,
-       "sd": 1.021
+       "n": 1886,
+       "win": 0.523,
+       "expR": 0.021,
+       "sd": 1.02
       },
       "placebo": {
-       "n": 11184,
-       "win": 0.493,
-       "expR": -0.037,
+       "n": 11247,
+       "win": 0.494,
+       "expR": -0.036,
        "sd": 1.015
       },
-      "z": 2.4
+      "z": 2.25
      },
      {
       "bucket": "support",
       "real": {
-       "n": 2824,
+       "n": 2825,
        "win": 0.489,
        "expR": -0.049,
        "sd": 1.019
       },
       "placebo": {
-       "n": 14734,
-       "win": 0.488,
-       "expR": -0.048,
+       "n": 14749,
+       "win": 0.489,
+       "expR": -0.047,
        "sd": 1.014
       },
-      "z": -0.05
+      "z": -0.1
      },
      {
       "bucket": "resistance",
       "real": {
-       "n": 2451,
-       "win": 0.462,
-       "expR": -0.102,
+       "n": 2463,
+       "win": 0.461,
+       "expR": -0.103,
        "sd": 1.006
       },
       "placebo": {
-       "n": 13369,
+       "n": 13417,
        "win": 0.455,
-       "expR": -0.116,
+       "expR": -0.115,
        "sd": 1.004
       },
-      "z": 0.63
+      "z": 0.54
      }
     ]
    },
@@ -3648,33 +2754,33 @@
     "targets": {
      "1.0": {
       "real": {
-       "n": 3381,
+       "n": 3386,
        "win": 0.436,
        "expR": -0.163,
-       "sd": 1.024
+       "sd": 1.023
       },
       "placebo": {
-       "n": 15316,
+       "n": 15346,
        "win": 0.423,
        "expR": -0.185,
        "sd": 1.01
       },
-      "z": 1.13
+      "z": 1.14
      },
      "2.0": {
       "real": {
-       "n": 3381,
+       "n": 3386,
        "win": 0.333,
-       "expR": -0.079,
+       "expR": -0.078,
        "sd": 1.4
       },
       "placebo": {
-       "n": 15316,
-       "win": 0.327,
-       "expR": -0.098,
+       "n": 15346,
+       "win": 0.326,
+       "expR": -0.099,
        "sd": 1.379
       },
-      "z": 0.72
+      "z": 0.79
      }
     },
     "by_type": [
@@ -3745,12 +2851,12 @@
        "sd": 0.995
       },
       "placebo": {
-       "n": 507,
-       "win": 0.393,
-       "expR": -0.273,
-       "sd": 1.095
+       "n": 508,
+       "win": 0.394,
+       "expR": -0.271,
+       "sd": 1.096
       },
-      "z": 1.05
+      "z": 1.03
      },
      {
       "bucket": "PDC RESISTANCE",
@@ -3787,10 +2893,10 @@
      {
       "bucket": "PDH RESISTANCE",
       "real": {
-       "n": 106,
-       "win": 0.462,
-       "expR": -0.112,
-       "sd": 1.018
+       "n": 107,
+       "win": 0.458,
+       "expR": -0.121,
+       "sd": 1.017
       },
       "placebo": {
        "n": 419,
@@ -3798,7 +2904,7 @@
        "expR": -0.204,
        "sd": 0.99
       },
-      "z": 0.84
+      "z": 0.76
      },
      {
       "bucket": "PDL SUPPORT",
@@ -3809,12 +2915,12 @@
        "sd": 0.988
       },
       "placebo": {
-       "n": 461,
-       "win": 0.406,
-       "expR": -0.215,
+       "n": 462,
+       "win": 0.407,
+       "expR": -0.212,
        "sd": 0.976
       },
-      "z": 0.23
+      "z": 0.2
      },
      {
       "bucket": "PDL RESISTANCE",
@@ -3835,10 +2941,10 @@
      {
       "bucket": "PD_POC SUPPORT",
       "real": {
-       "n": 90,
-       "win": 0.389,
-       "expR": -0.229,
-       "sd": 0.975
+       "n": 91,
+       "win": 0.396,
+       "expR": -0.216,
+       "sd": 0.978
       },
       "placebo": {
        "n": 466,
@@ -3846,7 +2952,7 @@
        "expR": -0.174,
        "sd": 0.991
       },
-      "z": -0.49
+      "z": -0.37
      },
      {
       "bucket": "PD_POC RESISTANCE",
@@ -3857,12 +2963,12 @@
        "sd": 0.984
       },
       "placebo": {
-       "n": 347,
-       "win": 0.473,
-       "expR": -0.083,
+       "n": 350,
+       "win": 0.471,
+       "expR": -0.085,
        "sd": 1.003
       },
-      "z": -1.94
+      "z": -1.92
      },
      {
       "bucket": "PD_VWAP SUPPORT",
@@ -3889,12 +2995,12 @@
        "sd": 1.01
       },
       "placebo": {
-       "n": 357,
-       "win": 0.479,
-       "expR": -0.076,
+       "n": 358,
+       "win": 0.478,
+       "expR": -0.079,
        "sd": 1.01
       },
-      "z": -0.88
+      "z": -0.85
      },
      {
       "bucket": "PWH SUPPORT",
@@ -3937,28 +3043,28 @@
        "sd": 0.987
       },
       "placebo": {
-       "n": 246,
-       "win": 0.459,
-       "expR": -0.113,
-       "sd": 0.989
+       "n": 247,
+       "win": 0.462,
+       "expR": -0.108,
+       "sd": 0.99
       },
-      "z": -0.96
+      "z": -0.99
      },
      {
       "bucket": "PWL RESISTANCE",
       "real": {
-       "n": 17,
-       "win": 0.706,
-       "expR": 0.365,
-       "sd": 0.924
+       "n": 18,
+       "win": 0.722,
+       "expR": 0.399,
+       "sd": 0.908
       },
       "placebo": {
-       "n": 93,
-       "win": 0.473,
-       "expR": -0.081,
-       "sd": 1.021
+       "n": 94,
+       "win": 0.468,
+       "expR": -0.091,
+       "sd": 1.02
       },
-      "z": 1.8
+      "z": 2.05
      },
      {
       "bucket": "P_RTH_H SUPPORT",
@@ -3985,12 +3091,12 @@
        "sd": 1.005
       },
       "placebo": {
-       "n": 418,
-       "win": 0.378,
-       "expR": -0.274,
-       "sd": 0.971
+       "n": 421,
+       "win": 0.375,
+       "expR": -0.279,
+       "sd": 0.97
       },
-      "z": 2.08
+      "z": 2.13
      },
      {
       "bucket": "P_RTH_L SUPPORT",
@@ -4001,12 +3107,12 @@
        "sd": 0.989
       },
       "placebo": {
-       "n": 486,
-       "win": 0.409,
-       "expR": -0.211,
+       "n": 487,
+       "win": 0.411,
+       "expR": -0.209,
        "sd": 1.013
       },
-      "z": 0.12
+      "z": 0.1
      },
      {
       "bucket": "P_RTH_L RESISTANCE",
@@ -4033,12 +3139,12 @@
        "sd": 0.991
       },
       "placebo": {
-       "n": 1570,
-       "win": 0.404,
-       "expR": -0.224,
-       "sd": 1.016
+       "n": 1572,
+       "win": 0.405,
+       "expR": -0.223,
+       "sd": 1.017
       },
-      "z": 1.73
+      "z": 1.72
      },
      {
       "bucket": "ROUND RESISTANCE",
@@ -4049,12 +3155,12 @@
        "sd": 1.013
       },
       "placebo": {
-       "n": 1361,
+       "n": 1362,
        "win": 0.439,
-       "expR": -0.156,
+       "expR": -0.157,
        "sd": 1.032
       },
-      "z": -0.23
+      "z": -0.22
      },
      {
       "bucket": "SWING SUPPORT",
@@ -4065,75 +3171,75 @@
        "sd": 1.109
       },
       "placebo": {
-       "n": 3306,
+       "n": 3308,
        "win": 0.421,
-       "expR": -0.184,
+       "expR": -0.183,
        "sd": 0.999
       },
-      "z": -0.35
+      "z": -0.37
      },
      {
       "bucket": "SWING RESISTANCE",
       "real": {
-       "n": 551,
-       "win": 0.457,
-       "expR": -0.116,
-       "sd": 0.997
+       "n": 553,
+       "win": 0.456,
+       "expR": -0.118,
+       "sd": 0.996
       },
       "placebo": {
-       "n": 2651,
-       "win": 0.435,
-       "expR": -0.165,
+       "n": 2664,
+       "win": 0.433,
+       "expR": -0.168,
        "sd": 1.009
       },
-      "z": 1.05
+      "z": 1.07
      }
     ],
     "by_feature": [
      {
       "bucket": "all",
       "real": {
-       "n": 3381,
+       "n": 3386,
        "win": 0.436,
        "expR": -0.163,
-       "sd": 1.024
+       "sd": 1.023
       },
       "placebo": {
-       "n": 15316,
+       "n": 15346,
        "win": 0.423,
        "expR": -0.185,
        "sd": 1.01
       },
-      "z": 1.13
+      "z": 1.14
      },
      {
       "bucket": "first_touch",
       "real": {
-       "n": 1979,
-       "win": 0.437,
-       "expR": -0.158,
-       "sd": 1.015
+       "n": 1982,
+       "win": 0.436,
+       "expR": -0.159,
+       "sd": 1.014
       },
       "placebo": {
-       "n": 13130,
+       "n": 13148,
        "win": 0.425,
        "expR": -0.182,
        "sd": 1.014
       },
-      "z": 0.98
+      "z": 0.94
      },
      {
       "bucket": "retest(2+)",
       "real": {
-       "n": 1402,
-       "win": 0.434,
-       "expR": -0.17,
-       "sd": 1.036
+       "n": 1404,
+       "win": 0.435,
+       "expR": -0.169,
+       "sd": 1.037
       },
       "placebo": {
-       "n": 2186,
-       "win": 0.413,
-       "expR": -0.203,
+       "n": 2198,
+       "win": 0.414,
+       "expR": -0.202,
        "sd": 0.983
       },
       "z": 0.95
@@ -4141,63 +3247,63 @@
      {
       "bucket": "confluence>=2",
       "real": {
-       "n": 1474,
+       "n": 1477,
        "win": 0.442,
-       "expR": -0.136,
+       "expR": -0.137,
        "sd": 0.992
       },
       "placebo": {
-       "n": 3939,
-       "win": 0.42,
+       "n": 3954,
+       "win": 0.421,
        "expR": -0.189,
        "sd": 1.011
       },
-      "z": 1.74
+      "z": 1.71
      },
      {
       "bucket": "confluence=0",
       "real": {
-       "n": 850,
+       "n": 852,
        "win": 0.419,
-       "expR": -0.197,
+       "expR": -0.196,
        "sd": 1.008
       },
       "placebo": {
-       "n": 5902,
+       "n": 5906,
        "win": 0.425,
-       "expR": -0.182,
+       "expR": -0.183,
        "sd": 1.004
       },
-      "z": -0.41
+      "z": -0.35
      },
      {
       "bucket": "with_trend",
       "real": {
-       "n": 1474,
+       "n": 1475,
        "win": 0.419,
        "expR": -0.198,
        "sd": 1.045
       },
       "placebo": {
-       "n": 5841,
-       "win": 0.435,
-       "expR": -0.161,
+       "n": 5850,
+       "win": 0.436,
+       "expR": -0.159,
        "sd": 1.04
       },
-      "z": -1.22
+      "z": -1.28
      },
      {
       "bucket": "counter_trend",
       "real": {
-       "n": 1907,
-       "win": 0.449,
-       "expR": -0.136,
+       "n": 1911,
+       "win": 0.448,
+       "expR": -0.137,
        "sd": 1.006
       },
       "placebo": {
-       "n": 9475,
-       "win": 0.416,
-       "expR": -0.2,
+       "n": 9496,
+       "win": 0.415,
+       "expR": -0.201,
        "sd": 0.99
       },
       "z": 2.54
@@ -4221,30 +3327,30 @@
      {
       "bucket": "overnight",
       "real": {
-       "n": 2544,
+       "n": 2549,
        "win": 0.423,
-       "expR": -0.184,
+       "expR": -0.183,
        "sd": 1.004
       },
       "placebo": {
-       "n": 11351,
+       "n": 11381,
        "win": 0.418,
-       "expR": -0.189,
+       "expR": -0.19,
        "sd": 0.996
       },
-      "z": 0.23
+      "z": 0.32
      },
      {
       "bucket": "slow_approach",
       "real": {
-       "n": 2827,
+       "n": 2829,
        "win": 0.433,
        "expR": -0.172,
-       "sd": 1.03
+       "sd": 1.029
       },
       "placebo": {
-       "n": 12329,
-       "win": 0.419,
+       "n": 12347,
+       "win": 0.42,
        "expR": -0.194,
        "sd": 1.007
       },
@@ -4253,15 +3359,15 @@
      {
       "bucket": "fast_approach",
       "real": {
-       "n": 554,
+       "n": 557,
        "win": 0.451,
-       "expR": -0.119,
+       "expR": -0.121,
        "sd": 0.992
       },
       "placebo": {
-       "n": 2987,
-       "win": 0.44,
-       "expR": -0.148,
+       "n": 2999,
+       "win": 0.439,
+       "expR": -0.15,
        "sd": 1.021
       },
       "z": 0.63
@@ -4285,31 +3391,31 @@
      {
       "bucket": "high_vol",
       "real": {
-       "n": 1245,
+       "n": 1250,
        "win": 0.448,
        "expR": -0.147,
-       "sd": 1.067
+       "sd": 1.066
       },
       "placebo": {
-       "n": 6093,
+       "n": 6123,
        "win": 0.438,
-       "expR": -0.157,
+       "expR": -0.158,
        "sd": 1.038
       },
-      "z": 0.3
+      "z": 0.33
      },
      {
       "bucket": "support",
       "real": {
-       "n": 1871,
+       "n": 1872,
        "win": 0.432,
-       "expR": -0.172,
+       "expR": -0.171,
        "sd": 1.042
       },
       "placebo": {
-       "n": 8488,
-       "win": 0.416,
-       "expR": -0.198,
+       "n": 8496,
+       "win": 0.417,
+       "expR": -0.197,
        "sd": 1.012
       },
       "z": 0.98
@@ -4317,184 +3423,68 @@
      {
       "bucket": "resistance",
       "real": {
-       "n": 1510,
+       "n": 1514,
        "win": 0.44,
        "expR": -0.153,
        "sd": 1.0
       },
       "placebo": {
-       "n": 6828,
-       "win": 0.432,
-       "expR": -0.168,
+       "n": 6850,
+       "win": 0.431,
+       "expR": -0.17,
        "sd": 1.006
       },
-      "z": 0.53
+      "z": 0.6
      }
     ]
    }
   },
   "current": {
-   "asof": "2026-12-30T20:00:00-05:00",
-   "close": 3541.3,
-   "atr": 15.743,
-   "ema50": 3566.879,
+   "asof": "2026-12-31T16:00:00-05:00",
+   "close": 3589.0,
+   "atr": 15.129,
+   "ema50": 3574.928,
    "levels": [
     {
-     "level": "SWING_L@3541.40",
+     "level": "SWING_H@3591.10",
      "type": "SWING",
-     "price": 3541.4,
+     "price": 3591.1,
      "side": "RESISTANCE",
-     "dist_atr": 0.01,
-     "confluence": [],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1378,
-         "win": 0.457,
-         "expR": -0.113,
-         "sd": 1.016
-        },
-        "placebo": {
-         "n": 11434,
-         "win": 0.465,
-         "expR": -0.098,
-         "sd": 1.011
-        },
-        "z": -0.52
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 850,
-         "win": 0.419,
-         "expR": -0.197,
-         "sd": 1.008
-        },
-        "placebo": {
-         "n": 5902,
-         "win": 0.425,
-         "expR": -0.182,
-         "sd": 1.004
-        },
-        "z": -0.41
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PDC",
-     "type": "PDC",
-     "price": 3536.8,
-     "side": "SUPPORT",
-     "dist_atr": 0.29,
+     "dist_atr": 0.14,
      "confluence": [],
      "aligned": false,
      "history": {
       "touch": {
-       "bucket": "PDC SUPPORT",
+       "bucket": "SWING RESISTANCE",
        "real": {
-        "n": 110,
-        "win": 0.5,
-        "expR": -0.021,
-        "sd": 1.005
+        "n": 887,
+        "win": 0.451,
+        "expR": -0.124,
+        "sd": 1.003
        },
        "placebo": {
-        "n": 755,
-        "win": 0.493,
-        "expR": -0.048,
-        "sd": 1.029
+        "n": 6745,
+        "win": 0.468,
+        "expR": -0.089,
+        "sd": 1.003
        },
-       "z": 0.26
+       "z": -0.98
       },
       "reclaim": {
-       "bucket": "PDC SUPPORT",
+       "bucket": "SWING RESISTANCE",
        "real": {
-        "n": 76,
-        "win": 0.434,
-        "expR": -0.143,
-        "sd": 0.995
+        "n": 553,
+        "win": 0.456,
+        "expR": -0.118,
+        "sd": 0.996
        },
        "placebo": {
-        "n": 507,
-        "win": 0.393,
-        "expR": -0.273,
-        "sd": 1.095
+        "n": 2664,
+        "win": 0.433,
+        "expR": -0.168,
+        "sd": 1.009
        },
-       "z": 1.05
+       "z": 1.07
       }
      },
      "feature_history": {
@@ -4502,31 +3492,31 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 1378,
+         "n": 1382,
          "win": 0.457,
-         "expR": -0.113,
+         "expR": -0.114,
          "sd": 1.016
         },
         "placebo": {
-         "n": 11434,
+         "n": 11448,
          "win": 0.465,
-         "expR": -0.098,
+         "expR": -0.097,
          "sd": 1.011
         },
-        "z": -0.52
+        "z": -0.59
        },
        "counter_trend": {
         "bucket": "counter_trend",
         "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
+         "n": 3054,
+         "win": 0.46,
+         "expR": -0.103,
          "sd": 1.005
         },
         "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
+         "n": 18147,
+         "win": 0.468,
+         "expR": -0.088,
          "sd": 1.005
         },
         "z": -0.76
@@ -4536,31 +3526,31 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 850,
+         "n": 852,
          "win": 0.419,
-         "expR": -0.197,
+         "expR": -0.196,
          "sd": 1.008
         },
         "placebo": {
-         "n": 5902,
+         "n": 5906,
          "win": 0.425,
-         "expR": -0.182,
+         "expR": -0.183,
          "sd": 1.004
         },
-        "z": -0.41
+        "z": -0.35
        },
        "counter_trend": {
         "bucket": "counter_trend",
         "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
+         "n": 1911,
+         "win": 0.448,
+         "expR": -0.137,
          "sd": 1.006
         },
         "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
+         "n": 9496,
+         "win": 0.415,
+         "expR": -0.201,
          "sd": 0.99
         },
         "z": 2.54
@@ -4572,740 +3562,16 @@
      ]
     },
     {
-     "level": "ROUND1",
-     "type": "ROUND",
-     "price": 3550.0,
-     "side": "RESISTANCE",
-     "dist_atr": 0.55,
-     "confluence": [
-      "PD_VWAP",
-      "SWING_L@3550.10"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 632,
-        "win": 0.459,
-        "expR": -0.105,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 2182,
-        "win": 0.446,
-        "expR": -0.132,
-        "sd": 1.001
-       },
-       "z": 0.6
-      },
-      "reclaim": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 365,
-        "win": 0.436,
-        "expR": -0.17,
-        "sd": 1.013
-       },
-       "placebo": {
-        "n": 1361,
-        "win": 0.439,
-        "expR": -0.156,
-        "sd": 1.032
-       },
-       "z": -0.23
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PD_VWAP, SWING_L@3550.10",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3550.10",
+     "level": "SWING_H@3585.70",
      "type": "SWING",
-     "price": 3550.1,
-     "side": "RESISTANCE",
-     "dist_atr": 0.56,
+     "price": 3585.7,
+     "side": "SUPPORT",
+     "dist_atr": 0.22,
      "confluence": [
-      "PD_VWAP",
-      "ROUND1"
+      "PDH",
+      "SWING_H@3583.00"
      ],
      "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PD_VWAP, ROUND1",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PD_VWAP",
-     "type": "PD_VWAP",
-     "price": 3552.1,
-     "side": "RESISTANCE",
-     "dist_atr": 0.69,
-     "confluence": [
-      "ROUND1",
-      "SWING_L@3550.10"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "PD_VWAP RESISTANCE",
-       "real": {
-        "n": 131,
-        "win": 0.489,
-        "expR": -0.058,
-        "sd": 1.027
-       },
-       "placebo": {
-        "n": 552,
-        "win": 0.438,
-        "expR": -0.15,
-        "sd": 1.002
-       },
-       "z": 0.93
-      },
-      "reclaim": {
-       "bucket": "PD_VWAP RESISTANCE",
-       "real": {
-        "n": 85,
-        "win": 0.424,
-        "expR": -0.183,
-        "sd": 1.01
-       },
-       "placebo": {
-        "n": 357,
-        "win": 0.479,
-        "expR": -0.076,
-        "sd": 1.01
-       },
-       "z": -0.88
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with ROUND1, SWING_L@3550.10",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "ROUND0",
-     "type": "ROUND",
-     "price": 3525.0,
-     "side": "SUPPORT",
-     "dist_atr": 1.04,
-     "confluence": [
-      "PDL",
-      "P_RTH_L",
-      "SWING_L@3524.70"
-     ],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "ROUND SUPPORT",
-       "real": {
-        "n": 746,
-        "win": 0.503,
-        "expR": -0.015,
-        "sd": 1.011
-       },
-       "placebo": {
-        "n": 2303,
-        "win": 0.485,
-        "expR": -0.056,
-        "sd": 1.021
-       },
-       "z": 0.96
-      },
-      "reclaim": {
-       "bucket": "ROUND SUPPORT",
-       "real": {
-        "n": 469,
-        "win": 0.446,
-        "expR": -0.133,
-        "sd": 0.991
-       },
-       "placebo": {
-        "n": 1570,
-        "win": 0.404,
-        "expR": -0.224,
-        "sd": 1.016
-       },
-       "z": 1.73
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
-         "sd": 1.005
-        },
-        "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
-         "sd": 1.005
-        },
-        "z": -0.76
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
-         "sd": 0.99
-        },
-        "z": 2.54
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PDL, P_RTH_L, SWING_L@3524.70",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PDL",
-     "type": "PDL",
-     "price": 3524.7,
-     "side": "SUPPORT",
-     "dist_atr": 1.05,
-     "confluence": [
-      "P_RTH_L",
-      "ROUND0",
-      "SWING_L@3524.70"
-     ],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "PDL SUPPORT",
-       "real": {
-        "n": 203,
-        "win": 0.424,
-        "expR": -0.172,
-        "sd": 0.991
-       },
-       "placebo": {
-        "n": 677,
-        "win": 0.477,
-        "expR": -0.065,
-        "sd": 1.0
-       },
-       "z": -1.35
-      },
-      "reclaim": {
-       "bucket": "PDL SUPPORT",
-       "real": {
-        "n": 133,
-        "win": 0.414,
-        "expR": -0.193,
-        "sd": 0.988
-       },
-       "placebo": {
-        "n": 461,
-        "win": 0.406,
-        "expR": -0.215,
-        "sd": 0.976
-       },
-       "z": 0.23
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
-         "sd": 1.005
-        },
-        "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
-         "sd": 1.005
-        },
-        "z": -0.76
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
-         "sd": 0.99
-        },
-        "z": 2.54
-       }
-      }
-     },
-     "reasons": [
-      "confluence with P_RTH_L, ROUND0, SWING_L@3524.70",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "P_RTH_L",
-     "type": "P_RTH_L",
-     "price": 3524.7,
-     "side": "SUPPORT",
-     "dist_atr": 1.05,
-     "confluence": [
-      "PDL",
-      "ROUND0",
-      "SWING_L@3524.70"
-     ],
-     "aligned": false,
-     "history": {
-      "touch": {
-       "bucket": "P_RTH_L SUPPORT",
-       "real": {
-        "n": 212,
-        "win": 0.462,
-        "expR": -0.109,
-        "sd": 1.031
-       },
-       "placebo": {
-        "n": 696,
-        "win": 0.506,
-        "expR": -0.016,
-        "sd": 1.014
-       },
-       "z": -1.15
-      },
-      "reclaim": {
-       "bucket": "P_RTH_L SUPPORT",
-       "real": {
-        "n": 146,
-        "win": 0.411,
-        "expR": -0.2,
-        "sd": 0.989
-       },
-       "placebo": {
-        "n": 486,
-        "win": 0.409,
-        "expR": -0.211,
-        "sd": 1.013
-       },
-       "z": 0.12
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
-         "sd": 1.005
-        },
-        "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
-         "sd": 1.005
-        },
-        "z": -0.76
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "counter_trend": {
-        "bucket": "counter_trend",
-        "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
-         "sd": 0.99
-        },
-        "z": 2.54
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PDL, ROUND0, SWING_L@3524.70",
-      "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3524.70",
-     "type": "SWING",
-     "price": 3524.7,
-     "side": "SUPPORT",
-     "dist_atr": 1.05,
-     "confluence": [
-      "PDL",
-      "P_RTH_L",
-      "ROUND0"
-     ],
-     "aligned": false,
      "history": {
       "touch": {
        "bucket": "SWING SUPPORT",
@@ -5316,12 +3582,12 @@
         "sd": 1.014
        },
        "placebo": {
-        "n": 7170,
+        "n": 7179,
         "win": 0.484,
-        "expR": -0.056,
-        "sd": 1.011
+        "expR": -0.055,
+        "sd": 1.012
        },
-       "z": -0.77
+       "z": -0.8
       },
       "reclaim": {
        "bucket": "SWING SUPPORT",
@@ -5332,12 +3598,12 @@
         "sd": 1.109
        },
        "placebo": {
-        "n": 3306,
+        "n": 3308,
         "win": 0.421,
-        "expR": -0.184,
+        "expR": -0.183,
         "sd": 0.999
        },
-       "z": -0.35
+       "z": -0.37
       }
      },
      "feature_history": {
@@ -5345,65 +3611,660 @@
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
          "sd": 1.006
         },
         "placebo": {
-         "n": 6788,
+         "n": 6820,
          "win": 0.487,
-         "expR": -0.051,
+         "expR": -0.05,
          "sd": 1.009
         },
-        "z": 0.45
+        "z": 0.37
        },
-       "counter_trend": {
-        "bucket": "counter_trend",
+       "with_trend": {
+        "bucket": "with_trend",
         "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
-         "sd": 1.005
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
         },
         "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
-         "sd": 1.005
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
         },
-        "z": -0.76
+        "z": 1.3
        }
       },
       "reclaim": {
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 1474,
+         "n": 1477,
          "win": 0.442,
-         "expR": -0.136,
+         "expR": -0.137,
          "sd": 0.992
         },
         "placebo": {
-         "n": 3939,
-         "win": 0.42,
+         "n": 3954,
+         "win": 0.421,
          "expR": -0.189,
          "sd": 1.011
         },
-        "z": 1.74
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDH, SWING_H@3583.00",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "PDH",
+     "type": "PDH",
+     "price": 3583.0,
+     "side": "SUPPORT",
+     "dist_atr": 0.4,
+     "confluence": [
+      "PWL",
+      "SWING_H@3583.00",
+      "SWING_H@3585.70"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "PDH SUPPORT",
+       "real": {
+        "n": 40,
+        "win": 0.6,
+        "expR": 0.148,
+        "sd": 1.046
+       },
+       "placebo": {
+        "n": 365,
+        "win": 0.501,
+        "expR": -0.018,
+        "sd": 1.003
+       },
+       "z": 0.96
+      },
+      "reclaim": {
+       "bucket": "PDH SUPPORT",
+       "real": {
+        "n": 30,
+        "win": 0.6,
+        "expR": 0.176,
+        "sd": 0.999
+       },
+       "placebo": {
+        "n": 252,
+        "win": 0.417,
+        "expR": -0.187,
+        "sd": 0.988
+       },
+       "z": 1.88
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PWL, SWING_H@3583.00, SWING_H@3585.70",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_H@3583.00",
+     "type": "SWING",
+     "price": 3583.0,
+     "side": "SUPPORT",
+     "dist_atr": 0.4,
+     "confluence": [
+      "PDH",
+      "PWL",
+      "SWING_H@3585.70"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDH, PWL, SWING_H@3585.70",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "PWL",
+     "type": "PWL",
+     "price": 3581.7,
+     "side": "SUPPORT",
+     "dist_atr": 0.48,
+     "confluence": [
+      "PDH",
+      "SWING_H@3583.00"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "PWL SUPPORT",
+       "real": {
+        "n": 65,
+        "win": 0.446,
+        "expR": -0.125,
+        "sd": 1.002
+       },
+       "placebo": {
+        "n": 345,
+        "win": 0.513,
+        "expR": 0.009,
+        "sd": 1.002
+       },
+       "z": -0.99
+      },
+      "reclaim": {
+       "bucket": "PWL SUPPORT",
+       "real": {
+        "n": 45,
+        "win": 0.378,
+        "expR": -0.267,
+        "sd": 0.987
+       },
+       "placebo": {
+        "n": 247,
+        "win": 0.462,
+        "expR": -0.108,
+        "sd": 0.99
+       },
+       "z": -0.99
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDH, SWING_H@3583.00",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "ROUND2",
+     "type": "ROUND",
+     "price": 3575.0,
+     "side": "SUPPORT",
+     "dist_atr": 0.93,
+     "confluence": [],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 746,
+        "win": 0.503,
+        "expR": -0.015,
+        "sd": 1.011
+       },
+       "placebo": {
+        "n": 2305,
+        "win": 0.486,
+        "expR": -0.055,
+        "sd": 1.021
+       },
+       "z": 0.94
+      },
+      "reclaim": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 469,
+        "win": 0.446,
+        "expR": -0.133,
+        "sd": 0.991
+       },
+       "placebo": {
+        "n": 1572,
+        "win": 0.405,
+        "expR": -0.223,
+        "sd": 1.017
+       },
+       "z": 1.72
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1382,
+         "win": 0.457,
+         "expR": -0.114,
+         "sd": 1.016
+        },
+        "placebo": {
+         "n": 11448,
+         "win": 0.465,
+         "expR": -0.097,
+         "sd": 1.011
+        },
+        "z": -0.59
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 852,
+         "win": 0.419,
+         "expR": -0.196,
+         "sd": 1.008
+        },
+        "placebo": {
+         "n": 5906,
+         "win": 0.425,
+         "expR": -0.183,
+         "sd": 1.004
+        },
+        "z": -0.35
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_H@3606.10",
+     "type": "SWING",
+     "price": 3606.1,
+     "side": "RESISTANCE",
+     "dist_atr": 1.13,
+     "confluence": [],
+     "aligned": false,
+     "history": {
+      "touch": {
+       "bucket": "SWING RESISTANCE",
+       "real": {
+        "n": 887,
+        "win": 0.451,
+        "expR": -0.124,
+        "sd": 1.003
+       },
+       "placebo": {
+        "n": 6745,
+        "win": 0.468,
+        "expR": -0.089,
+        "sd": 1.003
+       },
+       "z": -0.98
+      },
+      "reclaim": {
+       "bucket": "SWING RESISTANCE",
+       "real": {
+        "n": 553,
+        "win": 0.456,
+        "expR": -0.118,
+        "sd": 0.996
+       },
+       "placebo": {
+        "n": 2664,
+        "win": 0.433,
+        "expR": -0.168,
+        "sd": 1.009
+       },
+       "z": 1.07
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1382,
+         "win": 0.457,
+         "expR": -0.114,
+         "sd": 1.016
+        },
+        "placebo": {
+         "n": 11448,
+         "win": 0.465,
+         "expR": -0.097,
+         "sd": 1.011
+        },
+        "z": -0.59
        },
        "counter_trend": {
         "bucket": "counter_trend",
         "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
+         "n": 3054,
+         "win": 0.46,
+         "expR": -0.103,
+         "sd": 1.005
+        },
+        "placebo": {
+         "n": 18147,
+         "win": 0.468,
+         "expR": -0.088,
+         "sd": 1.005
+        },
+        "z": -0.76
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 852,
+         "win": 0.419,
+         "expR": -0.196,
+         "sd": 1.008
+        },
+        "placebo": {
+         "n": 5906,
+         "win": 0.425,
+         "expR": -0.183,
+         "sd": 1.004
+        },
+        "z": -0.35
+       },
+       "counter_trend": {
+        "bucket": "counter_trend",
+        "real": {
+         "n": 1911,
+         "win": 0.448,
+         "expR": -0.137,
          "sd": 1.006
         },
         "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
+         "n": 9496,
+         "win": 0.415,
+         "expR": -0.201,
          "sd": 0.99
         },
         "z": 2.54
@@ -5411,252 +4272,15 @@
       }
      },
      "reasons": [
-      "confluence with PDL, P_RTH_L, ROUND0",
       "COUNTER-trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PD_POC",
-     "type": "PD_POC",
-     "price": 3561.9,
-     "side": "RESISTANCE",
-     "dist_atr": 1.31,
-     "confluence": [],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "PD_POC RESISTANCE",
-       "real": {
-        "n": 123,
-        "win": 0.48,
-        "expR": -0.067,
-        "sd": 1.014
-       },
-       "placebo": {
-        "n": 555,
-        "win": 0.441,
-        "expR": -0.144,
-        "sd": 1.003
-       },
-       "z": 0.76
-      },
-      "reclaim": {
-       "bucket": "PD_POC RESISTANCE",
-       "real": {
-        "n": 83,
-        "win": 0.361,
-        "expR": -0.317,
-        "sd": 0.984
-       },
-       "placebo": {
-        "n": 347,
-        "win": 0.473,
-        "expR": -0.083,
-        "sd": 1.003
-       },
-       "z": -1.94
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1378,
-         "win": 0.457,
-         "expR": -0.113,
-         "sd": 1.016
-        },
-        "placebo": {
-         "n": 11434,
-         "win": 0.465,
-         "expR": -0.098,
-         "sd": 1.011
-        },
-        "z": -0.52
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 850,
-         "win": 0.419,
-         "expR": -0.197,
-         "sd": 1.008
-        },
-        "placebo": {
-         "n": 5902,
-         "win": 0.425,
-         "expR": -0.182,
-         "sd": 1.004
-        },
-        "z": -0.41
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_H@3567.30",
-     "type": "SWING",
-     "price": 3567.3,
-     "side": "RESISTANCE",
-     "dist_atr": 1.65,
-     "confluence": [
-      "P_RTH_H",
-      "SWING_H@3570.10"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with P_RTH_H, SWING_H@3570.10",
-      "with the trend (price vs EMA50)"
      ]
     },
     {
      "level": "P_RTH_H",
      "type": "P_RTH_H",
      "price": 3570.1,
-     "side": "RESISTANCE",
-     "dist_atr": 1.83,
+     "side": "SUPPORT",
+     "dist_atr": 1.25,
      "confluence": [
       "SWING_H@3567.30",
       "SWING_H@3570.10"
@@ -5664,36 +4288,36 @@
      "aligned": true,
      "history": {
       "touch": {
-       "bucket": "P_RTH_H RESISTANCE",
+       "bucket": "P_RTH_H SUPPORT",
        "real": {
-        "n": 197,
-        "win": 0.508,
-        "expR": -0.006,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 648,
-        "win": 0.421,
-        "expR": -0.189,
-        "sd": 1.007
-       },
-       "z": 2.24
-      },
-      "reclaim": {
-       "bucket": "P_RTH_H RESISTANCE",
-       "real": {
-        "n": 124,
-        "win": 0.484,
-        "expR": -0.062,
+        "n": 66,
+        "win": 0.47,
+        "expR": -0.082,
         "sd": 1.005
        },
        "placebo": {
-        "n": 418,
-        "win": 0.378,
-        "expR": -0.274,
-        "sd": 0.971
+        "n": 561,
+        "win": 0.499,
+        "expR": -0.046,
+        "sd": 1.052
        },
-       "z": 2.08
+       "z": -0.27
+      },
+      "reclaim": {
+       "bucket": "P_RTH_H SUPPORT",
+       "real": {
+        "n": 48,
+        "win": 0.5,
+        "expR": -0.008,
+        "sd": 0.998
+       },
+       "placebo": {
+        "n": 397,
+        "win": 0.411,
+        "expR": -0.237,
+        "sd": 1.127
+       },
+       "z": 1.48
       }
      },
      "feature_history": {
@@ -5701,68 +4325,68 @@
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
          "sd": 1.006
         },
         "placebo": {
-         "n": 6788,
+         "n": 6820,
          "win": 0.487,
-         "expR": -0.051,
+         "expR": -0.05,
          "sd": 1.009
         },
-        "z": 0.45
+        "z": 0.37
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
          "sd": 1.022
         },
         "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
          "sd": 1.018
         },
-        "z": 1.38
+        "z": 1.3
        }
       },
       "reclaim": {
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 1474,
+         "n": 1477,
          "win": 0.442,
-         "expR": -0.136,
+         "expR": -0.137,
          "sd": 0.992
         },
         "placebo": {
-         "n": 3939,
-         "win": 0.42,
+         "n": 3954,
+         "win": 0.421,
          "expR": -0.189,
          "sd": 1.011
         },
-        "z": 1.74
+        "z": 1.71
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 1474,
+         "n": 1475,
          "win": 0.419,
          "expR": -0.198,
          "sd": 1.045
         },
         "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
          "sd": 1.04
         },
-        "z": -1.22
+        "z": -1.28
        }
       }
      },
@@ -5775,8 +4399,8 @@
      "level": "SWING_H@3570.10",
      "type": "SWING",
      "price": 3570.1,
-     "side": "RESISTANCE",
-     "dist_atr": 1.83,
+     "side": "SUPPORT",
+     "dist_atr": 1.25,
      "confluence": [
       "P_RTH_H",
       "SWING_H@3567.30"
@@ -5784,36 +4408,36 @@
      "aligned": true,
      "history": {
       "touch": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
        },
        "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
        },
-       "z": -0.92
+       "z": -0.8
       },
       "reclaim": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
        },
        "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
        },
-       "z": 1.05
+       "z": -0.37
       }
      },
      "feature_history": {
@@ -5821,68 +4445,68 @@
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
          "sd": 1.006
         },
         "placebo": {
-         "n": 6788,
+         "n": 6820,
          "win": 0.487,
-         "expR": -0.051,
+         "expR": -0.05,
          "sd": 1.009
         },
-        "z": 0.45
+        "z": 0.37
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
          "sd": 1.022
         },
         "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
          "sd": 1.018
         },
-        "z": 1.38
+        "z": 1.3
        }
       },
       "reclaim": {
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 1474,
+         "n": 1477,
          "win": 0.442,
-         "expR": -0.136,
+         "expR": -0.137,
          "sd": 0.992
         },
         "placebo": {
-         "n": 3939,
-         "win": 0.42,
+         "n": 3954,
+         "win": 0.421,
          "expR": -0.189,
          "sd": 1.011
         },
-        "z": 1.74
+        "z": 1.71
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 1474,
+         "n": 1475,
          "win": 0.419,
          "expR": -0.198,
          "sd": 1.045
         },
         "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
          "sd": 1.04
         },
-        "z": -1.22
+        "z": -1.28
        }
       }
      },
@@ -5892,164 +4516,48 @@
      ]
     },
     {
-     "level": "ROUND2",
-     "type": "ROUND",
-     "price": 3575.0,
-     "side": "RESISTANCE",
-     "dist_atr": 2.14,
-     "confluence": [],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 632,
-        "win": 0.459,
-        "expR": -0.105,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 2182,
-        "win": 0.446,
-        "expR": -0.132,
-        "sd": 1.001
-       },
-       "z": 0.6
-      },
-      "reclaim": {
-       "bucket": "ROUND RESISTANCE",
-       "real": {
-        "n": 365,
-        "win": 0.436,
-        "expR": -0.17,
-        "sd": 1.013
-       },
-       "placebo": {
-        "n": 1361,
-        "win": 0.439,
-        "expR": -0.156,
-        "sd": 1.032
-       },
-       "z": -0.23
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 1378,
-         "win": 0.457,
-         "expR": -0.113,
-         "sd": 1.016
-        },
-        "placebo": {
-         "n": 11434,
-         "win": 0.465,
-         "expR": -0.098,
-         "sd": 1.011
-        },
-        "z": -0.52
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence=0": {
-        "bucket": "confluence=0",
-        "real": {
-         "n": 850,
-         "win": 0.419,
-         "expR": -0.197,
-         "sd": 1.008
-        },
-        "placebo": {
-         "n": 5902,
-         "win": 0.425,
-         "expR": -0.182,
-         "sd": 1.004
-        },
-        "z": -0.41
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "PWL",
-     "type": "PWL",
-     "price": 3581.7,
-     "side": "RESISTANCE",
-     "dist_atr": 2.57,
+     "level": "SWING_H@3567.30",
+     "type": "SWING",
+     "price": 3567.3,
+     "side": "SUPPORT",
+     "dist_atr": 1.43,
      "confluence": [
-      "PDH",
-      "SWING_H@3583.00"
+      "P_RTH_H",
+      "SWING_H@3570.10"
      ],
      "aligned": true,
      "history": {
       "touch": {
-       "bucket": "PWL RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 26,
-        "win": 0.577,
-        "expR": 0.137,
-        "sd": 1.008
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
        },
        "placebo": {
-        "n": 151,
-        "win": 0.464,
-        "expR": -0.093,
-        "sd": 1.003
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
        },
-       "z": 1.08
+       "z": -0.8
       },
       "reclaim": {
-       "bucket": "PWL RESISTANCE",
+       "bucket": "SWING SUPPORT",
        "real": {
-        "n": 17,
-        "win": 0.706,
-        "expR": 0.365,
-        "sd": 0.924
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
        },
        "placebo": {
-        "n": 93,
-        "win": 0.473,
-        "expR": -0.081,
-        "sd": 1.021
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
        },
-       "z": 1.8
+       "z": -0.37
       }
      },
      "feature_history": {
@@ -6057,84 +4565,501 @@
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
          "sd": 1.006
         },
         "placebo": {
-         "n": 6788,
+         "n": 6820,
          "win": 0.487,
-         "expR": -0.051,
+         "expR": -0.05,
          "sd": 1.009
         },
-        "z": 0.45
+        "z": 0.37
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
          "sd": 1.022
         },
         "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
          "sd": 1.018
         },
-        "z": 1.38
+        "z": 1.3
        }
       },
       "reclaim": {
        "confluence>=2": {
         "bucket": "confluence>=2",
         "real": {
-         "n": 1474,
+         "n": 1477,
          "win": 0.442,
-         "expR": -0.136,
+         "expR": -0.137,
          "sd": 0.992
         },
         "placebo": {
-         "n": 3939,
-         "win": 0.42,
+         "n": 3954,
+         "win": 0.421,
          "expR": -0.189,
          "sd": 1.011
         },
-        "z": 1.74
+        "z": 1.71
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 1474,
+         "n": 1475,
          "win": 0.419,
          "expR": -0.198,
          "sd": 1.045
         },
         "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
          "sd": 1.04
         },
-        "z": -1.22
+        "z": -1.28
        }
       }
      },
      "reasons": [
-      "confluence with PDH, SWING_H@3583.00",
+      "confluence with P_RTH_H, SWING_H@3570.10",
       "with the trend (price vs EMA50)"
      ]
     },
     {
-     "level": "ROUND-1",
-     "type": "ROUND",
-     "price": 3500.0,
+     "level": "PD_POC",
+     "type": "PD_POC",
+     "price": 3561.9,
      "side": "SUPPORT",
-     "dist_atr": 2.62,
-     "confluence": [],
-     "aligned": false,
+     "dist_atr": 1.79,
+     "confluence": [
+      "SWING_L@3559.10"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "PD_POC SUPPORT",
+       "real": {
+        "n": 138,
+        "win": 0.565,
+        "expR": 0.107,
+        "sd": 0.997
+       },
+       "placebo": {
+        "n": 697,
+        "win": 0.502,
+        "expR": -0.018,
+        "sd": 1.004
+       },
+       "z": 1.34
+      },
+      "reclaim": {
+       "bucket": "PD_POC SUPPORT",
+       "real": {
+        "n": 91,
+        "win": 0.396,
+        "expR": -0.216,
+        "sd": 0.978
+       },
+       "placebo": {
+        "n": 466,
+        "win": 0.427,
+        "expR": -0.174,
+        "sd": 0.991
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with SWING_L@3559.10",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_L@3559.10",
+     "type": "SWING",
+     "price": 3559.1,
+     "side": "SUPPORT",
+     "dist_atr": 1.98,
+     "confluence": [
+      "PD_POC"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PD_POC",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "PD_VWAP",
+     "type": "PD_VWAP",
+     "price": 3552.1,
+     "side": "SUPPORT",
+     "dist_atr": 2.44,
+     "confluence": [
+      "ROUND1",
+      "SWING_L@3550.10"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "PD_VWAP SUPPORT",
+       "real": {
+        "n": 117,
+        "win": 0.521,
+        "expR": -0.027,
+        "sd": 1.171
+       },
+       "placebo": {
+        "n": 666,
+        "win": 0.489,
+        "expR": -0.046,
+        "sd": 1.011
+       },
+       "z": 0.17
+      },
+      "reclaim": {
+       "bucket": "PD_VWAP SUPPORT",
+       "real": {
+        "n": 81,
+        "win": 0.432,
+        "expR": -0.21,
+        "sd": 1.176
+       },
+       "placebo": {
+        "n": 458,
+        "win": 0.417,
+        "expR": -0.19,
+        "sd": 0.989
+       },
+       "z": -0.14
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with ROUND1, SWING_L@3550.10",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_L@3550.10",
+     "type": "SWING",
+     "price": 3550.1,
+     "side": "SUPPORT",
+     "dist_atr": 2.57,
+     "confluence": [
+      "PD_VWAP",
+      "ROUND1"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PD_VWAP, ROUND1",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "ROUND1",
+     "type": "ROUND",
+     "price": 3550.0,
+     "side": "SUPPORT",
+     "dist_atr": 2.58,
+     "confluence": [
+      "PD_VWAP",
+      "SWING_L@3550.10"
+     ],
+     "aligned": true,
      "history": {
       "touch": {
        "bucket": "ROUND SUPPORT",
@@ -6145,12 +5070,12 @@
         "sd": 1.011
        },
        "placebo": {
-        "n": 2303,
-        "win": 0.485,
-        "expR": -0.056,
+        "n": 2305,
+        "win": 0.486,
+        "expR": -0.055,
         "sd": 1.021
        },
-       "z": 0.96
+       "z": 0.94
       },
       "reclaim": {
        "bucket": "ROUND SUPPORT",
@@ -6161,12 +5086,129 @@
         "sd": 0.991
        },
        "placebo": {
-        "n": 1570,
-        "win": 0.404,
-        "expR": -0.224,
-        "sd": 1.016
+        "n": 1572,
+        "win": 0.405,
+        "expR": -0.223,
+        "sd": 1.017
        },
-       "z": 1.73
+       "z": 1.72
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PD_VWAP, SWING_L@3550.10",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_L@3541.40",
+     "type": "SWING",
+     "price": 3541.4,
+     "side": "SUPPORT",
+     "dist_atr": 3.15,
+     "confluence": [],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
       }
      },
      "feature_history": {
@@ -6174,31 +5216,147 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 1378,
+         "n": 1382,
          "win": 0.457,
-         "expR": -0.113,
+         "expR": -0.114,
          "sd": 1.016
         },
         "placebo": {
-         "n": 11434,
+         "n": 11448,
          "win": 0.465,
-         "expR": -0.098,
+         "expR": -0.097,
          "sd": 1.011
         },
-        "z": -0.52
+        "z": -0.59
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 852,
+         "win": 0.419,
+         "expR": -0.196,
+         "sd": 1.008
+        },
+        "placebo": {
+         "n": 5906,
+         "win": 0.425,
+         "expR": -0.183,
+         "sd": 1.004
+        },
+        "z": -0.35
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_H@3637.70",
+     "type": "SWING",
+     "price": 3637.7,
+     "side": "RESISTANCE",
+     "dist_atr": 3.22,
+     "confluence": [],
+     "aligned": false,
+     "history": {
+      "touch": {
+       "bucket": "SWING RESISTANCE",
+       "real": {
+        "n": 887,
+        "win": 0.451,
+        "expR": -0.124,
+        "sd": 1.003
+       },
+       "placebo": {
+        "n": 6745,
+        "win": 0.468,
+        "expR": -0.089,
+        "sd": 1.003
+       },
+       "z": -0.98
+      },
+      "reclaim": {
+       "bucket": "SWING RESISTANCE",
+       "real": {
+        "n": 553,
+        "win": 0.456,
+        "expR": -0.118,
+        "sd": 0.996
+       },
+       "placebo": {
+        "n": 2664,
+        "win": 0.433,
+        "expR": -0.168,
+        "sd": 1.009
+       },
+       "z": 1.07
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1382,
+         "win": 0.457,
+         "expR": -0.114,
+         "sd": 1.016
+        },
+        "placebo": {
+         "n": 11448,
+         "win": 0.465,
+         "expR": -0.097,
+         "sd": 1.011
+        },
+        "z": -0.59
        },
        "counter_trend": {
         "bucket": "counter_trend",
         "real": {
-         "n": 3050,
-         "win": 0.459,
-         "expR": -0.104,
+         "n": 3054,
+         "win": 0.46,
+         "expR": -0.103,
          "sd": 1.005
         },
         "placebo": {
-         "n": 18117,
-         "win": 0.467,
-         "expR": -0.089,
+         "n": 18147,
+         "win": 0.468,
+         "expR": -0.088,
          "sd": 1.005
         },
         "z": -0.76
@@ -6208,31 +5366,31 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 850,
+         "n": 852,
          "win": 0.419,
-         "expR": -0.197,
+         "expR": -0.196,
          "sd": 1.008
         },
         "placebo": {
-         "n": 5902,
+         "n": 5906,
          "win": 0.425,
-         "expR": -0.182,
+         "expR": -0.183,
          "sd": 1.004
         },
-        "z": -0.41
+        "z": -0.35
        },
        "counter_trend": {
         "bucket": "counter_trend",
         "real": {
-         "n": 1907,
-         "win": 0.449,
-         "expR": -0.136,
+         "n": 1911,
+         "win": 0.448,
+         "expR": -0.137,
          "sd": 1.006
         },
         "placebo": {
-         "n": 9475,
-         "win": 0.416,
-         "expR": -0.2,
+         "n": 9496,
+         "win": 0.415,
+         "expR": -0.201,
          "sd": 0.99
         },
         "z": 2.54
@@ -6244,645 +5402,45 @@
      ]
     },
     {
-     "level": "PDH",
-     "type": "PDH",
-     "price": 3583.0,
-     "side": "RESISTANCE",
-     "dist_atr": 2.65,
-     "confluence": [
-      "PWL",
-      "SWING_H@3583.00"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "PDH RESISTANCE",
-       "real": {
-        "n": 172,
-        "win": 0.483,
-        "expR": -0.057,
-        "sd": 1.003
-       },
-       "placebo": {
-        "n": 676,
-        "win": 0.441,
-        "expR": -0.151,
-        "sd": 1.015
-       },
-       "z": 1.09
-      },
-      "reclaim": {
-       "bucket": "PDH RESISTANCE",
-       "real": {
-        "n": 106,
-        "win": 0.462,
-        "expR": -0.112,
-        "sd": 1.018
-       },
-       "placebo": {
-        "n": 419,
-        "win": 0.413,
-        "expR": -0.204,
-        "sd": 0.99
-       },
-       "z": 0.84
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PWL, SWING_H@3583.00",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_H@3583.00",
-     "type": "SWING",
-     "price": 3583.0,
-     "side": "RESISTANCE",
-     "dist_atr": 2.65,
-     "confluence": [
-      "PDH",
-      "PWL"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with PDH, PWL",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3594.10",
-     "type": "SWING",
-     "price": 3594.1,
-     "side": "RESISTANCE",
-     "dist_atr": 3.35,
-     "confluence": [
-      "SWING_L@3597.50",
-      "SWING_L@3596.00"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with SWING_L@3597.50, SWING_L@3596.00",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3596.00",
-     "type": "SWING",
-     "price": 3596.0,
-     "side": "RESISTANCE",
-     "dist_atr": 3.47,
-     "confluence": [
-      "SWING_L@3597.50",
-      "SWING_L@3594.10"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with SWING_L@3597.50, SWING_L@3594.10",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3597.50",
-     "type": "SWING",
-     "price": 3597.5,
-     "side": "RESISTANCE",
-     "dist_atr": 3.57,
-     "confluence": [
-      "SWING_L@3594.10",
-      "SWING_L@3596.00"
-     ],
-     "aligned": true,
-     "history": {
-      "touch": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
-       },
-       "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
-       },
-       "z": -0.92
-      },
-      "reclaim": {
-       "bucket": "SWING RESISTANCE",
-       "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
-       },
-       "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
-       },
-       "z": 1.05
-      }
-     },
-     "feature_history": {
-      "touch": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 2248,
-         "win": 0.491,
-         "expR": -0.04,
-         "sd": 1.006
-        },
-        "placebo": {
-         "n": 6788,
-         "win": 0.487,
-         "expR": -0.051,
-         "sd": 1.009
-        },
-        "z": 0.45
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
-         "sd": 1.022
-        },
-        "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
-         "sd": 1.018
-        },
-        "z": 1.38
-       }
-      },
-      "reclaim": {
-       "confluence>=2": {
-        "bucket": "confluence>=2",
-        "real": {
-         "n": 1474,
-         "win": 0.442,
-         "expR": -0.136,
-         "sd": 0.992
-        },
-        "placebo": {
-         "n": 3939,
-         "win": 0.42,
-         "expR": -0.189,
-         "sd": 1.011
-        },
-        "z": 1.74
-       },
-       "with_trend": {
-        "bucket": "with_trend",
-        "real": {
-         "n": 1474,
-         "win": 0.419,
-         "expR": -0.198,
-         "sd": 1.045
-        },
-        "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
-         "sd": 1.04
-        },
-        "z": -1.22
-       }
-      }
-     },
-     "reasons": [
-      "confluence with SWING_L@3594.10, SWING_L@3596.00",
-      "with the trend (price vs EMA50)"
-     ]
-    },
-    {
-     "level": "SWING_L@3621.20",
-     "type": "SWING",
-     "price": 3621.2,
-     "side": "RESISTANCE",
-     "dist_atr": 5.08,
+     "level": "PDC",
+     "type": "PDC",
+     "price": 3536.8,
+     "side": "SUPPORT",
+     "dist_atr": 3.45,
      "confluence": [],
      "aligned": true,
      "history": {
       "touch": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "PDC SUPPORT",
        "real": {
-        "n": 882,
-        "win": 0.451,
-        "expR": -0.123,
-        "sd": 1.004
+        "n": 110,
+        "win": 0.5,
+        "expR": -0.021,
+        "sd": 1.005
        },
        "placebo": {
-        "n": 6719,
-        "win": 0.468,
-        "expR": -0.09,
-        "sd": 1.003
+        "n": 756,
+        "win": 0.493,
+        "expR": -0.047,
+        "sd": 1.029
        },
-       "z": -0.92
+       "z": 0.25
       },
       "reclaim": {
-       "bucket": "SWING RESISTANCE",
+       "bucket": "PDC SUPPORT",
        "real": {
-        "n": 551,
-        "win": 0.457,
-        "expR": -0.116,
-        "sd": 0.997
+        "n": 76,
+        "win": 0.434,
+        "expR": -0.143,
+        "sd": 0.995
        },
        "placebo": {
-        "n": 2651,
-        "win": 0.435,
-        "expR": -0.165,
-        "sd": 1.009
+        "n": 508,
+        "win": 0.394,
+        "expR": -0.271,
+        "sd": 1.096
        },
-       "z": 1.05
+       "z": 1.03
       }
      },
      "feature_history": {
@@ -6890,68 +5448,784 @@
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 1378,
+         "n": 1382,
          "win": 0.457,
-         "expR": -0.113,
+         "expR": -0.114,
          "sd": 1.016
         },
         "placebo": {
-         "n": 11434,
+         "n": 11448,
          "win": 0.465,
-         "expR": -0.098,
+         "expR": -0.097,
          "sd": 1.011
         },
-        "z": -0.52
+        "z": -0.59
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 2225,
-         "win": 0.499,
-         "expR": -0.032,
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
          "sd": 1.022
         },
         "placebo": {
-         "n": 9986,
-         "win": 0.483,
-         "expR": -0.065,
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
          "sd": 1.018
         },
-        "z": 1.38
+        "z": 1.3
        }
       },
       "reclaim": {
        "confluence=0": {
         "bucket": "confluence=0",
         "real": {
-         "n": 850,
+         "n": 852,
          "win": 0.419,
-         "expR": -0.197,
+         "expR": -0.196,
          "sd": 1.008
         },
         "placebo": {
-         "n": 5902,
+         "n": 5906,
          "win": 0.425,
-         "expR": -0.182,
+         "expR": -0.183,
          "sd": 1.004
         },
-        "z": -0.41
+        "z": -0.35
        },
        "with_trend": {
         "bucket": "with_trend",
         "real": {
-         "n": 1474,
+         "n": 1475,
          "win": 0.419,
          "expR": -0.198,
          "sd": 1.045
         },
         "placebo": {
-         "n": 5841,
-         "win": 0.435,
-         "expR": -0.161,
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
          "sd": 1.04
         },
-        "z": -1.22
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "ROUND0",
+     "type": "ROUND",
+     "price": 3525.0,
+     "side": "SUPPORT",
+     "dist_atr": 4.23,
+     "confluence": [
+      "PDL",
+      "P_RTH_L",
+      "SWING_L@3524.70"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 746,
+        "win": 0.503,
+        "expR": -0.015,
+        "sd": 1.011
+       },
+       "placebo": {
+        "n": 2305,
+        "win": 0.486,
+        "expR": -0.055,
+        "sd": 1.021
+       },
+       "z": 0.94
+      },
+      "reclaim": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 469,
+        "win": 0.446,
+        "expR": -0.133,
+        "sd": 0.991
+       },
+       "placebo": {
+        "n": 1572,
+        "win": 0.405,
+        "expR": -0.223,
+        "sd": 1.017
+       },
+       "z": 1.72
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDL, P_RTH_L, SWING_L@3524.70",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "PDL",
+     "type": "PDL",
+     "price": 3524.7,
+     "side": "SUPPORT",
+     "dist_atr": 4.25,
+     "confluence": [
+      "P_RTH_L",
+      "ROUND0",
+      "SWING_L@3524.70"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "PDL SUPPORT",
+       "real": {
+        "n": 203,
+        "win": 0.424,
+        "expR": -0.172,
+        "sd": 0.991
+       },
+       "placebo": {
+        "n": 678,
+        "win": 0.478,
+        "expR": -0.064,
+        "sd": 1.0
+       },
+       "z": -1.36
+      },
+      "reclaim": {
+       "bucket": "PDL SUPPORT",
+       "real": {
+        "n": 133,
+        "win": 0.414,
+        "expR": -0.193,
+        "sd": 0.988
+       },
+       "placebo": {
+        "n": 462,
+        "win": 0.407,
+        "expR": -0.212,
+        "sd": 0.976
+       },
+       "z": 0.2
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with P_RTH_L, ROUND0, SWING_L@3524.70",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "P_RTH_L",
+     "type": "P_RTH_L",
+     "price": 3524.7,
+     "side": "SUPPORT",
+     "dist_atr": 4.25,
+     "confluence": [
+      "PDL",
+      "ROUND0",
+      "SWING_L@3524.70"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "P_RTH_L SUPPORT",
+       "real": {
+        "n": 212,
+        "win": 0.462,
+        "expR": -0.109,
+        "sd": 1.031
+       },
+       "placebo": {
+        "n": 697,
+        "win": 0.506,
+        "expR": -0.014,
+        "sd": 1.014
+       },
+       "z": -1.18
+      },
+      "reclaim": {
+       "bucket": "P_RTH_L SUPPORT",
+       "real": {
+        "n": 146,
+        "win": 0.411,
+        "expR": -0.2,
+        "sd": 0.989
+       },
+       "placebo": {
+        "n": 487,
+        "win": 0.411,
+        "expR": -0.209,
+        "sd": 1.013
+       },
+       "z": 0.1
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDL, ROUND0, SWING_L@3524.70",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_L@3524.70",
+     "type": "SWING",
+     "price": 3524.7,
+     "side": "SUPPORT",
+     "dist_atr": 4.25,
+     "confluence": [
+      "PDL",
+      "P_RTH_L",
+      "ROUND0"
+     ],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 2257,
+         "win": 0.49,
+         "expR": -0.041,
+         "sd": 1.006
+        },
+        "placebo": {
+         "n": 6820,
+         "win": 0.487,
+         "expR": -0.05,
+         "sd": 1.009
+        },
+        "z": 0.37
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence>=2": {
+        "bucket": "confluence>=2",
+        "real": {
+         "n": 1477,
+         "win": 0.442,
+         "expR": -0.137,
+         "sd": 0.992
+        },
+        "placebo": {
+         "n": 3954,
+         "win": 0.421,
+         "expR": -0.189,
+         "sd": 1.011
+        },
+        "z": 1.71
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "confluence with PDL, P_RTH_L, ROUND0",
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "SWING_L@3519.40",
+     "type": "SWING",
+     "price": 3519.4,
+     "side": "SUPPORT",
+     "dist_atr": 4.6,
+     "confluence": [],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 1018,
+        "win": 0.472,
+        "expR": -0.082,
+        "sd": 1.014
+       },
+       "placebo": {
+        "n": 7179,
+        "win": 0.484,
+        "expR": -0.055,
+        "sd": 1.012
+       },
+       "z": -0.8
+      },
+      "reclaim": {
+       "bucket": "SWING SUPPORT",
+       "real": {
+        "n": 675,
+        "win": 0.428,
+        "expR": -0.2,
+        "sd": 1.109
+       },
+       "placebo": {
+        "n": 3308,
+        "win": 0.421,
+        "expR": -0.183,
+        "sd": 0.999
+       },
+       "z": -0.37
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1382,
+         "win": 0.457,
+         "expR": -0.114,
+         "sd": 1.016
+        },
+        "placebo": {
+         "n": 11448,
+         "win": 0.465,
+         "expR": -0.097,
+         "sd": 1.011
+        },
+        "z": -0.59
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 852,
+         "win": 0.419,
+         "expR": -0.196,
+         "sd": 1.008
+        },
+        "placebo": {
+         "n": 5906,
+         "win": 0.425,
+         "expR": -0.183,
+         "sd": 1.004
+        },
+        "z": -0.35
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
+       }
+      }
+     },
+     "reasons": [
+      "with the trend (price vs EMA50)"
+     ]
+    },
+    {
+     "level": "ROUND-1",
+     "type": "ROUND",
+     "price": 3500.0,
+     "side": "SUPPORT",
+     "dist_atr": 5.88,
+     "confluence": [],
+     "aligned": true,
+     "history": {
+      "touch": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 746,
+        "win": 0.503,
+        "expR": -0.015,
+        "sd": 1.011
+       },
+       "placebo": {
+        "n": 2305,
+        "win": 0.486,
+        "expR": -0.055,
+        "sd": 1.021
+       },
+       "z": 0.94
+      },
+      "reclaim": {
+       "bucket": "ROUND SUPPORT",
+       "real": {
+        "n": 469,
+        "win": 0.446,
+        "expR": -0.133,
+        "sd": 0.991
+       },
+       "placebo": {
+        "n": 1572,
+        "win": 0.405,
+        "expR": -0.223,
+        "sd": 1.017
+       },
+       "z": 1.72
+      }
+     },
+     "feature_history": {
+      "touch": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 1382,
+         "win": 0.457,
+         "expR": -0.114,
+         "sd": 1.016
+        },
+        "placebo": {
+         "n": 11448,
+         "win": 0.465,
+         "expR": -0.097,
+         "sd": 1.011
+        },
+        "z": -0.59
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 2234,
+         "win": 0.498,
+         "expR": -0.035,
+         "sd": 1.022
+        },
+        "placebo": {
+         "n": 10019,
+         "win": 0.482,
+         "expR": -0.066,
+         "sd": 1.018
+        },
+        "z": 1.3
+       }
+      },
+      "reclaim": {
+       "confluence=0": {
+        "bucket": "confluence=0",
+        "real": {
+         "n": 852,
+         "win": 0.419,
+         "expR": -0.196,
+         "sd": 1.008
+        },
+        "placebo": {
+         "n": 5906,
+         "win": 0.425,
+         "expR": -0.183,
+         "sd": 1.004
+        },
+        "z": -0.35
+       },
+       "with_trend": {
+        "bucket": "with_trend",
+        "real": {
+         "n": 1475,
+         "win": 0.419,
+         "expR": -0.198,
+         "sd": 1.045
+        },
+        "placebo": {
+         "n": 5850,
+         "win": 0.436,
+         "expR": -0.159,
+         "sd": 1.04
+        },
+        "z": -1.28
        }
       }
      },
